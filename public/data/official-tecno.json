@@ -228,5 +228,33 @@
     "dataQuality": "official-specifications-regional-variant",
     "verifiedAt": "2026-11-28T08:18:59.836Z",
     "variantDetails": "Specifications from Tecno product page. Memory, camera configurations, radio bands and other technical data may differ by region."
+  },
+  "open-tecno-tecno-pova-6": {
+    "chip": "MediaTek G99 Ultimate",
+    "screen": "6.78\" FHD+ AMOLED Dot-in Display 120Hz Refresh Rate",
+    "resolution": "1080*2436",
+    "camera": "108MP Camera+Light",
+    "dimensions": "166.2 X 76.8 X 7.88mm",
+    "os": "Android 14",
+    "storage": "256GB",
+    "sourceUrl": "https://www.tecno-mobile.com/phones/tech-specs/techspecs/pova-6/",
+    "verifiedSource": "Tecno official reference",
+    "dataQuality": "official-specifications-regional-variant",
+    "verifiedAt": "2026-11-29T08:20:45.128Z",
+    "variantDetails": "Specifications from Tecno product page. Memory, camera configurations, radio bands and other technical data may differ by region."
+  },
+  "open-tecno-tecno-pova-6-neo": {
+    "chip": "MediaTek G99 Ultimate",
+    "screen": "6.78\" FHD+ Dot-in Display 120Hz Refresh Rate",
+    "resolution": "1080*2460",
+    "camera": "50MP Camera+Light",
+    "dimensions": "168.6 X 76.6 X 9.23mm",
+    "os": "Android 14",
+    "storage": "256GB",
+    "sourceUrl": "https://www.tecno-mobile.com/phones/tech-specs/techspecs/pova-6-neo/",
+    "verifiedSource": "Tecno official reference",
+    "dataQuality": "official-specifications-regional-variant",
+    "verifiedAt": "2026-11-29T08:20:46.159Z",
+    "variantDetails": "Specifications from Tecno product page. Memory, camera configurations, radio bands and other technical data may differ by region."
   }
 }
