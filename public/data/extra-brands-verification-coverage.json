@@ -579,10 +579,10 @@
   },
   "Tecno": {
     "total": 227,
-    "verified": 16,
+    "verified": 18,
     "checkedThisRun": 8,
     "addedThisRun": 2,
-    "failedRequests": 0,
+    "failedRequests": 11,
     "missing": [
       "CAMON",
       "CAMON 11",
@@ -739,9 +739,7 @@
       "TECNO POVA 7 5G",
       "TECNO POVA 7 Pro 5G",
       "TECNO POVA 7 Ultra 5G",
-      "TECNO POVA 8 5G",
       "TECNO POVA 8 Pro 5G",
-      "TECNO POVA Curve 2 5G",
       "TECNO POVA Curve 5G",
       "TECNO POVA Neo 3",
       "TECNO POVA Slim 5G",
@@ -803,7 +801,7 @@
     "verified": 4,
     "checkedThisRun": 8,
     "addedThisRun": 0,
-    "failedRequests": 8,
+    "failedRequests": 6,
     "missing": [
       "A05S",
       "A11",
