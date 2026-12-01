@@ -581,8 +581,8 @@
     "total": 227,
     "verified": 18,
     "checkedThisRun": 8,
-    "addedThisRun": 2,
-    "failedRequests": 11,
+    "addedThisRun": 0,
+    "failedRequests": 16,
     "missing": [
       "CAMON",
       "CAMON 11",
@@ -801,7 +801,7 @@
     "verified": 4,
     "checkedThisRun": 8,
     "addedThisRun": 0,
-    "failedRequests": 6,
+    "failedRequests": 8,
     "missing": [
       "A05S",
       "A11",
