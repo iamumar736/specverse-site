@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-30T04:33:23.331Z",
+  "generatedAt": "2026-12-01T05:17:48.074Z",
   "mode": "automatic",
   "catalog": {
     "total": 6795,
     "brands": 50,
-    "withManufacturerSources": 346,
-    "withoutKnownTechnicalFields": 6039
+    "withManufacturerSources": 348,
+    "withoutKnownTechnicalFields": 6037
   },
   "officialCoverage": {
     "Apple": {
@@ -34,7 +34,7 @@
     },
     "Tecno": {
       "tracked": 227,
-      "sourceVerified": 16
+      "sourceVerified": 18
     },
     "Itel": {
       "tracked": 180,
@@ -47,10 +47,10 @@
     "vivoMissing": 284,
     "xiaomiMissing": 387,
     "infinixMissing": 171,
-    "tecnoMissing": 211,
+    "tecnoMissing": 209,
     "itelMissing": 176
   },
-  "lastCatalogCheck": "2026-11-30T04:33:23.129Z",
+  "lastCatalogCheck": "2026-12-01T05:17:47.858Z",
   "verifiedFeedConfigured": false,
   "priceNote": "Current market prices require separately licensed retailer sources; no auto-generated exchange-rate prices.",
   "sourceNote": "Manufacturer verified entries and publicly discovered identities have different confidence levels. Missing specs remain unavailable.",
