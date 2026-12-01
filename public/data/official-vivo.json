@@ -27,7 +27,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/t15g",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-20T07:23:43.217Z",
+    "verifiedAt": "2026-12-01T08:31:21.956Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-t2x-5g": {
@@ -57,7 +57,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/t2x-5g",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-20T07:23:44.137Z",
+    "verifiedAt": "2026-12-01T08:31:20.878Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-v25": {
@@ -88,7 +88,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/v25",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-20T07:23:46.618Z",
+    "verifiedAt": "2026-12-01T08:31:34.386Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-v25e": {
@@ -118,7 +118,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/v25e",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-20T07:23:47.031Z",
+    "verifiedAt": "2026-12-01T08:31:41.681Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-v27": {
@@ -149,7 +149,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/v27",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-20T07:23:47.605Z",
+    "verifiedAt": "2026-12-01T08:31:34.033Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-v27e": {
@@ -181,7 +181,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/v27e",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-20T07:23:47.894Z",
+    "verifiedAt": "2026-12-01T08:31:42.928Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-v25-pro": {
@@ -212,7 +212,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/v25-pro",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-20T07:23:46.755Z",
+    "verifiedAt": "2026-12-01T08:31:35.002Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-v29": {
@@ -243,7 +243,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/v29",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-20T07:23:47.589Z",
+    "verifiedAt": "2026-12-01T08:31:45.606Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-v27-pro": {
@@ -273,7 +273,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/v27-pro",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-20T07:23:47.826Z",
+    "verifiedAt": "2026-12-01T08:31:32.705Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-v30-pro": {
@@ -312,7 +312,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/v30-pro",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-20T07:23:48.744Z",
+    "verifiedAt": "2026-12-01T08:31:47.975Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-v29-lite-5g": {
@@ -343,7 +343,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/v29-lite-5g",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-20T07:23:47.693Z",
+    "verifiedAt": "2026-12-01T08:31:42.651Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-v30": {
@@ -383,13 +383,13 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/v30",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-20T07:23:48.536Z",
+    "verifiedAt": "2026-12-01T08:31:42.858Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-x100-pro": {
-    "colors": "Asteroid Black",
+    "colors": "Asteroid Black, Startrail Blue, Sunset Orange",
     "ipRating": "IP68",
-    "build": "Glass",
+    "build": "Startrail Blue, Asteroid Black: Glass Sunset Orange: Vegan leather",
     "os": "Funtouch OS 14; Android 14",
     "chip": "Dimensity 9300",
     "cpu": "8; 3.25 GHz x 1 + 2.85 GHz x 3 + 2.0 GHz x 4",
@@ -398,11 +398,11 @@
     "ramType": "LPDDR5X",
     "storageType": "UFS 4.0",
     "cardSlot": "Not supported",
-    "battery": "This product is designed with dual-cell series connection:Typical capacity: 2700 mAh (7.78V), equivalent to 5400 mAh (3.89V).Typical energy: 21.01 Wh Rated capacity: 2630 mAh (7.78V), equivalent to 5260 mAh (3.89V).Rated energy: 20.47 Wh",
+    "battery": "This product is designed with dual-cell series connection:Typical capacity: 2700 mAh (7.78V), equivalent to 5400 mAh (3.89V).Typical energy: 21.01 WhRated capacity: 2630 mAh (7.78V), equivalent to 5260 mAh (3.89V).Rated energy: 20.47 Wh",
     "charging": "100W FlashCharge, 50W Wireless FlashCharge",
     "wirelessCharging": "100W FlashCharge, 50W Wireless FlashCharge",
-    "dimensions": "16.405 x 7.528 x 0.891 cm (164.05 x 75.28 x 8.91 mm)",
-    "weight": "225g",
+    "dimensions": "Startrail Blue, Asteroid Black: 164.05 x 75.28 x 8.91 mm Sunset Orange: 164.05 x 75.28 x 9.05 mm",
+    "weight": "Startrail Blue, Asteroid Black: 225g Sunset Orange: 221g",
     "biometrics": "In-display optical fingerprint sensor",
     "screen": "6.78 inch AMOLED",
     "resolution": "2800 x 1260 (FHD+)",
@@ -421,11 +421,11 @@
     "nfc": "Supported",
     "gps": "Supported",
     "sensors": "Supported; Supported; Supported",
-    "sourceUrl": "https://www.vivo.com/in/products/param/x100-pro",
-    "verifiedSource": "Vivo IN",
+    "sourceUrl": "https://www.vivo.com/en/products/param/x100pro",
+    "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-27T07:27:53.592Z",
-    "variantDetails": "Specifications from Vivo IN; hardware, memory, networks and software can differ by region."
+    "verifiedAt": "2026-12-01T08:31:49.255Z",
+    "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-v9": {
     "colors": "Pearl Black , Gold",
@@ -452,11 +452,11 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/v9",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-20T07:23:49.374Z",
+    "verifiedAt": "2026-12-01T08:31:46.211Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-x100": {
-    "colors": "Stargaze Blue, Asteroid Black",
+    "colors": "Startrail Blue, Asteroid Black",
     "ipRating": "IP68",
     "build": "Glass",
     "os": "Funtouch OS 14; Android 14",
@@ -469,7 +469,7 @@
     "cardSlot": "Not supported",
     "battery": "This product is designed with dual-cell series connection: Typical capacity: 2500 mAh (7.82V), equivalent to 5000 mAh (3.91V). Typical energy: 19.55 WhRated capacity: 2440 mAh (7.82V), equivalent to 4880 mAh (3.91V). Rated energy: 19.09 Wh",
     "charging": "120W FlashCharge",
-    "dimensions": "16.405 x 7.519 x 0.849 cm (164.05 x 75.19 x 8.49 mm)",
+    "dimensions": "164.05 x 75.19 x 8.49 mm",
     "weight": "Approx. 206g",
     "biometrics": "In-display optical fingerprint sensor",
     "screen": "6.78 inch AMOLED",
@@ -489,11 +489,11 @@
     "nfc": "Supported",
     "gps": "Supported",
     "sensors": "Supported; Supported; Supported",
-    "sourceUrl": "https://www.vivo.com/in/products/param/x100",
-    "verifiedSource": "Vivo IN",
+    "sourceUrl": "https://www.vivo.com/en/products/param/x100",
+    "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-27T07:27:52.987Z",
-    "variantDetails": "Specifications from Vivo IN; hardware, memory, networks and software can differ by region."
+    "verifiedAt": "2026-12-01T08:31:49.281Z",
+    "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-x80": {
     "colors": "Cosmic Black, Urban Blue",
@@ -522,7 +522,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/x80",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-20T07:23:50.717Z",
+    "verifiedAt": "2026-12-01T08:31:56.563Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-vivo-x70-pro": {
@@ -550,7 +550,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/x70pro",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-20T07:23:50.772Z",
+    "verifiedAt": "2026-12-01T08:31:54.424Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-y02": {
@@ -580,39 +580,39 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/y02",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-24T07:24:46.895Z",
+    "verifiedAt": "2026-12-01T08:31:58.201Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-x90-pro": {
     "colors": "Legendary Black",
+    "build": "Vegan leather",
     "os": "Funtouch OS 13 (Based on Android 13.0)",
-    "chip": "MediaTek Dimensity 9200",
+    "chip": "Dimensity 9200 5G Mobile Platform",
     "ram": "12 GB",
-    "ramType": "LPDDR5X*Actual network functionality is subject to carrier network availability, infrastructure support and software version of the mobile phone.",
-    "storageType": "UFS 4.0",
-    "battery": "Equivalent 4870 mAh (TYP)*The rated battery capacity is 4700 mAh.",
-    "charging": "120W Dual-Cell FlashCharge*X90 Pro is equipped with vivo standard charger (FlashCharge adapter 20V / 6A), and supports up to 120W. The actual charging power is dynamically adjusted as the scene changes, and subject to actual use.",
-    "dimensions": "16.407cm*7.453cm*0.934cm (164.07*74.53*9.34mm)",
+    "storage": "256 GB*Actual available RAM/ROM is less due to the storage of the operating system and pre-installed apps.",
+    "battery": "Typical capacity: 2435 mAh (7.78V), equivalent to 4870 mAh (3.89V). Typical energy: 18.94 Wh. Rated capacity: 2350 mAh (7.78V), equivalent to 4700 mAh (3.89V). Rated energy: 18.47 Wh.*The rated baterry capacity is 4700 mAh.",
+    "charging": "120W FlashCharge, 50W Wireless FlashCharge*X90 Pro is equipped with vivo standard charger (FlashCharge adapter 20V / 6A), and supports up to 120W. The actual charging power is dynamically adjusted as the scene changes, and subject to actual use.",
+    "dimensions": "164.07×74.53×9.34 mm",
     "weight": "214.85g*Actual dimensions and weight may differ due to variations in processes, measurement method, and material supplies.",
-    "screen": "6.78-inch",
+    "screen": "6.78-inch AMOLED",
     "resolution": "2800×1260 (FHD+)",
-    "refreshRate": "120Hz",
-    "camera": "50 MP ,1.638cm (1-inch) sensor (IMX989), OIS + 50 MP Portrait OIS (IMX758) + 12 MP Ultra-Wide (IMX663)",
-    "selfie": "32 MP",
-    "cameraDetails": "Front f/2.45 (32 MP), Rear f/1.75 (50 MP) + f/1.6 (50 MP Portrait) + f/2.0 (12 MP Wide-Angle)",
+    "camera": "50MP + 50MP + 12MP",
+    "selfie": "32MP",
+    "cameraDetails": "Front f/2.45 (32MP), Rear f/1.75 (50MP) + f/1.6 (50MP) + f/2.0 (12MP)",
+    "sim": "Dual Nano SIM (SIM 1 + SIM 2) or Single Nano SIM + eSIM",
     "network": "5G, 4G LTE (regional bands listed)",
-    "bands": "NSA:n1/n2/n3/n5/n7/n8/n20/n28/n66/n38/n40/n41/n77/n78/n79 SA:n1/n2/n3/n5/n7/n8/n20/n28/n66/n71/n38/n40/n41/n75/n77 /n78/n79; B1/B2/B3/B4/B5/B7/B8/B12/B13/B17/B18/B19/B20/B25/B26 /B28/B32/B66",
-    "wifi": "Wi-Fi 6, Wi-Fi 5, 2.4GHz,5GHz,Wi-Fi Display, 2×2 MIMO, MU MIMO",
+    "bands": "n1/n2/n3/n5/n7/n8/n20/n28/n66/n38/n40/n41/n71/n75/n77/n78/n79 *n71/n75 only support SA*Actual network functionality is subject to carrier network availability, infrastructure support and software version of the mobile phone.; B1/B2/B3/B4/B5/B7/B8/B12/B13/B17/B18/B19/B20/B25/B26/B28/B32/B66; B38/B39/B40/B41/B42",
+    "wifi": "Wi-Fi 6, Wi-Fi 5, 2.4G/5G, Wi-Fi Display, 2×2 MIMO, MU MIMO",
     "bluetooth": "Bluetooth 5.3",
-    "usb": "USB Type-C, USB3.2 Gen1",
+    "usb": "USB Type-C, USB 3.2 Gen1",
     "nfc": "Supported",
     "gps": "Supported",
     "sensors": "Supported; Supported; Supported",
-    "sourceUrl": "https://www.vivo.com/in/products/param/x90-pro",
-    "verifiedSource": "Vivo IN",
+    "sourceUrl": "https://www.vivo.com/en/products/param/x90-pro",
+    "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-27T07:27:59.173Z",
-    "variantDetails": "Specifications from Vivo IN; hardware, memory, networks and software can differ by region."
+    "verifiedAt": "2026-12-01T08:31:53.900Z",
+    "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-x90": {
     "colors": "Asteroid Black, Breeze Blue",
@@ -672,7 +672,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/y02s",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-24T07:24:47.514Z",
+    "verifiedAt": "2026-12-01T08:31:59.208Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-y02t": {
@@ -702,7 +702,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/y02t",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-24T07:24:49.304Z",
+    "verifiedAt": "2026-12-01T08:31:58.944Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-y100a": {
@@ -732,7 +732,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/y100a",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-24T07:24:52.119Z",
+    "verifiedAt": "2026-12-01T08:32:01.653Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-y15s": {
@@ -762,7 +762,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/y15s",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-24T07:24:51.874Z",
+    "verifiedAt": "2026-12-01T08:32:06.067Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-y11": {
@@ -791,7 +791,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/y11",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-24T07:24:51.792Z",
+    "verifiedAt": "2026-12-01T08:32:01.856Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-y16": {
@@ -821,7 +821,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/y16",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-24T07:24:52.735Z",
+    "verifiedAt": "2026-12-01T08:32:04.211Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-y17s": {
@@ -889,7 +889,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/y17",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-24T07:24:53.347Z",
+    "verifiedAt": "2026-12-01T08:32:03.442Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-y21": {
@@ -919,7 +919,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/y21",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-24T07:24:54.498Z",
+    "verifiedAt": "2026-12-01T08:32:10.155Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-y27": {
@@ -950,7 +950,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/y27",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-24T07:24:55.496Z",
+    "verifiedAt": "2026-12-01T08:32:12.032Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-y22": {
@@ -980,7 +980,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/y22",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-24T07:24:54.483Z",
+    "verifiedAt": "2026-12-01T08:32:12.889Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-y27s": {
@@ -1018,7 +1018,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/y27s",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-24T07:24:56.992Z",
+    "verifiedAt": "2026-12-01T08:32:15.698Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-y22s": {
@@ -1049,7 +1049,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/y22s",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-24T07:24:55.591Z",
+    "verifiedAt": "2026-12-01T08:32:12.142Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-y27-5g": {
@@ -1080,7 +1080,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/y27-5g",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-24T07:24:56.740Z",
+    "verifiedAt": "2026-12-01T08:32:13.526Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-y35": {
@@ -1111,7 +1111,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/y35",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-24T07:24:57.593Z",
+    "verifiedAt": "2026-12-01T08:32:17.166Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-y30-5g": {
@@ -1141,7 +1141,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/y30-5g",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-24T07:24:58.270Z",
+    "verifiedAt": "2026-12-01T08:32:16.605Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-y31": {
@@ -1170,7 +1170,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/y31",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-24T07:24:57.604Z",
+    "verifiedAt": "2026-12-01T08:32:14.896Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-y51": {
@@ -1198,7 +1198,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/y51",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-24T07:24:59.368Z",
+    "verifiedAt": "2026-12-01T08:32:20.531Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-y36-5g": {
@@ -1229,7 +1229,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/y36-5g",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-24T07:24:58.893Z",
+    "verifiedAt": "2026-12-01T08:32:18.866Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-y36": {
@@ -1259,7 +1259,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/y36",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-24T07:24:57.717Z",
+    "verifiedAt": "2026-12-01T08:32:18.188Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-y71": {
@@ -1287,7 +1287,7 @@
     "sourceUrl": "https://www.vivo.com/en/products/param/y71",
     "verifiedSource": "Vivo EN",
     "dataQuality": "official-specifications-regional-variant",
-    "verifiedAt": "2026-11-24T07:25:01.221Z",
+    "verifiedAt": "2026-12-01T08:32:23.938Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   "open-vivo-t2-5g": {
