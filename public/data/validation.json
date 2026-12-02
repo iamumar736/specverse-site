@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-01T05:17:47.988Z",
-  "deviceCount": 6795,
+  "checkedAt": "2026-12-02T05:21:32.745Z",
+  "deviceCount": 6830,
   "errors": [],
   "warnings": [
     "Model has no specifications google-pixel-11-pro-fold",
@@ -104,5 +104,5 @@
     "Model has no specifications open-itel-a22",
     "Model has no specifications open-itel-a22-pro"
   ],
-  "warningCount": 6037
+  "warningCount": 6065
 }

@@ -482,6 +482,40 @@
     "verifiedSource": "Apple Support"
   },
   {
+    "id": "open-motorola-moto-x70-air",
+    "brand": "Motorola",
+    "name": "moto X70 Air",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "xt2601-1",
+    "year": 2025,
+    "chip": "Qualcomm SM7750-AB Snapdragon 7 Gen 4 (documented variant)",
+    "fieldSources": {
+      "chip": "LineageOS Wiki via DeviceFarmer"
+    },
+    "ram": "8 GB (documented variant)",
+    "storage": "256 GB (documented variant)"
+  },
+  {
+    "id": "open-motorola-motorola-edge-70",
+    "brand": "Motorola",
+    "name": "motorola edge 70",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "motorola edge 70",
+    "year": 2025,
+    "chip": "Qualcomm SM7750-AB Snapdragon 7 Gen 4 (documented variant)",
+    "fieldSources": {
+      "chip": "LineageOS Wiki via DeviceFarmer"
+    },
+    "ram": "8 GB (documented variant)",
+    "storage": "256 GB (documented variant)"
+  },
+  {
     "id": "open-oneplus-oneplus-13",
     "brand": "OnePlus",
     "name": "OnePlus 13",
@@ -1743,6 +1777,23 @@
     "storage": "512 GB (documented variant)"
   },
   {
+    "id": "open-motorola-motorola-edge-40",
+    "brand": "Motorola",
+    "name": "motorola edge 40",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "motorola edge 40",
+    "year": 2023,
+    "chip": "MediaTek Dimensity 8020 (documented variant)",
+    "fieldSources": {
+      "chip": "LineageOS Wiki via DeviceFarmer"
+    },
+    "ram": "8 GB (documented variant)",
+    "storage": "128 GB (documented variant)"
+  },
+  {
     "id": "open-motorola-motorola-edge-40-neo",
     "brand": "Motorola",
     "name": "motorola edge 40 neo",
@@ -1965,6 +2016,23 @@
     "storage": "32 GB (documented variant)"
   },
   {
+    "id": "open-poco-poco-c65",
+    "brand": "POCO",
+    "name": "POCO C65",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "2310fpca4g, 2310fpca4i",
+    "year": 2023,
+    "chip": "MediaTek Helio G85 (documented variant)",
+    "fieldSources": {
+      "chip": "LineageOS Wiki via DeviceFarmer"
+    },
+    "ram": "4 GB (documented variant)",
+    "storage": "128 GB (documented variant)"
+  },
+  {
     "id": "open-poco-poco-f5",
     "brand": "POCO",
     "name": "POCO F5",
@@ -2031,6 +2099,23 @@
     },
     "ram": "3 GB (documented variant)",
     "storage": "32 GB (documented variant)"
+  },
+  {
+    "id": "open-redmi-redmi-13c",
+    "brand": "Redmi",
+    "name": "Redmi 13C",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "23100rn82l, 23106rn0da, 23108rn04y, 2311drn14i",
+    "year": 2023,
+    "chip": "MediaTek Helio G85 (documented variant)",
+    "fieldSources": {
+      "chip": "LineageOS Wiki via DeviceFarmer"
+    },
+    "ram": "4 GB (documented variant)",
+    "storage": "128 GB (documented variant)"
   },
   {
     "id": "open-redmi-redmi-k60",
@@ -2878,6 +2963,23 @@
     "storage": "256 GB (documented variant)"
   },
   {
+    "id": "open-xiaomi-xiaomi-12t",
+    "brand": "Xiaomi",
+    "name": "Xiaomi 12T",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "22071212ag",
+    "year": 2022,
+    "chip": "MediaTek Dimensity 8100 Ultra (documented variant)",
+    "fieldSources": {
+      "chip": "LineageOS Wiki via DeviceFarmer"
+    },
+    "ram": "8 GB (documented variant)",
+    "storage": "128 GB (documented variant)"
+  },
+  {
     "id": "open-xiaomi-xiaomi-12t-pro",
     "brand": "Xiaomi",
     "name": "Xiaomi 12T Pro",
@@ -3722,6 +3824,23 @@
       "chip": "LineageOS Wiki via DeviceFarmer"
     },
     "ram": "8 GB (documented variant)",
+    "storage": "128 GB (documented variant)"
+  },
+  {
+    "id": "open-oneplus-oneplus-nord-ce-5g",
+    "brand": "OnePlus",
+    "name": "OnePlus Nord CE 5G",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "eb2101, eb2103",
+    "year": 2021,
+    "chip": "Qualcomm SM7225 Snapdragon 750G (documented variant)",
+    "fieldSources": {
+      "chip": "LineageOS Wiki via DeviceFarmer"
+    },
+    "ram": "6 GB (documented variant)",
     "storage": "128 GB (documented variant)"
   },
   {
@@ -10125,7 +10244,7 @@
     "jack": "3.5mm",
     "gps": "Built-in GPS, A-GPS, BeiDou, GLONASS, and Galileo positioning systems",
     "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-20T07:23:16.461Z",
+    "verifiedAt": "2026-12-01T08:30:45.252Z",
     "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -10164,7 +10283,7 @@
     "jack": "3.5mm",
     "gps": "Built-in GPS, A-GPS, BeiDou, GLONASS, and Galileo positioning systems",
     "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-20T07:23:17.527Z",
+    "verifiedAt": "2026-12-01T08:30:45.394Z",
     "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -10172,18 +10291,18 @@
     "brand": "OPPO",
     "name": "A18",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a18/specs/",
+    "sourceUrl": "https://www.oppo.com/en/smartphones/series-a/a18/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "cph2591",
-    "dimensions": "about 16.37cm × about 7.5cm × about 0.816cm",
+    "dimensions": "about 163.74mm × about 75.03mm × about 8.16mm",
     "weight": "about 188g",
-    "storage": "64 GB (regional configuration)",
+    "storage": "128 GB (regional configuration)",
     "ram": "4 GB (regional configuration)",
     "ramType": "LPDDR4x @ 1800MHz 2×16bit",
     "storageType": "EMMC5.1",
     "cardSlot": "Supported",
-    "screen": "16.66cm LCD",
+    "screen": "6.56\" LCD",
     "resolution": "HD+ (1612x720)",
     "refreshRate": "90/60Hz",
     "brightness": "Max in direct sunlight: 720nits",
@@ -10195,15 +10314,15 @@
     "selfie": "5MP; f/2.2; FOV 76.8°; 3P lens; FF supported",
     "biometrics": "Supported; Supported",
     "sim": "Nano-SIM card",
-    "bands": "GSM: 850/900/1800MHzWCDMA: Bands 1/5/8FDD-LTE: Bands 1/3/5/8TD-LTE: Bands 38/40/41",
+    "bands": "[Version 1]GSM: 850/900/1800/1900MHzWCDMA: Bands 1/5/8FDD-LTE: Bands 1/3/5/7/8/20/28TD-LTE: Bands 38/40/41 [Version 2]GSM: 850/900/1800MHz WCDMA: Bands 1/5/8 FDD-LTE: Bands 1/3/5/8 TD-LTE: Bands 38/40/41",
     "wifi": "Wi-Fi 5 (802.11ac), 802.11a/b/g/n/; WLAN 2.4G/WLAN 5G; WLAN Display; WLAN tethering; 1x1SOSO; Wi-Fi 5GHz 80MHz",
     "bluetooth": "Bluetooth® 5.3, Bluetooth® Low Energy",
     "usb": "USB Type-C",
     "jack": "3.5mm",
     "gps": "Beidou: B11; GPS: L1; GLONASS: G1; Galileo: E1; QZSS: L1",
-    "verifiedSource": "OPPO IN",
-    "verifiedAt": "2026-11-27T07:26:26.785Z",
-    "variantDetails": "Specifications from OPPO IN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "OPPO EN",
+    "verifiedAt": "2026-12-01T08:30:45.525Z",
+    "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-lenovo-a1900",
@@ -10633,7 +10752,7 @@
     "nfc": "Not supported",
     "gps": "BeiDou, GPS, GLONASS, Galileo, and QZSS",
     "verifiedSource": "OPPO PK",
-    "verifiedAt": "2026-11-20T07:23:03.471Z",
+    "verifiedAt": "2026-12-01T08:30:31.332Z",
     "variantDetails": "Specifications from OPPO PK; hardware, memory, networks and software can differ by region."
   },
   {
@@ -10684,7 +10803,7 @@
     "nfc": "Supported",
     "gps": "BeiDou: B1I; GPS: L1; GLONASS: G1; Galileo: E1; QZSS: L1",
     "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-20T07:23:17.356Z",
+    "verifiedAt": "2026-12-01T08:30:45.316Z",
     "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -10745,7 +10864,7 @@
     "nfc": "Supported",
     "gps": "BeiDou: B1I; GPS: L1; GLONASS: G1; Galileo: E1 ; QZSS: L1",
     "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-20T07:23:17.136Z",
+    "verifiedAt": "2026-12-01T08:30:45.495Z",
     "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -11335,7 +11454,7 @@
     "nfc": "Supported",
     "gps": "Beidou: B11; GPS: L1; GLONASS: G1; Galileo: E1; QZSS: L1",
     "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-20T07:23:18.935Z",
+    "verifiedAt": "2026-12-01T08:30:46.801Z",
     "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -11543,18 +11662,18 @@
     "brand": "OPPO",
     "name": "A3x",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a3x/specs/",
+    "sourceUrl": "https://www.oppo.com/pk/smartphones/series-a/a3x/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "cph2641",
-    "dimensions": "about 16.58cm × about 7.61cm × about 0.77cm",
+    "dimensions": "about 165.77mm × about 76.08mm × about 7.68mm",
     "weight": "about 186g",
     "storage": "64 GB (regional configuration)",
     "ram": "4 GB (regional configuration)",
     "ramType": "LPDDR4X@2133MHz, 2 × 16 bits",
     "storageType": "eMMC 5.1",
     "cardSlot": "Supported",
-    "screen": "16.94cm LCD",
+    "screen": "6.67\" LCD",
     "resolution": "HD + (1604 × 720)",
     "refreshRate": "Maximum: 90Hz",
     "brightness": "Maximum brightness under sunlight: 1000nits",
@@ -11563,20 +11682,20 @@
     "cpu": "8 cores",
     "gpu": "Adreno 610@1050MHz",
     "battery": "Typical value: 5100mAh/19.95WhRated value: 4970mAh/19.44Wh",
-    "charging": "SUPERVOOCTM 2.0, 45W(11V/4.1A), PPS, 45W(11V/4.1A) (only supported for EU)",
+    "charging": "SUPERVOOCTM 2.0, 45W(11V/4.1A)",
     "camera": "Main camera: 8MP; f/2; FOV 78°; 4P lens; AF; open-loop focus motor",
     "selfie": "5MP; f/2.2, FOV 78°; 3P lens; FF",
     "biometrics": "Supported; Supported",
     "sim": "Nano-SIM Card/Nano-USIM Card",
-    "bands": "GSM: 850/900/1,800MHz WCDMA: Bands 1/5/8 LTE FDD: Bands 1/3/5/8 LTE TDD：Bands 38/40/41",
+    "bands": "GSM: 850/900/1800MHzWCDMA: Bands 1/5/8LTE FDD: Bands 1/3/5/8LTE TDD: Bands 38/40/41",
     "wifi": "Wi-Fi 5 (802.11ac), 802.11a/b/g/nWLAN 2.4G/WLAN 5GWLAN DisplayWLAN network tetheringWi-Fi 5GHz 80MHz",
     "bluetooth": "Bluetooth® 5.0, BLE",
     "usb": "USB Type-C",
-    "jack": "0.35cm",
+    "jack": "3.5mm",
     "gps": "BeiDou, GPS, GLONASS, Galileo, and QZSS",
-    "verifiedSource": "OPPO IN",
-    "verifiedAt": "2026-11-27T07:26:27.470Z",
-    "variantDetails": "Specifications from OPPO IN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "OPPO PK",
+    "verifiedAt": "2026-12-01T08:30:31.986Z",
+    "variantDetails": "Specifications from OPPO PK; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-oppo-a3x-5g",
@@ -11776,7 +11895,7 @@
     "nfc": "supported",
     "gps": "Single band: Beidou, GPS, GLONASS, Galileo, QZSS",
     "verifiedSource": "OPPO PK",
-    "verifiedAt": "2026-11-20T07:23:06.433Z",
+    "verifiedAt": "2026-12-01T08:30:32.569Z",
     "variantDetails": "Specifications from OPPO PK; hardware, memory, networks and software can differ by region."
   },
   {
@@ -11827,7 +11946,7 @@
     "nfc": "Not supported",
     "gps": "Single band: Beidou, GPS, GLONASS, Galileo",
     "verifiedSource": "OPPO PK",
-    "verifiedAt": "2026-11-20T07:23:06.053Z",
+    "verifiedAt": "2026-12-01T08:30:31.960Z",
     "variantDetails": "Specifications from OPPO PK; hardware, memory, networks and software can differ by region."
   },
   {
@@ -11868,7 +11987,7 @@
     "nfc": "Supported",
     "gps": "Beidou, GPS, GLONASS, Galileo, QZSS",
     "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-20T07:23:17.841Z",
+    "verifiedAt": "2026-12-01T08:30:47.766Z",
     "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -12329,7 +12448,7 @@
     "nfc": "Supports HCE and UICCMulti-function NFC: HCE and NFC-SIM",
     "gps": "GPS, BDS, GLONASS, Galileo, and QZSS",
     "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-20T07:23:19.184Z",
+    "verifiedAt": "2026-12-01T08:30:47.650Z",
     "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -12389,7 +12508,7 @@
     "nfc": "Supported",
     "gps": "Beidou: B11; GPS: L1; GLONASS: G1; Galileo: E1; QZSS: L1",
     "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-20T07:23:20.796Z",
+    "verifiedAt": "2026-12-01T08:30:48.232Z",
     "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -12520,7 +12639,7 @@
     "nfc": "Supported",
     "gps": "Single band: Beidou, GPS, GLONASS, Galileo, QZSS",
     "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-20T07:23:20.823Z",
+    "verifiedAt": "2026-12-01T08:30:48.207Z",
     "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -12561,7 +12680,7 @@
     "nfc": "Supported",
     "gps": "Single band: Beidou, GPS, GLONASS, Galileo, QZSS",
     "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-20T07:23:21.550Z",
+    "verifiedAt": "2026-12-01T08:30:48.445Z",
     "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -12612,7 +12731,7 @@
     "nfc": "Unsupported",
     "gps": "Single band: Beidou, GPS, GLONASS, Galileo, QZSS",
     "verifiedSource": "OPPO PK",
-    "verifiedAt": "2026-11-20T07:23:07.065Z",
+    "verifiedAt": "2026-12-01T08:30:33.897Z",
     "variantDetails": "Specifications from OPPO PK; hardware, memory, networks and software can differ by region."
   },
   {
@@ -12653,7 +12772,7 @@
     "nfc": "Unsupported",
     "gps": "Beidou, GPS, GLONASS, Galileo, QZSS",
     "verifiedSource": "OPPO PK",
-    "verifiedAt": "2026-11-20T07:23:07.038Z",
+    "verifiedAt": "2026-12-01T08:30:34.908Z",
     "variantDetails": "Specifications from OPPO PK; hardware, memory, networks and software can differ by region."
   },
   {
@@ -12694,7 +12813,7 @@
     "nfc": "Supported",
     "gps": "Beidou, GPS, GLONASS, Galileo, QZSS",
     "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-20T07:23:21.965Z",
+    "verifiedAt": "2026-12-01T08:30:49.004Z",
     "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -12735,7 +12854,7 @@
     "nfc": "Supported",
     "gps": "Single band: Beidou, GPS, GLONASS, Galileo, QZSS",
     "verifiedSource": "OPPO PK",
-    "verifiedAt": "2026-11-20T07:23:06.879Z",
+    "verifiedAt": "2026-12-01T08:30:33.917Z",
     "variantDetails": "Specifications from OPPO PK; hardware, memory, networks and software can differ by region."
   },
   {
@@ -12776,7 +12895,7 @@
     "nfc": "Supported",
     "gps": "BeiDou: B1I; GPS: L1; GLONASS: G1; Galileo: E1a ; QZSS: L1",
     "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-20T07:23:22.204Z",
+    "verifiedAt": "2026-12-01T08:30:50.389Z",
     "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -13034,18 +13153,18 @@
     "brand": "OPPO",
     "name": "A6c",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a6c/specs/",
+    "sourceUrl": "https://www.oppo.com/pk/smartphones/series-a/a6c/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "cph2895, pmc110",
-    "dimensions": "about 16.65cm × about 7.82cm × about 0.90cm",
+    "dimensions": "about 166.48mm × about 78.23mm × about 8.95mm",
     "weight": "about 215g",
     "storage": "64 GB (regional configuration)",
     "ram": "4 GB (regional configuration)",
     "ramType": "LPDDR4X",
     "storageType": "UFS 2.2",
     "cardSlot": "Supported",
-    "screen": "17.15 cm LCD",
+    "screen": "6.75 inches LCD",
     "resolution": "HD+ 1570×720 Pixels",
     "refreshRate": "Maximum: 120Hz",
     "brightness": "Normal brightness: 700 nits(Typical)HBM: 900 nits(Typical)",
@@ -13063,12 +13182,12 @@
     "wifi": "Wi-Fi 5 (802.11ac) supported 802.11a/b/g/n supported Wi-Fi Display supported WLAN Tethering supported",
     "bluetooth": "Bluetooth® 5.2, Low Energy",
     "usb": "USB Type-C",
-    "jack": "0.35cm jack",
+    "jack": "3.5 mm jack",
     "nfc": "Unsupported",
     "gps": "Beidou, GPS, GLONASS, Galileo, QZSS",
-    "verifiedSource": "OPPO IN",
-    "verifiedAt": "2026-11-27T07:26:31.420Z",
-    "variantDetails": "Specifications from OPPO IN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "OPPO PK",
+    "verifiedAt": "2026-12-01T08:30:35.274Z",
+    "variantDetails": "Specifications from OPPO PK; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-oppo-a6k",
@@ -13107,7 +13226,7 @@
     "nfc": "Unsupported",
     "gps": "GPS, GLONASS, BDS, Galileo, QZSS",
     "verifiedSource": "OPPO PK",
-    "verifiedAt": "2026-11-20T07:23:09.149Z",
+    "verifiedAt": "2026-12-01T08:30:35.053Z",
     "variantDetails": "Specifications from OPPO PK; hardware, memory, networks and software can differ by region."
   },
   {
@@ -13148,7 +13267,7 @@
     "nfc": "Supported",
     "gps": "Beidou, GPS, GLONASS, Galileo, QZSS",
     "verifiedSource": "OPPO PK",
-    "verifiedAt": "2026-11-20T07:23:09.304Z",
+    "verifiedAt": "2026-12-01T08:30:36.143Z",
     "variantDetails": "Specifications from OPPO PK; hardware, memory, networks and software can differ by region."
   },
   {
@@ -13156,41 +13275,41 @@
     "brand": "OPPO",
     "name": "A6s 5G",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a6s-5g/specs/",
+    "sourceUrl": "https://www.oppo.com/en/smartphones/series-a/a6s-5g/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "cph2789, cph2889",
-    "dimensions": "about 16.66cm × about 7.85cm × about 0.86cm",
-    "weight": "about 212g",
+    "dimensions": "about 166.61mm × about 78.51mm × about 8.61mm",
+    "weight": "about 216g",
     "storage": "128 GB (regional configuration)",
-    "ram": "4 GB (regional configuration)",
+    "ram": "6 GB (regional configuration)",
     "ramType": "LPDDR4X",
     "storageType": "UFS 2.2",
     "cardSlot": "Supported",
-    "screen": "17.15cm LCD",
+    "screen": "6.75 inches LCD",
     "resolution": "HD+ 1570 × 720 Pixels",
     "refreshRate": "Maximum: 120Hz",
-    "brightness": "Normal brightness: 700nits (Typical) HBM: 1125nits (Typical)",
+    "brightness": "Normal brightness: 900nits (Typical) HBM: 1125nits (Typical)",
     "pixelDensity": "256 PPI",
     "chip": "MediaTek Dimensity 6300",
     "cpu": "8 cores",
     "gpu": "ARM Mali-G57 MC2@1072MHz",
-    "battery": "6500mAh/25.22Wh (Typical) 6335mAh/24.58Wh (Rated)",
-    "charging": "Supports (Max): 45W SUPERVOOCTM Compatible with: 33W and below SUPERVOOCTM, 33W PPS, 13.5W PD",
+    "battery": "7000mAh/27.44Wh (Typical) 6830mAh/26.78Wh (Rated)",
+    "charging": "Supports (Max): 80W SUPERVOOCTMCompatible with: 67W and below SUPERVOOCTM, 33W PPS, 13.5W PD",
     "camera": "Wide angle: 50MP; f/1.8; FOV 76°; 5P lens; AF supported Monochrome: 2MP; f/2.4; FOV 89°; 3P lens",
-    "selfie": "5MP; f/2.2; FOV 77°; 3P lens",
+    "selfie": "16MP; f/2.4; FOV 85°; 4P lens",
     "biometrics": "Supported; Supported",
     "sim": "Nano-SIM card, Nano-USIM card",
-    "bands": "GSM: 900/1800MHz WCDMA: Band 1/8 LTE FDD: Band 1/3/5/8/19/28B LTE TDD: Band 38/40/41/42/48 5G NR: n1/n3/n5/n8/n28B/n38/n40/n41/n48/n77/n78",
+    "bands": "GSM: 850/900/1800/1900MHz WCDMA: Band 1/2/4/5/6/8/19 LTE FDD: Band 1/2/3/4/5/7/8/12/13/17/18/19/20/26/28/66/71 LTE TDD: Band 38/39/40/41/42/48 5G NR: n1/n2/n3/n5/n7/n8/n12/n20/n26/n28/n38/n40/n41/n48/n66/n71/n77/n78",
     "wifi": "Wi-Fi 5 (802.11ac) supported 802.11a/b/g/n supported Wi-Fi Display supported WLAN Tethering supported",
     "bluetooth": "Bluetooth® 5.4, Low Energy",
     "usb": "USB Type-C",
-    "jack": "0.35cm jack",
-    "nfc": "Unsupported",
-    "gps": "GPS, GLONASS, BDS, Galileo, QZSS",
-    "verifiedSource": "OPPO IN",
-    "verifiedAt": "2026-11-27T07:26:32.517Z",
-    "variantDetails": "Specifications from OPPO IN; hardware, memory, networks and software can differ by region."
+    "jack": "Type-C",
+    "nfc": "Supported",
+    "gps": "Beidou, GPS, GLONASS, Galileo, QZSS",
+    "verifiedSource": "OPPO EN",
+    "verifiedAt": "2026-12-01T08:30:50.420Z",
+    "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-oppo-a6s-pro-5g",
@@ -13239,7 +13358,7 @@
     "nfc": "Unsupported",
     "gps": "Beidou, GPS, GLONASS, Galileo, QZSS",
     "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-24T07:24:02.708Z",
+    "verifiedAt": "2026-12-01T08:30:51.082Z",
     "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -13280,7 +13399,7 @@
     "nfc": "Supported",
     "gps": "Beidou, GPS, GLONASS, Galileo, QZSS",
     "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-20T07:23:22.691Z",
+    "verifiedAt": "2026-12-01T08:30:51.927Z",
     "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -13321,7 +13440,7 @@
     "nfc": "Supported",
     "gps": "Beidou, GPS, GLONASS, Galileo, QZSS",
     "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-24T07:24:01.917Z",
+    "verifiedAt": "2026-12-01T08:30:51.030Z",
     "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -13362,7 +13481,7 @@
     "nfc": "Supported",
     "gps": "Beidou, GPS, GLONASS, Galileo, QZSS",
     "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-24T07:24:01.726Z",
+    "verifiedAt": "2026-12-01T08:30:51.055Z",
     "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -13370,18 +13489,18 @@
     "brand": "OPPO",
     "name": "A6x",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a6x/specs/",
+    "sourceUrl": "https://www.oppo.com/pk/smartphones/series-a/a6x/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "cph2819",
-    "dimensions": "about 16.66cm × about 7.85cm × about 0.86cm",
+    "dimensions": "about 166.61mm × about 78.51mm × about 8.61mm",
     "weight": "about 210g",
     "storage": "64 GB (regional configuration)",
     "ram": "4 GB (regional configuration)",
     "ramType": "LPDDR4X",
     "storageType": "UFS 2.2",
     "cardSlot": "Supported",
-    "screen": "17.15cm LCD",
+    "screen": "6.75 inches LCD",
     "resolution": "HD+ 1570 × 720 Pixels",
     "refreshRate": "Maximum: 120Hz",
     "brightness": "Normal brightness: 800nits (Typical) HBM: 1125nits (Typical)",
@@ -13399,30 +13518,30 @@
     "wifi": "Wi-Fi 5 (802.11ac) supported 802.11a/b/g/n supported Wi-Fi Display supported WLAN Tethering supported",
     "bluetooth": "Bluetooth® 5.0, Low Energy",
     "usb": "Type-C",
-    "jack": "0.35cm jack",
+    "jack": "3.5mm jack",
     "nfc": "Unsupported",
     "gps": "Beidou, GPS, GLONASS, Galileo, QZSS",
-    "verifiedSource": "OPPO IN",
-    "verifiedAt": "2026-11-27T07:26:32.363Z",
-    "variantDetails": "Specifications from OPPO IN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "OPPO PK",
+    "verifiedAt": "2026-12-01T08:30:36.124Z",
+    "variantDetails": "Specifications from OPPO PK; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-oppo-a6x-5g",
     "brand": "OPPO",
     "name": "A6x 5G",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a6x-5g/specs/",
+    "sourceUrl": "https://www.oppo.com/en/smartphones/series-a/a6x-5g/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "cph2783, cph2823",
-    "dimensions": "about 16.66cm × about 7.85cm × about 0.86cm",
+    "dimensions": "about 166.61mm × about 78.51mm × about 8.61mm",
     "weight": "about 212g",
-    "storage": "64 GB (regional configuration)",
+    "storage": "128 GB (regional configuration)",
     "ram": "4 GB (regional configuration)",
     "ramType": "LPDDR4X",
     "storageType": "UFS 2.2",
     "cardSlot": "Supported",
-    "screen": "17.15cm LCD",
+    "screen": "6.75 inches LCD",
     "resolution": "HD+ 1570 × 720 Pixels",
     "refreshRate": "Maximum: 120Hz",
     "brightness": "Normal brightness: 700nits (Typical)HBM: 1125nits (Typical)",
@@ -13430,22 +13549,22 @@
     "chip": "MediaTek Dimensity 6300",
     "cpu": "8 cores",
     "gpu": "ARM Mali-G57 MC2@1072MHz",
-    "battery": "6500mAh/25.22Wh (Typical) 6335mAh/24.58Wh (Rated)",
-    "charging": "Supports (Max): 45W SUPERVOOCTMCompatible with: 33W and below SUPERVOOCTM, 33W PPS, 13.5W PD",
-    "camera": "Wide angle: 13MP; f/2.2; FOV 77°; 4P lens; AF supported",
-    "selfie": "5M; f/2.2; FOV 77°; 3P lens",
+    "battery": "6500mAh/25.22Wh (Typical)6335mAh/24.58Wh (Rated)",
+    "charging": "Unsupported",
+    "camera": "Wide angle: 50MP; f/1.8; FOV 76°; 5P lens; AF supported Monochrome: 2MP; f/2.4; FOV 89°; 3P lens",
+    "selfie": "5MP; f/2.2; FOV 77°; 3P lens",
     "biometrics": "Supported; Supported",
     "sim": "Nano-SIM card, Nano-USIM card",
-    "bands": "GSM: 900/1800MHz WCDMA: Band 1/8 LTE FDD: Band 1/3/5/8/19/28B LTE TDD: Band 38/40/41/42/48 5G NR: n1/n3/n5/n8/n28B/n38/n40/n41/n48/n77/n78",
+    "bands": "GSM: 850/900/1800/1900MHz WCDMA: Band 1/2/4/5/6/8/19 LTE FDD: Band 1/2/3/4/5/7/8/12/13/17/18/19/20/26/28/66/71 LTE TDD: Band 38/39/40/41/42/48 5G NR: n1/n2/n3/n5/n7/n8/n12/n20/n26/n28/n38/n40/n41/n48/n66/n71/n77/n78",
     "wifi": "Wi-Fi 5 (802.11ac) supported 802.11a/b/g/n supported Wi-Fi Display supported WLAN Tethering supported",
     "bluetooth": "Bluetooth® 5.4, Low Energy",
     "usb": "USB Type-C",
-    "jack": "0.35cm jack",
-    "nfc": "Unsupported",
+    "jack": "3.5mm jack",
+    "nfc": "Supported",
     "gps": "Beidou, GPS, GLONASS, Galileo, QZSS",
-    "verifiedSource": "OPPO IN",
-    "verifiedAt": "2026-11-27T07:26:31.551Z",
-    "variantDetails": "Specifications from OPPO IN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "OPPO EN",
+    "verifiedAt": "2026-12-01T08:30:50.890Z",
+    "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-alcatel-a7",
@@ -13482,14 +13601,14 @@
     "brand": "OPPO",
     "name": "A7 Pro 5G",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/en/smartphones/series-a/a7-pro-5g/specs/",
+    "sourceUrl": "https://www.oppo.com/pk/smartphones/series-a/a7-pro-5g/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "cph2931, pye110",
     "dimensions": "about 159.08mm × about 75.81mm × about 8.80mm",
     "weight": "about 205g",
     "storage": "128 GB (regional configuration)",
-    "ram": "6 GB (regional configuration)",
+    "ram": "8 GB (regional configuration)",
     "ramType": "LPDDR4X",
     "storageType": "UFS 2.2",
     "cardSlot": "Supported",
@@ -13507,16 +13626,16 @@
     "selfie": "50MP; f/2.1; FOV 100°; 5P lens; AF supported",
     "biometrics": "Under-screen fingerprint; Supported",
     "sim": "Nano-SIM card, Nano-USIM card",
-    "bands": "[Version 1] GSM: 850/900/1800/1900MHz WCDMA: Band 1/2/4/5/6/8/19 LTE FDD: Band 1/2/3/4/5/7/8/12/13/17/18/19/20/26/28/66/71 LTE TDD: Band 38/39/40/41/42/48 5G NR: n1/n2/n3/n5/n7/n8/n12/n20/n26/n28/n38/n40/n41/n48/n66/n71/n77/n78 [Version 2] GSM: 900/1800MHz WCDMA: Band 900/2100MHz LTE FDD: Band 1/3/5/8/28 LTE TDD: Band 40/41 5G NR: n1/n3/n5/n8/n28/n40/n41",
+    "bands": "GSM: 850/900/1800/1900MHzWCDMA: Band 1/2/4/5/6/8/19LTE FDD: Band 1/2/3/4/5/7/8/12/13/17/18/19/20/26/28/66/71LTE TDD: Band 38/39/40/41/42/485G NR: n1/n2/n3/n5/n7/n8/n12/n20/n26/n28/n38/n40/n41/n48/n66/n71/n77/n78",
     "wifi": "Wi-Fi 5 (802.11ac) supported 802.11a/b/g/n supported Wi-Fi Display supported WLAN Tethering supported",
     "bluetooth": "Bluetooth® 5.4, Low Energy",
     "usb": "USB Type-C",
     "jack": "Type-C headphones, supported Type-C digital headphones, not supported Type-C analog headphones",
     "nfc": "Supported",
     "gps": "Beidou, GPS, GLONASS, Galileo, QZSS",
-    "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-24T07:24:04.278Z",
-    "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "OPPO PK",
+    "verifiedAt": "2026-12-01T08:30:36.107Z",
+    "variantDetails": "Specifications from OPPO PK; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-oppo-a7-pro-max-5g",
@@ -13556,7 +13675,7 @@
     "nfc": "Supported",
     "gps": "GPS, GLONASS, BDS, Galileo, QZSS",
     "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-24T07:24:04.241Z",
+    "verifiedAt": "2026-12-01T08:30:52.208Z",
     "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -13598,16 +13717,6 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "lenovo a7-60hc"
-  },
-  {
-    "id": "open-blackview-a70",
-    "brand": "Blackview",
-    "name": "A70",
-    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
-    "dataLicense": "CC BY-SA 4.0",
-    "dataQuality": "open-data-identity-category-inferred",
-    "models": "a70"
   },
   {
     "id": "open-itel-a70",
@@ -13910,7 +14019,7 @@
     "jack": "3.5mm",
     "gps": "GPS, BDS, GLONASS, Galileo, and QZSS",
     "verifiedSource": "OPPO PK",
-    "verifiedAt": "2026-11-20T07:23:09.945Z",
+    "verifiedAt": "2026-12-01T08:30:36.202Z",
     "variantDetails": "Specifications from OPPO PK; hardware, memory, networks and software can differ by region."
   },
   {
@@ -13951,7 +14060,7 @@
     "nfc": "Multi-functional NFC: HCE, NFC-SIM",
     "gps": "GPS, A-GPS, BeiDou, GLONASS, GALILEO and QZSS",
     "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-24T07:24:04.597Z",
+    "verifiedAt": "2026-12-01T08:30:53.095Z",
     "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -14022,7 +14131,7 @@
     "nfc": "Supported",
     "gps": "Beidou: B1I + B1C + B2a; GPS: L1; GLONASS: G1; Galileo: E1; QZSS: L1",
     "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-24T07:24:06.343Z",
+    "verifiedAt": "2026-12-01T08:30:53.041Z",
     "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -14063,7 +14172,7 @@
     "nfc": "Supported",
     "gps": "Built-in GPS, A-GPS, BeiDou, GLONASS, GALILEO and QZSS positioning systems",
     "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-24T07:24:06.121Z",
+    "verifiedAt": "2026-12-01T08:30:53.285Z",
     "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -14144,7 +14253,7 @@
     "nfc": "Supported",
     "gps": "Beidou: B11; GPS: L1; GLONASS: G1; Galileo: E1; QZSS: L1",
     "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-24T07:24:05.338Z",
+    "verifiedAt": "2026-12-01T08:30:52.907Z",
     "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -14765,7 +14874,7 @@
     "nfc": "Supported",
     "gps": "Beidou: B1I; GPS: L1; GLONASS: G1; Galileo: E1; QZSS: L1 are supported",
     "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-24T07:24:07.087Z",
+    "verifiedAt": "2026-12-01T08:30:55.177Z",
     "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -15491,6 +15600,16 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "a601n, a601q"
+  },
+  {
+    "id": "open-alcatel-alcatel-a83-5g",
+    "brand": "Alcatel",
+    "name": "Alcatel A83 5G",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "a801m"
   },
   {
     "id": "open-alcatel-alcatel-axel",
@@ -17533,6 +17652,16 @@
     "models": "a505sh, sh-53f, sh-m33"
   },
   {
+    "id": "open-sharp-aquos-sense11",
+    "brand": "Sharp",
+    "name": "AQUOS sense11",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "a605sh, sh-53g, sh-m37"
+  },
+  {
     "id": "open-sharp-aquos-sense2",
     "brand": "Sharp",
     "name": "AQUOS sense2",
@@ -18631,6 +18760,36 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "armor 34 pro"
+  },
+  {
+    "id": "open-ulefone-armor-36-pro",
+    "brand": "Ulefone",
+    "name": "Armor 36 Pro",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "armor 36 pro"
+  },
+  {
+    "id": "open-ulefone-armor-36-ultra",
+    "brand": "Ulefone",
+    "name": "Armor 36 Ultra",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "armor 36 ultra"
+  },
+  {
+    "id": "open-ulefone-armor-37-pro",
+    "brand": "Ulefone",
+    "name": "Armor 37 Pro",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "armor 37 pro"
   },
   {
     "id": "open-ulefone-armor-6",
@@ -21507,8 +21666,8 @@
     "models": "c51"
   },
   {
-    "id": "open-oukitel-c53",
-    "brand": "Oukitel",
+    "id": "open-cubot-c53",
+    "brand": "Cubot",
     "name": "C53",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
     "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
@@ -25471,21 +25630,21 @@
     "brand": "OPPO",
     "name": "Find N2 Flip",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-n/find-n2-flip/specs/",
+    "sourceUrl": "https://www.oppo.com/en/smartphones/series-find-n/find-n2-flip/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "cph2437, pgt110",
-    "dimensions": "Expanded: about 16.62cmFolded: about 8.55cm × Expanded: about 7.52cmFolded: about 7.52cm × Expanded: about 0.745cmFolded: about 1.602cm",
+    "dimensions": "Expanded: about 166.2mmFolded: about 85.5mm × Expanded: about 75.2mmFolded: about 75.2mm × Expanded: about 7.45mmFolded: about 16.02mm",
     "weight": "about 191g",
     "storage": "256 GB (regional configuration)",
     "ram": "8 GB (regional configuration)",
     "ramType": "LPDDR5",
     "storageType": "UFS3.1",
-    "screen": "17.27cm (diagonal line)/cover screen: 8.28cm AMOLED (Flexible)",
+    "screen": "6.8 inches (diagonal line)/cover screen: 3.26 inches AMOLED (Flexible)",
     "resolution": "Main screen: FHD+(2520×1080)Secondary screen: (720×382)",
     "refreshRate": "Main screen: 120Hz, LTPO variable-frequency display, Min 1HzSecondary screen: 60Hz, Min 30Hz",
-    "brightness": "Main screen/Secondary screen: 500/500nits (Typical)Main screen/Secondary screen: Max 1200/800nits in the sunlightBrightness in an area: 1600nits on the main screen and 900nits on the secondary screen",
-    "pixelDensity": "Main screen: 403 PPISecondary screen: 250 PPI",
+    "brightness": "Main screen/Secondary screen: 500/500nits (Typical) Main screen/Secondary screen: Max 1200/800nits in the sunlight Brightness in an area: 1600nits on the main screen and 900nits on the secondary screen",
+    "pixelDensity": "Main screen: 403 PPI Secondary screen: 250 PPI",
     "chip": "Dimensity 9000+",
     "cpu": "8 cores",
     "gpu": "Arm Mali-G710 MC10 GPU",
@@ -25495,16 +25654,16 @@
     "selfie": "32MP; f/2.4; FOV 90°; 5P lens, capable of AF; open-loop focus motor",
     "biometrics": "Supported; Supported",
     "sim": "Nano-SIM card",
-    "bands": "GSM: 850/900/1800/1900MHzWCDMA: Bands 1/2/4/5/6/8/19LTE FDD: Bands 1/2/3/4/5/7/8/12/17/18/19/20/25/26/28/32/66LTE TDD: Bands 38/39/40/415G NR: n1/n2/n3/n5/n7/n8/n12/n20/n25/n28/n38/n40/n41/n66/n77/n78/n79",
+    "bands": "[Version 1]GSM: 850/900/1800/1900MHz WCDMA: Bands 1/2/4/5/6/8/19 LTE FDD: Bands 1/2/3/4/5/7/8/12/17/18/19/20/25/26/28/32/66 LTE TDD: Bands 38/39/40/41 5G NR: n1/n2/n3/n5/n7/n8/n12/n20/n25/n28/n38/n40/n41/n66/n77/n78/n79[Version 2]GSM: 900/1800MHzWCDMA: 900/2100MHzLTE FDD: Bands 1/3/5/8LTE TDD: Bands 405G NR: n1/n3/n5/n8/n40[Version 3]GSM: 900/1800MHzWCDMA: 900/2100MHzLTE FDD: 700/900/1800/2100/2600MHzLTE TDD: 2570-2620/2500-2690MHz5G NR: 700/900/1800/2100/2600/2570-2620/2500-2690/3300-3570MHz",
     "wifi": "2.4GHz, 5.1GHz, 5.8GHz",
     "bluetooth": "Bluetooth® v5.3 and Bluetooth® Low Energy",
     "usb": "USB Type-C",
     "jack": "Type-C",
     "nfc": "Supported",
     "gps": "BeiDou, GPS, GLONASS, Galileo, QZSS, NavIC",
-    "verifiedSource": "OPPO IN",
-    "verifiedAt": "2026-11-27T07:26:38.555Z",
-    "variantDetails": "Specifications from OPPO IN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "OPPO EN",
+    "verifiedAt": "2026-12-01T08:30:55.305Z",
+    "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-oppo-find-n3",
@@ -25542,7 +25701,7 @@
     "nfc": "Supported",
     "gps": "Beidou: B1I + B1C + B2a; GPS: L1 + L5; GLONASS: G1; Galileo: E1 + E5a; QZSS: L1 + L5",
     "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-24T07:24:08.133Z",
+    "verifiedAt": "2026-12-01T08:30:56.529Z",
     "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -25550,11 +25709,11 @@
     "brand": "OPPO",
     "name": "Find N3 Flip",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-n/find-n3-flip/specs/",
+    "sourceUrl": "https://www.oppo.com/en/smartphones/series-find-n/find-n3-flip/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "cph2519, pht110",
-    "dimensions": "Expanded: about 16.64cmFolded: about 8.55cm × Expanded: about 7.58cmFolded: about 7.58cm × Expanded: about 0.78cmFolded: about 1.65cm",
+    "dimensions": "Expanded: about 166.4mmFolded: about 85.5mm × Expanded: about 75.8mmFolded: about 75.8mm × Expanded: about 7.79mmFolded: about 16.45mm",
     "weight": "about 198g",
     "storage": "256 GB (regional configuration)",
     "ram": "12 GB (regional configuration)",
@@ -25562,34 +25721,34 @@
     "storageType": "UFS4.0",
     "resolution": "Main screen: FHD (2520×1080)Cover screen: SD (720×382)",
     "refreshRate": "Main screen: 120Hz, LTPO variable-frequency display, Min 1HzCover screen: 60Hz, Min 30Hz",
-    "brightness": "Main screen: 500nits (typical); cover screen: 500nits (typical)Main screen/Cover screen: Max 1200/800nits in the sunlightBrightness in an area: 1600nits on the main screen and 900nits on the cover screen",
-    "pixelDensity": "Main screen: 403 PPICover screen: 250 PPI",
+    "brightness": "Main screen: 500nits (typical); cover screen: 500nits (typical) Main screen/Cover screen: Max 1200/800nits in the sunlight Brightness in an area: 1600nits on the main screen and 900nits on the cover screen",
+    "pixelDensity": "Main screen: 403 PPI Cover screen: 250 PPI",
     "chip": "MediaTek Dimensity 9200",
     "cpu": "8 cores",
     "gpu": "ARM Immortalis-G715 MC11 @981MHz",
     "battery": "4300mAh (Typical)",
     "charging": "44W SUPERVOOCTM (11V/4A), VOOC 3.0 (5V/3A), PD (9V/1.5A)",
-    "camera": "50MP Main Camera: f/1.8; FOV 84°; 6P lens; AF supported; closed-loop focus motor; OIS32MP Telephoto Camera: f/2.0; FOV 49°; 6P lens; AF supported48MP Ultra-wide Angle Camera: f/2.2; FOV 114°; 6P lens; AF supported; macroshot at a minimum distance of 4cm",
+    "camera": "50MP Main Camera: f/1.8; FOV 84°; 6P lens; AF supported; closed-loop focus motor; OIS 32MP Telephoto Camera: f/2.0; FOV 49°; 6P lens; AF supported 48MP Ultra-wide Angle Camera: f/2.2; FOV 114°; 6P lens; AF supported; macroshot at a minimum distance of 4cm",
     "selfie": "32MP; f/2.4; FOV 90°; 5P lens; AF supported; open-loop focus motor",
     "biometrics": "Supported; Supported",
     "sim": "Nano-SIM card + eSIM",
-    "bands": "GSM: 850/900/1800/1900MHzWCDMA: Bands 1/2/4/5/6/8/19LTE FDD: Bands 1/2/3/4/5/7/8/12/17/18/19/20/26/28/66LTE TDD: Bands 38/39/40/41(2496-2690MHz)5G NR: n1/n2/n3/n5/n7/n8/n12/n20/n28/n38/n40/n41/n66/n77/n78",
+    "bands": "GSM: 850/900/1800/1900MHz WCDMA: Bands 1/2/4/5/6/8/19 LTE FDD: Bands 1/2/3/4/5/7/8/12/17/18/19/20/26/28/66 LTE TDD: Bands 38/39/40/41(2496-2690MHz) 5G NR: n1/n2/n3/n5/n7/n8/n12/n20/n28/n38/n40/n41/n66/n77/n78",
     "wifi": "2.4GHz, 5GHz",
     "bluetooth": "Bluetooth® 5.3, Bluetooth® Low Energy",
     "usb": "USB Type-C",
     "jack": "Type-C",
     "nfc": "Supported",
     "gps": "GPS: L1 + L5, GLONASS: L1, BDS: B1I + B1C + B2a + B2b, Galileo: E1 + E5a + E5b, QZSS: L1 + L5",
-    "verifiedSource": "OPPO IN",
-    "verifiedAt": "2026-11-27T07:26:38.733Z",
-    "variantDetails": "Specifications from OPPO IN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "OPPO EN",
+    "verifiedAt": "2026-12-01T08:30:56.224Z",
+    "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-oppo-find-n5",
     "brand": "OPPO",
     "name": "Find N5",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/en/smartphones/series-find-n/find-n5/specs/",
+    "sourceUrl": "https://www.oppo.com/pk/smartphones/series-find-n/find-n5/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "cph2671, pkh110, pkh120",
@@ -25603,7 +25762,7 @@
     "refreshRate": "Maximum: 120Hz",
     "brightness": "Inner screen: Normal brightness: 600nits (Typical)Peak brightness: 2100nits (Typical, 1% APL) HBM: 1400nits (Typical) Cover screen: Normal brightness: 600nits (Typical) Peak brightness: 2450nits (Typical, 1% APL) HBM: 1600nits (Typical)",
     "pixelDensity": "Inner screen: 412 PPI Cover screen: 431 PPI",
-    "chip": "Qualcomm Snapdragon® 8 Elite Mobile Platform",
+    "chip": "Qualcomm Snapdragon®️ 8 Elite Mobile Platform",
     "cpu": "7 cores",
     "gpu": "Adreno™ 830@1100MHz",
     "battery": "5600mAh (Typical) 5475mAh (Rated)",
@@ -25611,17 +25770,17 @@
     "camera": "Wide angle: 50MP; f/1.8; FOV 89°; 7P lens; AF supported; EIS supported; 2-axis OIS supported Telephoto: 50MP; f/2.7; 4P lens; AF supported; 2-axis OIS supported; Ultra-wide angle: 8MP; f/2.2; FOV 116°; 5P lens; AF supported; 2-axis OIS supported",
     "selfie": "Inner screen: 8MP; f/2.4; FOV 91°; 4P lens Cover screen: 8MP; f/2.4; FOV 91°; 4P lens",
     "biometrics": "Supported; Supported",
-    "sim": "Nano-SIM card/Nano-USIM card",
-    "bands": "[Version 1]GSM: 850/900/1800/1900MHzWCDMA: Bands 1/2/4/5/6/8/19LTE FDD: Bands 1/2/3/4/5/7/8/12/13/17/18/19/20/25/26/28/66LTE TDD: Bands 38/39/40/41/425G: n1/n2/n3/n5/n7/n8/n12/n20/n25/n26/n28/n38/n40/n41/n66/n77/n78[Version 2]2G GSM: 900/1800MHz3G WCDMA: 900/2100MHz4G LTE FDD: Bands 1/3/5/84G LTE TDD: Band 405G NR: n1/n3/n5/n8/n40",
+    "sim": "Nano-SIM card/Nano-USIM card + eSIM",
+    "bands": "GSM: 850/900/1800/1900MHz WCDMA: Bands 1/2/4/5/6/8/19 LTE FDD: Bands 1/2/3/4/5/7/8/12/13/17/18/19/20/25/26/28/66 LTE TDD: Bands 38/39/40/41/42 5G: n1/n2/n3/n5/n7/n8/n12/n20/n25/n26/n28/n38/n40/n41/n66/n77/n78",
     "wifi": "Wi-Fi 7 (802.11be), Wi-Fi 6 (802.11ax), Wi-Fi 5 (802.11ac), 802.11a/b/g/n WLAN display supported; WLAN network sharing supported Wi-Fi 2.4GHz 2 x 2 + Wi-Fi 5GHz 2 x 2 supported Wi-Fi 5GHz 160MHz, Wi-Fi 6GHz 320MHz supported 2 × 2 MIMO supported, MU-MIMO",
     "bluetooth": "Bluetooth® 5.4, Low Energy",
     "usb": "USB Type-C, USB 3.1 Gen 2",
     "jack": "USB Type-C",
     "nfc": "Supported",
     "gps": "Dual band: GPS (L1 + L5), GLONASS (G1), BDS (B1I + B1C + B2a), Galileo (E1 + E5a), QZSS (L1 + L5)",
-    "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-24T07:24:09.669Z",
-    "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "OPPO PK",
+    "verifiedAt": "2026-12-01T08:30:37.335Z",
+    "variantDetails": "Specifications from OPPO PK; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-oppo-find-n6",
@@ -25660,7 +25819,7 @@
     "nfc": "Supported",
     "gps": "BDS(B1I+B1C+B2a), GPS(L1+L5), GLONASS(G1), Galileo(E1+E5a), QZSS(L1+L5), NavIC(L5)",
     "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-24T07:24:08.635Z",
+    "verifiedAt": "2026-12-01T08:30:56.484Z",
     "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -25678,18 +25837,18 @@
     "brand": "OPPO",
     "name": "Find X10",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x10/specs/",
+    "sourceUrl": "https://www.oppo.com/en/smartphones/series-find-x/find-x10/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "cph2911, opg09, pmw110",
-    "dimensions": "about 15.65cm × about 7.43cm × about 0.84cm",
+    "dimensions": "about 156.51mm × about 74.29mm × about 8.35mm",
     "weight": "about 216g",
     "storage": "256 GB (regional configuration)",
     "ram": "12 GB (regional configuration)",
     "ramType": "LPDDR5X",
     "storageType": "UFS 4.1",
     "cardSlot": "Unsupported",
-    "screen": "16.74 cm AMOLED flexible screen",
+    "screen": "6.59 inches AMOLED flexible screen",
     "resolution": "FHD+ 2768×1272 Pixels",
     "refreshRate": "1-120Hz Adaptive, Maximum 144Hz (144Hz only works in some game scenarios)",
     "brightness": "Normal brightness: 800 nits(Typical) HBM: 2000 nits(Typical)",
@@ -25703,16 +25862,16 @@
     "selfie": "50MP; f/2.0; FOV 100°; 5P lens; AF supported",
     "biometrics": "Under-screen fingerprint; Supported",
     "sim": "Nano-SIM card, Nano-USIM card",
-    "bands": "GSM: 850/900/1800/1900MHz WCDMA: Band 1/2/4/5/6/8/19 LTE FDD: Band 1/2/3/4/5/7/8/12/13/17/18/19/20/25/26/28/32/66 LTE TDD: Band 38/39/40/41/42/48 5G NR: n1/n2/n3/n5/n7/n8/n12/n18/n20/n25/n26/n28/n38/n40/n41/n48/n66/n75/n77/n78/n79",
+    "bands": "[Version 1] GSM: 850/900/1800/1900MHz WCDMA: Band 1/2/4/5/6/8/19 LTE FDD: Band 1/2/3/4/5/7/8/12/13/17/18/19/20/25/26/28/32/66 LTE TDD: Band 38/39/40/41/42/48 5G NR: n1/n2/n3/n5/n7/n8/n12/n18/n20/n25/n26/n28/n38/n40/n41/n48/n66/n75/n77/n78/n79 [Version 2] GSM: 900/1800MHz WCDMA: Band 900/2100MHz LTE FDD: Band 1/3/5/8/28 LTE TDD: Band 40/41 5G NR: n1/n3/n5/n8/n28/n40/n41",
     "wifi": "Wi-Fi 7 (802.11be) supported Wi-Fi 6 (802.11ax) supported Wi-Fi 5 (802.11ac) supported 802.11a/b/g/n supported Wi-Fi Display supported WLAN Tethering supported Wi-Fi 2.4GHz 2×2+Wi-Fi 5GHz 2×2 concurrent supported Wi-Fi 5GHz 160MHz supported Wi-Fi 6GHz 320MHz supported 2×2 MIMO supported",
     "bluetooth": "Bluetooth® 6.2, Low Energy, BLE Audio",
     "usb": "USB Type-C, USB 3.2 Gen 1",
     "jack": "Type-C headphones: supported Type-C digital headphones, unsupported Type-C analog headphones",
     "nfc": "Supported",
     "gps": "GPS(L1+L5), GLONASS(G1), BDS(B1I+B1C+B2a+B2b), Galileo(E1+E5a+E5b), QZSS(L1+L5), NavIC(L5)",
-    "verifiedSource": "OPPO IN",
-    "verifiedAt": "2026-11-27T07:26:38.842Z",
-    "variantDetails": "Specifications from OPPO IN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "OPPO EN",
+    "verifiedAt": "2026-12-01T08:30:56.677Z",
+    "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-oppo-find-x10-e",
@@ -25729,18 +25888,18 @@
     "brand": "OPPO",
     "name": "Find X10 Pro Max",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x10-pro-max/specs/",
+    "sourceUrl": "https://www.oppo.com/en/smartphones/series-find-x/find-x10-pro-max/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "cph2913, pmx110",
-    "dimensions": "about 16.13cm × about 7.66cm × about 0.84cm",
+    "dimensions": "about 161.32mm × about 76.57mm × about 8.40mm",
     "weight": "about 233g(Luna White) about 235g(Titanium Grey)",
     "storage": "512 GB (regional configuration)",
     "ram": "12 GB (regional configuration)",
     "ramType": "LPDDR5X",
     "storageType": "UFS 4.1",
     "cardSlot": "Unsupported",
-    "screen": "17.23 cm AMOLED flexible screen",
+    "screen": "6.78 inches AMOLED flexible screen",
     "resolution": "FHD+ 2772×1272 Pixels",
     "refreshRate": "1-120Hz Adaptive, Maximum 144Hz (144Hz only works in some game scenarios)",
     "brightness": "Normal brightness: 800 nits(Typical) HBM: 2000 nits(Typical)",
@@ -25750,8 +25909,8 @@
     "gpu": "ARM Mali G2-ultra@1.8GHz",
     "battery": "8000 mAh/29.76 Wh(Typical)7790 mAh/28.98 Wh(Rated)",
     "charging": "Supports(Max): 80 W SUPERVOOCTM, 80 W UFCS.Compatible with: 67 W and below SUPERVOOCTM, 44 W third-party UFCS, 55 W PPS, 13.5 W PDSupports(Max): 50 W AIRVOOCTM",
-    "camera": "Ultra-wide angle: 200MP; f/2.2; FOV 124°; 7P lens; AF Supported Wide angle: 200MP; f/1.5; FOV 84°; 7P lens; AF Supported; Supports 2-axis OIS Telephoto: 200MP; f/2.1; FOV 34°; 3P+3P lens; AF Supported; Supports 2-axis OIS Rear Multi-Spectral: 3.2MP; f/2.4; FOV 95°; 3P lens",
-    "selfie": "50MP; f/2.0; FOV 100°; 5P lens; AF Supported",
+    "camera": "Ultra-wide angle: 200MP; f/2.2; FOV 124°; 7P lens; AF supported Wide angle: 200MP; f/1.5; FOV 84°; 7P lens; AF supported; Supports 2-axis OIS Telephoto: 200MP; f/2.1; FOV 34°; 3P+3P lens; AF supported; Supports 2-axis OIS Rear Multi-Spectral: 3.2MP; f/2.4; FOV 95°; 3P lens",
+    "selfie": "50MP; f/2.0; FOV 100°; 5P lens; AF supported",
     "biometrics": "Under-screen fingerprint; Supported",
     "sim": "Nano-SIM card, Nano-USIM card",
     "bands": "GSM: 850/900/1800/1900MHz WCDMA: Band 1/2/4/5/6/8/19 LTE FDD: Band 1/2/3/4/5/7/8/12/13/17/18/19/20/25/26/28/32/66/71 LTE TDD: Band 38/39/40/41/42/48 5G NR: n1/n2/n3/n5/n7/n8/n12/n18/n20/n25/n26/n28/n38/n40/n41/n48/n66/n71/n75/n77/n78/n79",
@@ -25761,9 +25920,9 @@
     "jack": "Type-C headphones, supported Type-C digital headphones, not supported Type-C analog headphones",
     "nfc": "Supported",
     "gps": "GPS(L1+L5), GLONASS(G1), BDS(B1I+B1C+B2a+B2b), Galileo(E1+E5a+E5b), QZSS(L1+L5), NavIC(L5)",
-    "verifiedSource": "OPPO IN",
-    "verifiedAt": "2026-11-27T07:26:39.424Z",
-    "variantDetails": "Specifications from OPPO IN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "OPPO EN",
+    "verifiedAt": "2026-12-01T08:30:56.508Z",
+    "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-oppo-find-x2",
@@ -25890,17 +26049,17 @@
     "brand": "OPPO",
     "name": "Find X8",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x8/specs/",
+    "sourceUrl": "https://www.oppo.com/en/smartphones/series-find-x/find-x8/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "cph2651, pkb110",
-    "dimensions": "about 15.74cm × about 7.43cm × about 0.79cm (Space Black, Star Grey)",
+    "dimensions": "about 157.35mm × about 74.33mm × about 7.85mm (Space Black, Star Grey)about 7.95mm (Shell Pink)",
     "weight": "about 193g",
     "storage": "256 GB (regional configuration)",
     "ram": "12 GB (regional configuration)",
     "ramType": "LPDDR5X",
     "storageType": "UFS 4.0",
-    "screen": "16.74cm (diagonal) AMOLED (Flexible)",
+    "screen": "6.59 inches (diagonal) AMOLED (Flexible)",
     "resolution": "FHD+ (2760 × 1256 Pixels)",
     "refreshRate": "Maximum: 120Hz",
     "brightness": "Normal brightness: 800nits (Typical)HBM: 1600nits (Typical)Peak brightness: 4500nits (Typical, 1%APL)",
@@ -25914,33 +26073,33 @@
     "selfie": "32MP, f/2.4, FOV 90°; 5P lens",
     "biometrics": "Supported; Supported",
     "sim": "Nano-SIM card/Nano-USIM card + eSIM",
-    "bands": "GSM: 850/900/1800/1900MHzWCDMA: Bands 1/2/4/5/6/8/19LTE FDD: Bands 1/2/3/4/5/7/8/12/17/18/19/20/26/28/66LTE TDD: Bands 38/39/40/41/425G NR: n1/n2/n3/n5/n7/n8/n12/n20/n28/n38/n40/n41/n66/n77/n78",
+    "bands": "[Version 1]GSM: 850/900/1800/1900MHzWCDMA: Bands 1/2/4/5/6/8/19LTE FDD: Bands 1/2/3/4/5/7/8/12/17/18/19/20/26/28/66LTE TDD: Bands 38/39/40/41/425G NR: n1/n2/n3/n5/n7/n8/n12/n20/n28/n38/n40/n41/n66/n77/n78[Version 2]GSM: 900/1800MHzWCDMA: 900/2100MHzLTE FDD: Bands 1/3/5/8LTE TDD: Band 405G NR: n1/n3/n5/n8/n40",
     "wifi": "Wi-Fi 6 (802.11ax), Wi-Fi 5 (802.11ac), 802.11a/b/g/n/WLAN Display supported; WLAN Tethering; Dual-Band Simultaneous supported2 × 2 MIMO, MU-MIMO supported",
     "bluetooth": "Bluetooth® 5.4, Low Energy",
     "usb": "Type-C",
     "jack": "Type-C* Only digital headphones are supported, analog headphones are not supported.",
     "nfc": "Read and write access to 13.56MHz NFC cardsNFC-SIM (in SIM1 slot) supportedHCE payment supportedHCE Access cards supported (for regions: Thailand, Indonesia, Malaysia, Philippines, Vietnam, Singapore, Mexico)eSE supported",
     "gps": "Dual band: GPS (L1+L5), GLONASS (G1), BDS (B1I+B1C+B2a+B2b), Galileo (E1+E5a+E5b), QZSS (L1+L5), NavIC (L5)",
-    "verifiedSource": "OPPO IN",
-    "verifiedAt": "2026-11-27T07:26:40.097Z",
-    "variantDetails": "Specifications from OPPO IN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "OPPO EN",
+    "verifiedAt": "2026-12-01T08:30:58.062Z",
+    "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-oppo-find-x8-pro",
     "brand": "OPPO",
     "name": "Find X8 Pro",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x8-pro/specs/",
+    "sourceUrl": "https://www.oppo.com/en/smartphones/series-find-x/find-x8-pro/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "cph2659, pkc110, pkc130",
-    "dimensions": "about 16.23cm × about 7.67cm × about 0.82cm (Space Black)about 0.83cm (Pearl White)",
+    "dimensions": "about 162.27mm × about 76.67mm × about 8.24mm (Space Black)about 8.34mm (Pearl White)",
     "weight": "about 215g",
     "storage": "512 GB (regional configuration)",
     "ram": "16 GB (regional configuration)",
     "ramType": "LPDDR5X",
     "storageType": "UFS 4.0",
-    "screen": "17.22cm (diagonal) AMOLED (Flexible)",
+    "screen": "6.78 inches (diagonal) AMOLED (Flexible)",
     "resolution": "FHD+ (2780 × 1264 Pixels)",
     "refreshRate": "Maximum: 120Hz",
     "brightness": "Normal brightness: 800nits (Typical)HBM: 1600nits (Typical)Peak brightness: 4500nits (Typical)",
@@ -25954,16 +26113,16 @@
     "selfie": "32MP, f/2.4, FOV 90°; 5P lens",
     "biometrics": "Supported; Supported",
     "sim": "Nano-SIM card/Nano-USIM card + eSIM",
-    "bands": "GSM: 850/900/1800/1900MHzWCDMA: Bands 1/2/4/5/6/8/19LTE FDD: Bands 1/2/3/4/5/7/8/12/13/17/18/19/20/25/26/28/32/66LTE TDD: Bands 38/39/40/415G NR: n1/n2/n3/n5/n7/n8/n12/n20/n25/n26/n28/n38/n40/n41/n66/n75/n77/n78",
+    "bands": "[Version 1]GSM: 850/900/1800/1900MHzWCDMA: Bands 1/2/4/5/6/8/19LTE FDD: Bands 1/2/3/4/5/7/8/12/13/17/18/19/20/25/26/28/32/66LTE TDD: Bands 38/39/40/415G NR: n1/n2/n3/n5/n7/n8/n12/n20/n25/n26/n28/n38/n40/n41/n66/n75/n77/n78[Version 2]GSM: 900/1800MHzWCDMA: 900/2100MHzLTE FDD: Bands 1/3/5/8LTE TDD: Band 405G NR: n1/n3/n5/n8/n40",
     "wifi": "Wi-Fi 7 (802.11be), Wi-Fi 6 (802.11ax), Wi-Fi 5 (802.11ac), 802.11a/b/g/n/WLAN Display supported; WLAN Tethering; Dual-Band Simultaneous supported2 × 2 MIMO, MU-MIMO supported",
     "bluetooth": "Bluetooth® 5.4, Low Energy",
     "usb": "Type-C, USB3.2 GEN1 supported",
     "jack": "Type-C* Only digital headphones are supported, analog headphones are not supported.",
     "nfc": "Read and write access to 13.56MHz NFC cardsNFC-SIM (in SIM1 slot) supportedHCE payment supportedHCE Access cards supported (for regions: Thailand, Indonesia, Malaysia, Philippines, Vietnam, Singapore, Mexico)eSE supported",
     "gps": "Dual band: GPS (L1+L5), GLONASS (G1), BDS (B1I+B1C+B2a+B2b), Galileo (E1+E5a+E5b), QZSS (L1+L5), NavIC (L5)",
-    "verifiedSource": "OPPO IN",
-    "verifiedAt": "2026-11-27T07:26:38.774Z",
-    "variantDetails": "Specifications from OPPO IN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "OPPO EN",
+    "verifiedAt": "2026-12-01T08:30:57.112Z",
+    "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-oppo-find-x8-ultra",
@@ -25990,59 +26149,59 @@
     "brand": "OPPO",
     "name": "Find X9",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x9/specs/",
+    "sourceUrl": "https://www.oppo.com/en/smartphones/series-find-x/find-x9/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "cph2797, opg07, plj110",
-    "dimensions": "about 15.70cm × about 7.39cm × about 0.80cm",
+    "dimensions": "about 156.98mm × about 73.93mm × about 7.99mm",
     "weight": "about 203g",
     "storage": "256 GB (regional configuration)",
     "ram": "12 GB (regional configuration)",
     "ramType": "LPDDR5X",
     "storageType": "UFS 4.1",
     "cardSlot": "Unsupported",
-    "screen": "16.74cm AMOLED (Flexible)",
+    "screen": "6.59inches AMOLED (Flexible)",
     "resolution": "FHD+ 2760 × 1256 Pixels",
     "refreshRate": "Maximum: 120Hz",
-    "brightness": "Normal brightness: 800nits (Typical) HBM: 1800nits (Typical)",
+    "brightness": "Normal brightness: 800nits (Typical)HBM: 1800nits (Typical)",
     "pixelDensity": "460 PPI",
     "chip": "MediaTek Dimensity 9500",
     "cpu": "8 cores",
     "gpu": "Arm@Mali Drage MC12",
     "battery": "7025mAh/26.35Wh (Typical) 6840mAh/25.65Wh (Rated)",
     "charging": "Supports (MAX): 80W SUPERVOOCTM, 80W UFCS. Compatible with: 67W and below SUPERVOOCTM, 44W third-party UFCS, 55W PPS, 11.7W PD Supports (Max): 50W AIRVOOC",
-    "camera": "Ultra-wide angle: 50MP; f/2.0; FOV 120°; 6P lens; AF supported Wide angle: 50MP; f/1.6; FOV 85°; 7P lens; AF supported; OIS supported Telephoto: 50MP; f/2.6; FOV 33°; 1G3P lens; AF supported; OIS supported Monochrome: 2MP; f/2.4; FOV 88°; 3P lens",
+    "camera": "Ultra-wide angle: 50MP; f/2.0; FOV 120°; 6P lens; AF supportedWide angle: 50MP; f/1.6; FOV 85°; 7P lens; AF supported; OIS supportedTelephoto: 50MP; f/2.6; FOV 33°; 1G3P lens; AF supported; OIS supportedMonochrome: 2MP; f/2.4; FOV 88°; 3P lens",
     "selfie": "32MP; f/2.4; FOV 90°; 5P lens",
     "biometrics": "Supported; Supported",
     "sim": "Nano-SIM card, Nano-USIM card",
-    "bands": "GSM: 850/900/1800/1900MHz WCDMA: Band 1/2/4/5/6/8/19 LTE FDD: Band 1/2/3/4/5/7/8/12/13/17/18/19/20/26/28/32/66 LTE TDD: Band 38/39/40/41/42/48 5G NR: n1/n2/n3/n5/n7/n8/n12/n20/n26/n28/n38/n40/n41/n48/n66/n75/n77/n78",
-    "wifi": "Wi-Fi 7 (802.11be) supportedWi-Fi 6 (802.11ax) supportedWi-Fi 5 (802.11ac) supported802.11a/b/g/n supportedWi-Fi Display supportedWLAN Tethering supportedWi-Fi 2.4GHz 2 × 2 + Wi-Fi 5GHz 2 × 2 concurrent supportedWi-Fi 5GHz 160MHz supported2 × 2 MIMO supported",
+    "bands": "[Version 1] GSM: 850/900/1800/1900MHz WCDMA: Band 1/2/4/5/6/8/19 LTE FDD: Band 1/2/3/4/5/7/8/12/13/17/18/19/20/26/28/32/66 LTE TDD: Band 38/39/40/41/42/48 5G NR: n1/n2/n3/n5/n7/n8/n12/n20/n26/n28/n38/n40/n41/n48/n66/n75/n77/n78 [Version 2] GSM: 900/1800MHz WCDMA: 900/2100MHz LTE FDD: Band 1/3/5/8 LTE TDD: Band 40 5G NR: n1/n3/n5/n8/n40",
+    "wifi": "Wi-Fi 7 (802.11be) supported Wi-Fi 6 (802.11ax) supported Wi-Fi 5 (802.11ac) supported 802.11a/b/g/n supported Wi-Fi Display supported WLAN Tethering supported Wi-Fi 2.4GHz 2 × 2 + Wi-Fi 5GHz 2 × 2 concurrent supported Wi-Fi 5GHz 160MHz supported Wi-Fi 6GHz 320MHz supported 2 × 2 MIMO supported",
     "bluetooth": "Bluetooth® 6.0, Low Energy, BLE Audio",
     "usb": "Type-C",
     "jack": "Type-C * Only digital headphones are supported, analog headphones are not supported.",
     "nfc": "Supported",
     "gps": "GPS (L1 + L5), GLONASS (G1), BDS (B1I + B1C + B2a + B2b), Galileo (E1 + E5a + E5b), QZSS (L1 + L5), NavIC (L5)",
-    "verifiedSource": "OPPO IN",
-    "verifiedAt": "2026-11-27T07:26:40.801Z",
-    "variantDetails": "Specifications from OPPO IN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "OPPO EN",
+    "verifiedAt": "2026-12-01T08:30:58.320Z",
+    "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-oppo-find-x9-pro",
     "brand": "OPPO",
     "name": "Find X9 Pro",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x9-pro/specs/",
+    "sourceUrl": "https://www.oppo.com/en/smartphones/series-find-x/find-x9-pro/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "cph2791, plg110, plg120",
-    "dimensions": "about 16.13cm × about 7.65cm × about 0.83cm",
+    "dimensions": "about 161.26mm × about 76.46mm × about 8.25mm",
     "weight": "about 224g",
     "storage": "512 GB (regional configuration)",
     "ram": "16 GB (regional configuration)",
     "ramType": "LPDDR5X",
     "storageType": "UFS 4.1",
     "cardSlot": "Unsupported",
-    "screen": "17.23cm AMOLED (Flexible)",
+    "screen": "6.78inches AMOLED (Flexible)",
     "resolution": "FHD+ 2772 × 1272 Pixels",
     "refreshRate": "Maximum: 120Hz",
     "brightness": "Normal brightness: 800nits (Typical) HBM: 1800nits (Typical)",
@@ -26056,98 +26215,98 @@
     "selfie": "50MP; f/2.0; FOV 90°; 5P lens; AF supported",
     "biometrics": "Supported; Supported",
     "sim": "Nano-SIM card, Nano-USIM card",
-    "bands": "GSM: 850/900/1800/1900MHz WCDMA: Band 1/2/4/5/6/8/19 LTE FDD: Band 1/2/3/4/5/7/8/12/13/17/18/19/20/25/26/28/32/66/71 LTE TDD: Band 38/39/40/41/42/48 5G NR: n1/n2/n3/n5/n7/n8/n12/n20/n25/n26/n28/n38/n40/n41/n48/n66/n71/n75/n76/n77/n78/n79",
-    "wifi": "Wi-Fi 7 (802.11be) supportedWi-Fi 6 (802.11ax) supportedWi-Fi 5 (802.11ac) supported802.11a/b/g/n supportedWi-Fi Display supportedWLAN Tethering supportedWi-Fi 2.4GHz 2 × 2 + Wi-Fi 5GHz 2 × 2 concurrent supportedWi-Fi 5GHz 160MHz supported2 × 2 MIMO supported",
+    "bands": "[Version 1] GSM: 850/900/1800/1900MHz WCDMA: Band 1/2/4/5/6/8/19 LTE FDD: Band 1/2/3/4/5/7/8/12/13/17/18/19/20/25/26/28/32/66/71 LTE TDD: Band 38/39/40/41/42/48 5G NR: n1/n2/n3/n5/n7/n8/n12/n20/n25/n26/n28/n38/n40/n41/n48/n66/n71/n75/n76/n77/n78/n79 [Version 2] GSM: 900/1800MHz WCDMA: 900/2100MHz LTE FDD: Band 1/3/5/8 LTE TDD: Band 40 5G NR: n1/n3/n5/n8/n40",
+    "wifi": "Wi-Fi 7 (802.11be) supported Wi-Fi 6 (802.11ax) supported Wi-Fi 5 (802.11ac) supported 802.11a/b/g/n supported Wi-Fi Display supported WLAN Tethering supported Wi-Fi 2.4GHz 2 × 2 + Wi-Fi 5GHz 2 × 2 concurrent supported Wi-Fi 5GHz 160MHz supported Wi-Fi 6GHz 320MHz supported 2 × 2 MIMO supported",
     "bluetooth": "Bluetooth® 6.0, Low Energy, BLE Audio",
     "usb": "Type-C, USB 3.2 Gen 1 supported",
     "jack": "Type-C * Only digital headphones are supported, analog headphones are not supported.",
     "nfc": "Supported",
     "gps": "GPS (L1 + L5), GLONASS (G1), BDS (B1I + B1C + B2a + B2b), Galileo (E1 + E5a + E5b), QZSS (L1 + L5), NavIC (L5)",
-    "verifiedSource": "OPPO IN",
-    "verifiedAt": "2026-11-27T07:26:39.901Z",
-    "variantDetails": "Specifications from OPPO IN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "OPPO EN",
+    "verifiedAt": "2026-12-01T08:30:57.252Z",
+    "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-oppo-find-x9-ultra",
     "brand": "OPPO",
     "name": "Find X9 Ultra",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x9-ultra/specs/",
+    "sourceUrl": "https://www.oppo.com/en/smartphones/series-find-x/find-x9-ultra/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "cph2841, pma110, pma120",
-    "dimensions": "about 16.32cm × about 7.70cm × about 0.87cm(Canyon Orange) about 0.91cm(Tundra Umber)",
+    "dimensions": "about 163.16mm × about 76.97mm × about 8.65mm(Canyon Orange) about 9.10mm(Tundra Umber)",
     "weight": "about 235g(Canyon Orange) about 236g(Tundra Umber)",
     "storage": "512 GB (regional configuration)",
     "ram": "12 GB (regional configuration)",
     "ramType": "LPDDR5X",
     "storageType": "UFS 4.1",
     "cardSlot": "Unsupported",
-    "screen": "17.32cm AMOLED display",
+    "screen": "6.82 inches AMOLED display",
     "resolution": "QHD+ 3168×1440 Pixels",
     "refreshRate": "1-120Hz Adaptive, Maximum 144Hz (144Hz only works in some game scenarios)",
-    "brightness": "Normal brightness: 800 nits(Typical) HBM: 1800 nits(Typical)",
+    "brightness": "Normal brightness: 800 nits(Typical)HBM: 1800 nits(Typical)",
     "pixelDensity": "510 PPI",
     "chip": "Snapdragon® 8 Elite Gen 5 Mobile Platform",
     "cpu": "8-core",
     "gpu": "Adreno™ 840@1200MHz",
     "battery": "7050 mAh/26.23 Wh(Typical) 6890 mAh/25.64 Wh(Rated)",
     "charging": "Supports(Max): 100 W SUPERVOOCTMCompatible with: 80 W and below SUPERVOOCTM, 18 W PD, 18 W QC, 55 W PPSSupports: 50 W AIRVOOCTM",
-    "camera": "Ultra-wide angle: 50MP; f/2.0; FOV 123°; 6P lens; AF supported Wide angle: 200MP; f/1.5; FOV 84°; 7P lens; AF supported; Supports 2-axis OIS Telephoto: 200MP; f/2.2; FOV 34°; Prism(OIS)+3P+3P(AF) lens; AF supported; Supports 2-axis OIS Ultra telephoto: 50MP; f/3.5; FOV 11°; 1G3P+PRISM lens; AF supported; Supports 2-axis OIS Monochrome: 3.2MP; f/2.4; FOV 95°; 3P lens",
+    "camera": "Ultra-wide angle: 50MP; f/2.0; FOV 123°; 6P lens; AF supportedWide angle: 200MP; f/1.5; FOV 84°; 7P lens; AF supported; Supports 2-axis OISTelephoto: 200MP; f/2.2; FOV 34°; Prism(OIS)+3P+3P(AF) lens; AF supported; Supports 2-axis OISUltra telephoto: 50MP; f/3.5; FOV 11°; 1G3P+PRISM lens; AF supported; Supports 2-axis OISMonochrome: 3.2MP; f/2.4; FOV 95°; 3P lens",
     "selfie": "50MP; f/2.4; FOV 90°; 5P lens; AF supported",
     "biometrics": "Under-screen fingerprint; Supported",
     "sim": "Nano-SIM card, Nano-USIM card",
-    "bands": "GSM: 850/900/1800/1900MHzWCDMA: Band 1/2/4/5/6/8/19LTE FDD: Band 1/2/3/4/5/7/8/12/13/17/18/19/20/25/26/28/32/66/71LTE TDD: Band 38/39/40/41/425G NR: n1/n2/n3/n5/n7/n8/n12/n20/n25/n26/n28/n38/n40/n41/n66/n71/n75/n77/n78/n79",
-    "wifi": "Wi-Fi 7 (802.11be) supportedWi-Fi 6 (802.11ax) supportedWi-Fi 5 (802.11ac) supported802.11a/b/g/n supportedWi-Fi Display supportedWLAN Tethering supportedWi-Fi 2.4GHz 2×2+Wi-Fi 5GHz 2×2 concurrent supportedWi-Fi 5GHz 160MHz supported2×2 MIMO supported",
+    "bands": "[Version 1] GSM: 850/900/1800/1900MHz WCDMA: Band 1/2/4/5/6/8/19 LTE FDD: Band 1/2/3/4/5/7/8/12/13/17/18/19/20/25/26/28/32/66/71 LTE TDD: Band 38/39/40/41/42 5G NR: n1/n2/n3/n5/n7/n8/n12/n20/n25/n26/n28/n38/n40/n41/n66/n71/n75/n77/n78/n79 [Version 2] GSM: 900/1800MHz WCDMA: Band 900/2100MHz LTE FDD: Band 1/3/5/8 LTE TDD: Band 40 5G NR: n1/n3/n5/n8/n40",
+    "wifi": "Wi-Fi 7 (802.11be) supported Wi-Fi 6 (802.11ax) supported Wi-Fi 5 (802.11ac) supported 802.11a/b/g/n supported Wi-Fi Display supported WLAN Tethering supported Wi-Fi 2.4GHz 2×2+Wi-Fi 5GHz 2×2 concurrent supported Wi-Fi 5GHz 160MHz supported Wi-Fi 6GHz 320MHz supported 2×2 MIMO supported",
     "bluetooth": "Bluetooth® 6.0, Low Energy",
     "usb": "USB Type-C, USB 3.2 Gen 1",
     "jack": "Type-C headphones, supported Type-C digital headphones, not supported Type-C analog headphones",
     "nfc": "Supported",
     "gps": "GPS(L1+L5), GLONASS(G1), BDS(B1I+B1C+B2a), Galileo(E1+E5a), QZSS(L1+L5), NavIC(L5)",
-    "verifiedSource": "OPPO IN",
-    "verifiedAt": "2026-11-27T07:26:40.829Z",
-    "variantDetails": "Specifications from OPPO IN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "OPPO EN",
+    "verifiedAt": "2026-12-01T08:30:56.957Z",
+    "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-oppo-find-x9s",
     "brand": "OPPO",
     "name": "Find X9s",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x9s/specs/",
+    "sourceUrl": "https://www.oppo.com/en/smartphones/series-find-x/find-x9s/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "cph2873",
-    "dimensions": "about 15.70cm × about 7.39cm × about 0.80cm",
+    "dimensions": "about 156.98mm × about 73.93mm × about 7.99mm",
     "weight": "about 202g",
     "storage": "256 GB (regional configuration)",
     "ram": "12 GB (regional configuration)",
     "ramType": "LPDDR5X",
     "storageType": "UFS 4.1",
     "cardSlot": "Unsupported",
-    "screen": "16.74cm AMOLED display",
+    "screen": "6.59 inches AMOLED display",
     "resolution": "FHD+ 2760×1256 Pixels",
     "refreshRate": "Maximum 120Hz",
-    "brightness": "Normal brightness: 800 nits(Typical) HBM: 1800 nits(Typical)",
+    "brightness": "Normal brightness: 800 nits(Typical)HBM: 1800 nits(Typical)",
     "pixelDensity": "460 PPI",
     "chip": "MediaTek Dimensity 9500s",
     "cpu": "8-core",
     "gpu": "Immortalis G925 MC12@1612 MHz",
-    "battery": "7025 mAh/26.35 Wh(Typical) 6840 mAh/25.65 Wh(Rated)",
-    "charging": "Supports(Max): 80 W SUPERVOOCTM Compatible with: 67 W and below SUPERVOOCTM, 55 W PPS, 13.5 W PD",
-    "camera": "Ultra-wide angle: 50MP; f/2.0; FOV 120°; 6P lens; AF supported Wide angle: 50MP; f/1.8; FOV 84°; 6P lens; AF supported; Supports 2-axis OIS Telephoto: 50MP; f/2.6; FOV 33°; 1G3P lens; AF supported; Supports 2-axis OIS",
+    "battery": "7025 mAh/26.35 Wh(Typical)6840 mAh/25.65 Wh(Rated)",
+    "charging": "Supports(Max): 80 W SUPERVOOCTMCompatible with: 67 W and below SUPERVOOCTM, 55 W PPS, 13.5 W PD",
+    "camera": "Ultra-wide angle: 50MP; f/2.0; FOV 120°; 6P lens; AF supportedWide angle: 50MP; f/1.8; FOV 84°; 6P lens; AF supported; Supports 2-axis OISTelephoto: 50MP; f/2.6; FOV 33°; 1G3P lens; AF supported; Supports 2-axis OIS",
     "selfie": "32MP; f/2.4; FOV 90°; 5P lens",
     "biometrics": "Under-screen fingerprint; Supported",
     "sim": "Nano-SIM card, Nano-USIM card",
-    "bands": "GSM: 850/900/1800/1900MHzWCDMA: Band 1/2/4/5/6/8/19LTE FDD: Band 1/2/3/4/5/7/8/12/17/18/19/20/26/28/32/66LTE TDD: Band 38/39/40/41/42/485G NR: n1/n2/n3/n5/n7/n8/n12/n20/n26/n28/n38/n40/n41/n48/n66/n75/n77/n78",
-    "wifi": "Wi-Fi 7 (802.11be) supportedWi-Fi 6 (802.11ax) supportedWi-Fi 5 (802.11ac) supported802.11a/b/g/n supportedWLAN Tethering supportedWi-Fi 2.4GHz 2×2+Wi-Fi 5GHz 2×2 concurrent supportedWi-Fi 5GHz 160MHz supported2×2 MIMO supported",
+    "bands": "[Version 1] GSM: 850/900/1800/1900MHz WCDMA: Band 1/2/4/5/6/8/19 LTE FDD: Band 1/2/3/4/5/7/8/12/17/18/19/20/26/28/32/66 LTE TDD: Band 38/39/40/41/42/48 5G NR: n1/n2/n3/n5/n7/n8/n12/n20/n26/n28/n38/n40/n41/n48/n66/n75/n77/n78 [Version 2] GSM: 900/1800MHz WCDMA: Band 900/2100MHz LTE FDD: Band 1/3/5/8 LTE TDD: Band 40 5G NR: n1/n3/n5/n8/n40",
+    "wifi": "Wi-Fi 7 (802.11be) supported Wi-Fi 6 (802.11ax) supported Wi-Fi 5 (802.11ac) supported 802.11a/b/g/n supported WLAN Tethering supported Wi-Fi 2.4GHz 2×2+Wi-Fi 5GHz 2×2 concurrent supported Wi-Fi 5GHz 160MHz supported Wi-Fi 6GHz 320MHz supported 2×2 MIMO supported",
     "bluetooth": "Bluetooth® 6.1, Low Energy",
     "usb": "USB Type-C",
     "jack": "Type-C headphones, supported Type-C digital headphones, not supported Type-C analog headphones",
     "nfc": "Supported",
     "gps": "GPS(L1+L5), GLONASS(G1), BDS(B1I+B1C+B2a+B2b), Galileo(E1+E5a+E5b), QZSS(L1+L5), NavIC(L5)",
-    "verifiedSource": "OPPO IN",
-    "verifiedAt": "2026-11-27T07:26:40.192Z",
-    "variantDetails": "Specifications from OPPO IN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "OPPO EN",
+    "verifiedAt": "2026-12-01T08:30:58.773Z",
+    "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-oppo-find-x9s-pro",
@@ -31316,6 +31475,16 @@
     "models": "hmd vibe2 5g"
   },
   {
+    "id": "open-hmd-hmd-vibe2-pro-5g",
+    "brand": "HMD",
+    "name": "HMD Vibe2 Pro 5G",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "hmd vibe2 pro 5g"
+  },
+  {
     "id": "open-hmd-hmd-xr21",
     "brand": "HMD",
     "name": "HMD XR21",
@@ -32184,6 +32353,16 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "bsn-nx1m, bsn-nx3"
+  },
+  {
+    "id": "open-honor-honor-magic9-pro-max",
+    "brand": "Honor",
+    "name": "HONOR Magic9 Pro Max",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "wkl-n59"
   },
   {
     "id": "open-honor-honor-magicpad2",
@@ -35791,6 +35970,16 @@
     "models": "i2507"
   },
   {
+    "id": "open-iqoo-iqoo-z12-lite-5g",
+    "brand": "iQOO",
+    "name": "iQOO Z12 Lite 5G",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "i2516"
+  },
+  {
     "id": "open-iqoo-iqoo-z5",
     "brand": "iQOO",
     "name": "iQOO Z5",
@@ -36461,6 +36650,26 @@
     "models": "itel a551l"
   },
   {
+    "id": "open-itel-itel-a300",
+    "brand": "Itel",
+    "name": "itel A300+",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "itel a681l, itel a682l"
+  },
+  {
+    "id": "open-itel-itel-a300x",
+    "brand": "Itel",
+    "name": "itel A300X",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "itel a6613l"
+  },
+  {
     "id": "open-itel-itel-a31",
     "brand": "Itel",
     "name": "itel A31",
@@ -36975,6 +37184,16 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "itel p666l"
+  },
+  {
+    "id": "open-itel-itel-power-80-5g",
+    "brand": "Itel",
+    "name": "itel POWER 80 5G",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "itel p681n"
   },
   {
     "id": "open-itel-itel-primetab-1",
@@ -38298,6 +38517,26 @@
     "models": "kingkong 11"
   },
   {
+    "id": "open-cubot-kingkong-12",
+    "brand": "Cubot",
+    "name": "KINGKONG 12",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "kingkong 12"
+  },
+  {
+    "id": "open-cubot-kingkong-13",
+    "brand": "Cubot",
+    "name": "KINGKONG 13",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "kingkong 13"
+  },
+  {
     "id": "open-cubot-kingkong-5",
     "brand": "Cubot",
     "name": "KINGKONG 5",
@@ -38376,6 +38615,16 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "kingkong ace 3"
+  },
+  {
+    "id": "open-cubot-kingkong-ax",
+    "brand": "Cubot",
+    "name": "KINGKONG AX",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "kingkong_ax"
   },
   {
     "id": "open-cubot-kingkong-dura",
@@ -38516,6 +38765,16 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "kingkong x"
+  },
+  {
+    "id": "open-cubot-kingkong-x-pro",
+    "brand": "Cubot",
+    "name": "KINGKONG X PRO",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "kingkong x pro"
   },
   {
     "id": "open-cubot-kingkong-mini",
@@ -38986,6 +39245,16 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "lava lzx421"
+  },
+  {
+    "id": "open-lava-lava-s91",
+    "brand": "Lava",
+    "name": "Lava S91",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "lava lt4901"
   },
   {
     "id": "open-lava-lava-z35",
@@ -41708,6 +41977,16 @@
     "models": "link 2"
   },
   {
+    "id": "open-blackview-link-3",
+    "brand": "Blackview",
+    "name": "LINK 3",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "link 3"
+  },
+  {
     "id": "open-blackview-link-5",
     "brand": "Blackview",
     "name": "LINK 5",
@@ -44084,6 +44363,16 @@
     "models": "moto g37 power"
   },
   {
+    "id": "open-motorola-moto-g37j",
+    "brand": "Motorola",
+    "name": "moto g37j",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "moto g37j"
+  },
+  {
     "id": "open-motorola-moto-g40-fusion",
     "brand": "Motorola",
     "name": "moto g40 fusion",
@@ -44474,16 +44763,6 @@
     "models": "xt2201-6"
   },
   {
-    "id": "open-motorola-moto-x70-air",
-    "brand": "Motorola",
-    "name": "moto X70 Air",
-    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
-    "dataLicense": "CC BY-SA 4.0",
-    "dataQuality": "open-data-identity-category-inferred",
-    "models": "xt2601-1"
-  },
-  {
     "id": "open-motorola-moto-x70-pro",
     "brand": "Motorola",
     "name": "moto X70 Pro",
@@ -44594,16 +44873,6 @@
     "models": "motorola edge 2025"
   },
   {
-    "id": "open-motorola-motorola-edge-40",
-    "brand": "Motorola",
-    "name": "motorola edge 40",
-    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
-    "dataLicense": "CC BY-SA 4.0",
-    "dataQuality": "open-data-identity-category-inferred",
-    "models": "motorola edge 40"
-  },
-  {
     "id": "open-motorola-motorola-edge-50",
     "brand": "Motorola",
     "name": "motorola edge 50",
@@ -44674,16 +44943,6 @@
     "models": "motorola edge 60s pro"
   },
   {
-    "id": "open-motorola-motorola-edge-70",
-    "brand": "Motorola",
-    "name": "motorola edge 70",
-    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
-    "dataLicense": "CC BY-SA 4.0",
-    "dataQuality": "open-data-identity-category-inferred",
-    "models": "motorola edge 70"
-  },
-  {
     "id": "open-motorola-motorola-edge-70-fusion",
     "brand": "Motorola",
     "name": "motorola edge 70 fusion",
@@ -44702,6 +44961,26 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "motorola edge 70 max"
+  },
+  {
+    "id": "open-motorola-motorola-edge-70-neo",
+    "brand": "Motorola",
+    "name": "motorola edge 70 neo",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "motorola edge 70 neo"
+  },
+  {
+    "id": "open-motorola-motorola-edge-70-plus",
+    "brand": "Motorola",
+    "name": "motorola edge 70 plus",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "motorola edge 70 plus"
   },
   {
     "id": "open-motorola-motorola-edge-70-pro",
@@ -45122,6 +45401,16 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "motorola signature"
+  },
+  {
+    "id": "open-motorola-motorola-signature-27",
+    "brand": "Motorola",
+    "name": "motorola signature 27",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "motorola signature 27"
   },
   {
     "id": "open-motorola-motorola-i1",
@@ -47280,6 +47569,16 @@
     "models": "note 7t"
   },
   {
+    "id": "open-doogee-note56x-plus",
+    "brand": "Doogee",
+    "name": "Note56X Plus",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "note56x plus"
+  },
+  {
     "id": "open-doogee-note57-lite",
     "brand": "Doogee",
     "name": "Note57 Lite",
@@ -47288,6 +47587,16 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "note57 lite"
+  },
+  {
+    "id": "open-doogee-note57-plus",
+    "brand": "Doogee",
+    "name": "Note57 Plus",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "note57 plus"
   },
   {
     "id": "open-doogee-note59-pro",
@@ -48700,16 +49009,6 @@
     "models": "iv2201"
   },
   {
-    "id": "open-oneplus-oneplus-nord-ce-5g",
-    "brand": "OnePlus",
-    "name": "OnePlus Nord CE 5G",
-    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
-    "dataLicense": "CC BY-SA 4.0",
-    "dataQuality": "open-data-identity-category-inferred",
-    "models": "eb2101, eb2103"
-  },
-  {
     "id": "open-oneplus-oneplus-nord-ce4-lite-5g",
     "brand": "OnePlus",
     "name": "OnePlus Nord CE4 Lite 5G",
@@ -48937,7 +49236,7 @@
     "nfc": "Supported",
     "gps": "Single band: Beidou, GPS, GLONASS, Galileo, QZSS",
     "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-20T07:23:17.791Z",
+    "verifiedAt": "2026-12-01T08:30:46.131Z",
     "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -48997,7 +49296,7 @@
     "jack": "3.5mm",
     "gps": "BeiDou, GPS, GLONASS, Galileo, and QZSS",
     "verifiedSource": "OPPO PK",
-    "verifiedAt": "2026-11-20T07:23:07.687Z",
+    "verifiedAt": "2026-12-01T08:30:34.005Z",
     "variantDetails": "Specifications from OPPO PK; hardware, memory, networks and software can differ by region."
   },
   {
@@ -49045,41 +49344,41 @@
     "brand": "OPPO",
     "name": "OPPO A6 Pro 5G",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a6-pro-5g/specs/",
+    "sourceUrl": "https://www.oppo.com/en/smartphones/series-a/a6-pro-5g/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "cph2781",
-    "dimensions": "about 16.66cm × about 7.85cm × about 0.86cm",
-    "weight": "about 216g",
+    "dimensions": "about 158.20mm × about 75.02mm × about 8.00mm",
+    "weight": "about 185g",
     "storage": "128 GB (regional configuration)",
-    "ram": "8 GB (regional configuration)",
+    "ram": "6 GB (regional configuration)",
     "ramType": "LPDDR4X",
     "storageType": "UFS 2.2",
     "cardSlot": "Supported",
-    "screen": "17.15cm LCD",
-    "resolution": "HD+ 1570 × 720 Pixels",
-    "refreshRate": "Maximum: 120Hz",
-    "brightness": "Normal brightness: 900nits (Typical)HBM: 1125nits (Typical)",
-    "pixelDensity": "256 PPI",
+    "screen": "6.57inches AMOLED (Flexible)",
+    "resolution": "FHD+ 2372 × 1080 Pixels",
+    "refreshRate": "Maximum: 120Hz (60/90/120Hz)",
+    "brightness": "Normal brightness: 600 nits (Typical) HBM: 1400 nits (Typical)",
+    "pixelDensity": "397 PPI",
     "chip": "MediaTek Dimensity 6300",
     "cpu": "8 cores",
-    "gpu": "ARM Mali-G57 MC2@1072MHz",
-    "battery": "7000mAh/27.44Wh (Typical) 6830mAh/26.78Wh (Rated)",
-    "charging": "Supports (Max): 80W SUPERVOOCTMCompatible with: 67W and below SUPERVOOCTM, 33W PPS, 13.5W PD",
-    "camera": "Wide angle: 50MP; f/1.8; FOV 76°; 5P lens; AF supported Monochrome: 2MP; f/2.4; FOV 89°; 3P lens",
+    "gpu": "Mali-G57 MC2@1072MHz",
+    "battery": "7000mAh/27.44Wh (Typical) 6830mAh /26.78Wh (Rated)",
+    "charging": "Supports (Max): 80W SUPERVOOCTMCompatible with: 67W and below SUPERVOOCTM, 44W PPS, 13.5W PD",
+    "camera": "Wide angle: 50MP; f/1.8; FOV 76°; 5P lens; AF Supported Monochrome: 2MP; f/2.4; FOV 89°; 3P lens",
     "selfie": "16MP; f/2.4; FOV 85°; 4P lens",
     "biometrics": "Supported; Supported",
-    "sim": "Nano-SIM card, Nano-USIM card",
-    "bands": "GSM: 900/1800MHz WCDMA: Band 1/8 LTE FDD: Band 1/3/5/8/19/28B LTE TDD: Band 38/40/41/42/48 5G NR: n1/n3/n5/n8/n28B/n38/n40/n41/n48/n77/n78",
-    "wifi": "Wi-Fi 5 (802.11ac) supported 802.11a/b/g/n supported Wi-Fi Display supported WLAN Tethering supported",
+    "sim": "Nano-SIM card Nano-USIM card",
+    "bands": "[Version 1] GSM: 850/900/1800/1900MHz WCDMA: Band 1/2/4/5/6/8/19 LTE FDD: Band 1/2/3/4//5/7/8/12/13/17/18/19/20/26/28/66 LTE TDD: Band 38/39/40/41/42/48 5G NR: n1/n2/n3/n5/n7/n8/n12/n20/n26/n28/n38/n40/n41/n66/n77/n78 [Version 2] GSM: 900/1800MHz WCDMA: 900/2100MHz LTE FDD: Band 1/3/5/8 LTE TDD: Band 40 5G NR: n1/n3/n5/n8/n40 [Version 3] GSM: 850/900/1800/1900MHz WCDMA: Band 1/2/4/5/6/8/19 LTE FDD: Band 1/2/3/4//5/7/8/12/17/18/19/20/26/28/32/66 LTE TDD: Band 38/39/40/41/42/48 5G NR: n1/n2/n3/n5/n7/n8/n12/n20/n26/n28/n38/n40/n41/n66/n71/n77/n78",
+    "wifi": "Wi-Fi 5 (802.11ac) Supported 802.11a/b/g/n Supported Wi-Fi Display Supported WLAN Tethering Supported 1 × 1 SISO Supported",
     "bluetooth": "Bluetooth® 5.4, Low Energy",
     "usb": "USB Type-C",
-    "jack": "Type-C",
-    "nfc": "Unsupported",
-    "gps": "Beidou, GPS, GLONASS, Galileo, QZSS",
-    "verifiedSource": "OPPO IN",
-    "verifiedAt": "2026-11-27T07:26:31.463Z",
-    "variantDetails": "Specifications from OPPO IN; hardware, memory, networks and software can differ by region."
+    "jack": "Type-C headphones: supported Type-C digital headphones & Type-C analog headphones",
+    "nfc": "Supported",
+    "gps": "Single band: Beidou, GPS, GLONASS, Galileo, QZSS",
+    "verifiedSource": "OPPO EN",
+    "verifiedAt": "2026-12-01T08:30:48.987Z",
+    "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-oppo-oppo-a6i-5g",
@@ -49895,24 +50194,34 @@
     "models": "ot5 s"
   },
   {
-    "id": "open-oukitel-ot6-eea",
+    "id": "open-oukitel-ot6",
     "brand": "Oukitel",
-    "name": "OT6_EEA",
+    "name": "OT6",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
     "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
-    "models": "ot6"
+    "models": "ot6, ot6 kids"
   },
   {
-    "id": "open-oukitel-ot6-kids-eea",
+    "id": "open-oukitel-ot6-air-kids-row",
     "brand": "Oukitel",
-    "name": "OT6_Kids_EEA",
+    "name": "OT6_Air_Kids_ROW",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
     "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
-    "models": "ot6 kids"
+    "models": "ot6 air kids"
+  },
+  {
+    "id": "open-oukitel-ot6-air-row",
+    "brand": "Oukitel",
+    "name": "OT6_Air_ROW",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "ot6 air"
   },
   {
     "id": "open-oukitel-ot6-pro-eea",
@@ -51443,16 +51752,6 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "2312bpc51h, 2312bpc51x"
-  },
-  {
-    "id": "open-poco-poco-c65",
-    "brand": "POCO",
-    "name": "POCO C65",
-    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
-    "dataLicense": "CC BY-SA 4.0",
-    "dataQuality": "open-data-identity-category-inferred",
-    "models": "2310fpca4g, 2310fpca4i"
   },
   {
     "id": "open-poco-poco-c71",
@@ -54958,16 +55257,6 @@
     "models": "2406ern9ci"
   },
   {
-    "id": "open-redmi-redmi-13c",
-    "brand": "Redmi",
-    "name": "Redmi 13C",
-    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
-    "dataLicense": "CC BY-SA 4.0",
-    "dataQuality": "open-data-identity-category-inferred",
-    "models": "23100rn82l, 23106rn0da, 23108rn04y, 2311drn14i"
-  },
-  {
     "id": "open-redmi-redmi-13c-5g",
     "brand": "Redmi",
     "name": "Redmi 13C 5G",
@@ -56036,18 +56325,18 @@
     "brand": "OPPO",
     "name": "Reno 10倍变焦版",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno10/specs/",
+    "sourceUrl": "https://www.oppo.com/en/smartphones/series-reno/reno10/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "pccm00, pcct00",
-    "dimensions": "about 16.24cm × about 7.42cm × about 0.79cm",
+    "dimensions": "about 162.43mm × about 74.19mm × about 7.99mm",
     "weight": "about 185g",
-    "storage": "256 GB (regional configuration)",
+    "storage": "128 GB (regional configuration)",
     "ram": "8 GB (regional configuration)",
     "ramType": "Dual-channel LPDDR4x @ 2133MHz",
     "storageType": "UFS2.2",
     "cardSlot": "Supported",
-    "screen": "17.02cm 3D AMOLED (flexible)",
+    "screen": "6.7\" 3D AMOLED (flexible)",
     "resolution": "FHD+ (2412×1080)",
     "refreshRate": "Maximum: 120Hz",
     "brightness": "Standard maximum brightness: 500nits (Typical)Maximum brightness under sunlight: 800nitsUp to 950 nits for displaying HDR photos and HDR10+ content",
@@ -56055,22 +56344,22 @@
     "chip": "MediaTek Dimensity 7050",
     "cpu": "8 cores",
     "gpu": "ARM Mail-G68 MC4",
-    "battery": "4870mAh/18.94Wh (Rated)5000mAh/19.45Wh (Typical)",
-    "charging": "SUPERVOOCTM 67W, SUPERVOOCTM 2.0, SUPERVOOCTM, VOOC 3.0, PD3.0 (9V/2A)",
-    "camera": "Main camera: 64MP; f/1.7; FOV 81°; 6P lens; supporting AF; using an open-loop focus motor.Telephoto: 32MP; f/2.0; FOV 49°; 6P lens; supporting AF; using an open-loop focus motor.Ultra-wide-angle: 8MP; f/2.2; FOV 112°; 5P lens, fixed focus.Supporting 2× hybrid optical zoom and 20× digital zoom.",
+    "battery": "4870mAh/18.94Wh (Rated) 5000mAh/19.45Wh (Typical)",
+    "charging": "SUPERVOOCTM 67W, SUPERVOOCTM 2.0, SUPERVOOCTM, VOOC 3.0, PD3.0（9V/2A）",
+    "camera": "Main camera: 64MP; f/1.7; FOV 81°; 6P lens; supporting AF; using an open-loop focus motor. Telephoto: 32MP; f/2.0; FOV 49°; 6P lens; supporting AF; using an open-loop focus motor. Ultra-wide-angle: 8MP; f/2.2; FOV 112°; 5P lens, fixed focus. Supporting 2× hybrid optical zoom and 20× digital zoom.",
     "selfie": "32MP; f/2.4; FOV 89°; 5P lens, not supporting AF or OIS",
     "biometrics": "Supported; Supported",
     "sim": "Nano-SIM card / Nano-USIM card",
-    "bands": "GSM: 850/900/1800/1900MHzWCDMA: Bands 1/2/4/5/6/8/19LTE FDD: Bands 1/2/3/4/5/7/8/12/13/17/18/19/20/26/28A/28B/66LTE TDD: Bands 38/39/40/415G NR: n1/n3/n5/n7/n8/n20/n28A/n28B/n66/n38/n40/n41/n77/n78",
+    "bands": "[Version 1] GSM: 850/900/1800/1900MHzWCDMA: Bands 1/2/4/5/6/8/19LTE FDD: Bands 1/2/3/4/5/7/8/12/13/17/18/19/20/26/28A/28B/66LTE TDD: Bands 38/39/40/415G NR: n1/n3/n5/n7/n8/n20/n28A/n28B/n66/n38/n40/n41/n77/n78[Version 2]GSM: 900/1800MHzWCDMA: 900/2100MHzLTE FDD: Bands 1/3/5/8LTE TDD: Band 405G NR: n1/n3/n5/n8/n40[Version 3]GSM: 900/1800MHzWCDMA: Bands 1/8LTE FDD: Bands 1/3/7/8/20/28LTE TDD: Bands 38/40/415G NR: n1/n3/n7/n8/n20/n28/n38/n40/n41/n77/n78 [Version 4]GSM: 900/1800MHzWCDMA: 900/2100MHzLTE FDD: 700/900/1800/2100/2600MHzLTE TDD: 2570-2620/2500-2690MHz5G NR: 700/900/1800/2100/2600/2570-2620/2500-2690/3300-3570MHz",
     "wifi": "Supporting Wi-Fi 6 (802.11ax), Wi-Fi 5 (802.11ac), and 802.11a/b/g/n/. WLAN 2.4G / WLAN 5; WLAN Display; WLAN sharing; 2×2 MIMO; MU-MIMO",
     "bluetooth": "Bluetooth® v5.3, Bluetooth® Low Energy",
     "usb": "USB Type-C",
     "jack": "Type-C",
     "nfc": "Supported",
     "gps": "GPS, GLONASS, BDS, Galileo, and QZSS",
-    "verifiedSource": "OPPO IN",
-    "verifiedAt": "2026-11-27T07:26:43.530Z",
-    "variantDetails": "Specifications from OPPO IN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "OPPO EN",
+    "verifiedAt": "2026-12-01T08:30:58.531Z",
+    "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-oppo-reno-11",
@@ -56280,7 +56569,7 @@
     "nfc": "Not supported",
     "gps": "Beidou: B1I, GPS: L1, GLONASS: G1, Galileo: E1, QZSS: L1",
     "verifiedSource": "OPPO PK",
-    "verifiedAt": "2026-11-20T07:23:13.272Z",
+    "verifiedAt": "2026-12-01T08:30:39.381Z",
     "variantDetails": "Specifications from OPPO PK; hardware, memory, networks and software can differ by region."
   },
   {
@@ -56308,40 +56597,40 @@
     "brand": "OPPO",
     "name": "Reno13",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno13/specs/",
+    "sourceUrl": "https://www.oppo.com/pk/smartphones/series-reno/reno13/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "pkm110",
-    "dimensions": "about 15.79cm × about 7.47cm × about 0.72cm (Ivory White)about 0.73cm (Luminous Blue)about 0.72cm (Sky Blue)",
+    "dimensions": "about 157.90mm × about 74.73mm × about 7.24mm (Plume White)about 7.29mm (Luminous Blue)",
     "weight": "about 181g",
-    "storage": "128 GB (regional configuration)",
-    "ram": "8 GB (regional configuration)",
+    "storage": "256 GB (regional configuration)",
+    "ram": "12 GB (regional configuration)",
     "ramType": "LPDDR5X@3750MHz 4 × 16bits",
     "storageType": "UFS 3.1",
-    "screen": "16.74cm AMOLED (Flexible)",
+    "screen": "6.59\" AMOLED (Flexible)",
     "resolution": "FHD+ 1256 x 2760 Pixels",
     "refreshRate": "Maximum: 120Hz (60/90/120Hz)",
-    "brightness": "Normal brightness: 600nits (Typical)HBM brightness: 1200nits (Typical)",
+    "brightness": "Normal brightness: 600nits (Typical) HBM brightness: 1200nits (Typical)",
     "pixelDensity": "460 PPI",
     "chip": "MediaTek Dimensity 8350",
     "cpu": "8 cores",
     "gpu": "ARM Turse G615",
-    "battery": "5450mAh/21.37Wh (Rated)5600mAh/21.96Wh (Typical)",
+    "battery": "5450mAh/21.37Wh (Rated) 5600mAh/21.96Wh (Typical)",
     "charging": "Protocols supported: SUPERVOOCTM 2.0, SUPERVOOCTM, VOOC 3.0, and PD2.0 (9V/1.5A)",
-    "camera": "Wide angle: 50 MP; f/1.8; FOV 79°; 5P lens; AF; OIS supportedUltra-wide angle: 8 MP; f/2.2; FOV 116°; 5P lens; AF supportedMonochrome: 2 MP; f/2.4; FOV 89°; 3P lens",
+    "camera": "Wide angle: 50 MP; f/1.8; FOV 79°; 5P lens; AF; OIS supported Ultra-wide angle: 8 MP; f/2.2; FOV 116°; 5P lens; AF supported Monochrome: 2 MP; f/2.4; FOV 89°; 3P lens",
     "selfie": "50 MP, f/2.0, FOV 90°; 5P lens; AF supported",
     "biometrics": "Supported; Supported",
     "sim": "Nano-SIM card, Nano-USIM card",
     "bands": "2G GSM: 850/900/1800/1900MHz3G WCDMA: Bands 1/2/4/5/6/8/194G LTE FDD: Bands 1/2/3/4/5/7/8/12/13/17/18/19/20/26/28/664G LTE TDD: Bands 38/39/40/415G NR: n1/n2/n3/n5/n7/n8/n12/n20/n26/n28/n38/n40/n41/n66/n77/n78",
-    "wifi": "WiFi 2.4G, WiFi 5G, WiFi 6 (802.11ax), WiFi 5 (802.11ac), 802.11b/g/a/nWLAN 2.4G, WLAN 5.1G, WLAN 5G, WLAN 5.4G, WLAN 5.8GWLAN Display, WLAN tethering Wi-Fi 2.4GHz 20M, Wi-Fi 2.4GHz 40M, Wi-Fi 5GHz 20M, Wi-Fi 5GHz 40M, Wi-Fi 5GHz 80M, Wi-Fi 5GHz 160M2 x 2 MIMO",
-    "bluetooth": "Bluetooth® 5.4, Low Energy",
+    "wifi": "WiFi 2.4G, WiFi 5G, WiFi 6 (802.11ax) , WiFi 5 (802.11ac) , 802.11b/g/a/nWLAN 2.4G, WLAN 5.1G, WLAN 5G, WLAN 5.4G, WLAN 5.8GWLAN Display, WLAN tetheringWi-Fi 2.4GHz 20M, Wi-Fi 2.4GHz 40M, Wi-Fi 5GHz 20M, Wi-Fi 5GHz 40M, Wi-Fi 5GHz 80M, Wi-Fi 5GHz 160M2 x 2 MIMO",
+    "bluetooth": "Bluetooth 5.4, Low Energy",
     "usb": "USB Type-C",
     "jack": "Type-C",
     "nfc": "Supported",
     "gps": "Single band: Beidou, GPS, GLONASS, Galileo, QZSS",
-    "verifiedSource": "OPPO IN",
-    "verifiedAt": "2026-11-27T07:26:44.842Z",
-    "variantDetails": "Specifications from OPPO IN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "OPPO PK",
+    "verifiedAt": "2026-12-01T08:30:40.002Z",
+    "variantDetails": "Specifications from OPPO PK; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-oppo-reno13-5g",
@@ -56419,20 +56708,20 @@
     "brand": "OPPO",
     "name": "Reno13 Pro",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno13-pro/specs/",
+    "sourceUrl": "https://www.oppo.com/pk/smartphones/series-reno/reno13-pro/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "pkk110",
-    "dimensions": "about 16.27cm × about 7.66cm × about 0.76cm",
+    "dimensions": "about 162.73mm × about 76.55mm × about 7.55mm",
     "weight": "about 195g",
-    "storage": "256 GB (regional configuration)",
+    "storage": "512 GB (regional configuration)",
     "ram": "12 GB (regional configuration)",
     "ramType": "LPDDR5X@4266MHz 4 x 16 bits",
     "storageType": "UFS 3.1",
-    "screen": "17.35cm AMOLED (Flexible)",
+    "screen": "6.83\" AMOLED (Flexible)",
     "resolution": "FHD+ 1272 × 2800 Pixels",
     "refreshRate": "Maximum: 120Hz (60/90/120Hz)",
-    "brightness": "Global default maximum brightness(typical value): normal 600nitsGlobal excitation maximum brightness(typical value): HBM 1200nits",
+    "brightness": "Global default maximum brightness (typical value): normal 600nitsGlobal excitation maximum brightness (typical value): HBM 1200nits",
     "pixelDensity": "450 PPI",
     "chip": "MediaTek Dimensity 8350",
     "cpu": "8 cores",
@@ -56442,17 +56731,17 @@
     "camera": "Wide angle: 50 MP; f/1.8; FOV 84°; 6P lens; AF supported; OIS supported Ultra-wide angle: 8MP; f/2.2; FOV 116°; 5P lens; AF supported Telephoto: 50 MP; f/2.8; 1G3P lens; AF supported; OIS supported",
     "selfie": "50 MP, f/2.0, FOV 90°; 5P lens; AF supported",
     "biometrics": "Supported; Supported",
-    "sim": "Nano-SIM card, Nano-USIM + eSIM",
-    "bands": "2G GSM: 850/900/1800/1900MHz3G WCDMA: Bands 1/2/4/5/6/8/194G LTE FDD: Bands 1/2/3/4/5/7/8/12/13/17/18/19/20/26/28/32/664G LTE TDD: Bands 34/38/39/40/415G NR: n1/n2/n3/n5/n7/n8/n12/n20/n26/n28/n66/n38/n40/n41/n77/n78",
-    "wifi": "WiFi 2.4G, WiFi 5G, WiFi 6E, WiFi 6 (802.11ax) , WiFi 5 (802.11ac) 802.11b/g/a/n, WLAN 2.4G, WLAN 5G, WLAN 5.1G, WLAN 5.4G, WLAN 5.8G, WLAN 6G WLAN Display, WLAN tethering Wi-Fi 2.4GHz 20M, Wi-Fi 2.4GHz 40M, Wi-Fi 5GHz 20M, Wi-Fi 5GHz 40M, Wi-Fi 5GHz 80M, Wi-Fi 5GHz 160M 2 x 2 MIMO",
-    "bluetooth": "Bluetooth® 5.4, Low Energy",
+    "sim": "Nano-SIM card, Nano-USIM card",
+    "bands": "2G GSM: 850/900/1800/1900MHz 3G WCDMA: Bands 1/2/4/5/6/8/19 4G LTE FDD: Bands 1/2/3/4/5/7/8/12/13/17/18/19/20/26/28/32/66 4G LTE TDD：Bands 34/38/39/40/41 5G NR: n1/n2/n3/n5/n7/n8/n12/n20/n26/n28/n66/n38/n40/n41/n77/n78",
+    "wifi": "WiFi 2.4G, WiFi 5G, WiFi 6E, WiFi 6 (802.11ax) , WiFi 5 (802.11ac) 802.11b/g/a/n, WLAN 2.4G, WLAN 5G, WLAN 5.1G, WLAN 5.4G, WLAN 5.8G, WLAN 6GWLAN Display, WLAN tetheringWi-Fi 2.4GHz 20M, Wi-Fi 2.4GHz 40M, Wi-Fi 5GHz 20M, Wi-Fi 5GHz 40M, Wi-Fi 5GHz 80M, Wi-Fi 5GHz 160M2 x 2 MIMO",
+    "bluetooth": "Bluetooth 5.4, Low Energy",
     "usb": "Type-C",
     "jack": "Type-C * Only digital headphones are supported, analog headphones are not supported.",
     "nfc": "Supported",
     "gps": "Single band: Beidou, GPS, GLONASS, Galileo, QZSS",
-    "verifiedSource": "OPPO IN",
-    "verifiedAt": "2026-11-27T07:26:44.590Z",
-    "variantDetails": "Specifications from OPPO IN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "OPPO PK",
+    "verifiedAt": "2026-12-01T08:30:40.116Z",
+    "variantDetails": "Specifications from OPPO PK; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-oppo-reno13-pro-5g",
@@ -56469,7 +56758,7 @@
     "brand": "OPPO",
     "name": "Reno14",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/en/smartphones/series-reno/reno14/specs/",
+    "sourceUrl": "https://www.oppo.com/pk/smartphones/series-reno/reno14/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "pla110",
@@ -56494,16 +56783,16 @@
     "selfie": "50MP, f/2.0, FOV 90°, 5P lens; AF supported",
     "biometrics": "Supported; Supported",
     "sim": "Nano-SIM card + eSIM",
-    "bands": "[Version 1] 2G GSM: 850/900/1800/1900MHz 3G WCDMA: Band 1/2/4/5/6/8/19 4G LTE FDD: Band 1/2/3/4/5/7/8/12/13/17/18/19/20/26/28/32/66 4G LTE TDD: Band 38/39/40/41 5G NR: n1/n2/n3/n5/n7/n8/n12/n20/n26/n28/n38/n40/n41/n66/n77/n78 [Version 2] 2G GSM: 850/900/1800MHz 3G CDMA: NA 3G WCDMA: Bands 1/5/8 4G LTE FDD: Band 1/3/5/7/8/20/28 4G LTE TDD: Band 38/40/41 5G NR: n1/n3/n5/n7/n8/n20/n28/n38/n40/n41/n77/n78 [Version 3] 2G GSM: 900/1800MHz 3G WCDMA: 900/2100MHz 4G LTE FDD: Band 1/3/5/8 4G LTE TDD: Band 40 5G NR: n1/n3/n5/n8/n40",
+    "bands": "2G GSM: 850/900/1800/1900MHz3G WCDMA: Band 1/2/4/5/6/8/194G LTE FDD: Band 1/2/3/4/5/7/8/12/13/17/18/19/20/26/28/32/664G LTE TDD: Band 38/39/40/415G NR: n1/n2/n3/n5/n7/n8/n12/n20/n26/n28/n38/n40/n41/n66/n77/n78",
     "wifi": "Wi-Fi 2.4G, Wi-Fi 5G, Wi-Fi 6 (802.11ax), Wi-Fi 5 (802.11ac), 802.11b/g/a/n WLAN 2.4G, WLAN 5.1G, WLAN 5G, WLAN 5.4G, WLAN 5.8G WLAN Display, WLAN tethering, WLAN overlay Wi-Fi 2.4GHz 20M, Wi-Fi 2.4GHz 40M Wi-Fi 5GHz 20M, Wi-Fi 5GHz 40M, Wi-Fi 5GHz 80M, Wi-Fi 5GHz 160M 2 x 2 MIMO, Wi-Fi 6E, WLAN 6G Wi-Fi 6GHz 20M, Wi-Fi 6GHz 40M, Wi-Fi 6GHz 80M, Wi-Fi 6GHz 160M * Note: Egypt, Bangladesh, Indonesia and Turkey do not sorport Wi-Fi 6E and Wi-Fi 6G yet.",
     "bluetooth": "Bluetooth® 5.4, Low Energy",
     "usb": "USB Type-C",
     "jack": "Type-C* Only digital headphones are supported, analog headphones are not supported.",
     "nfc": "Supported",
     "gps": "Single band: Beidou, GPS, GLONASS, Galileo, QZSS",
-    "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-24T07:24:15.968Z",
-    "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "OPPO PK",
+    "verifiedAt": "2026-12-01T08:30:40.239Z",
+    "variantDetails": "Specifications from OPPO PK; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-oppo-reno14-5g",
@@ -56520,11 +56809,11 @@
     "brand": "OPPO",
     "name": "Reno14 F 5G",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/en/smartphones/series-reno/reno14-f-5g/specs/",
+    "sourceUrl": "https://www.oppo.com/pk/smartphones/series-reno/reno14-f-5g/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "cph2743",
-    "dimensions": "about 158.12mm × about 74.97mm × about 7.78mm (Opal Blue) about 7.69mm (Glossy Pink) about 7.74mm (Luminous Green)",
+    "dimensions": "about 158.12mm × about 74.97mm × about 7.78mm (Opal Blue)about 7.74mm (Luminous Green)",
     "weight": "about 180g",
     "storage": "256 GB (regional configuration)",
     "ram": "8 GB (regional configuration)",
@@ -56545,29 +56834,29 @@
     "selfie": "32MP, f/2.0, FOV 90°, 5P lens; AF supported",
     "biometrics": "Supported; Supported",
     "sim": "Nano-SIM card",
-    "bands": "[Version 1] 2G GSM: 850/900/1800/1900MHz 3G WCDMA: Band 1/2/4/5/6/8/19 4G LTE FDD: Band 1/2/3/4/5/7/8/12/17/18/19/20/26/28/66 4G LTE TDD: Band 38/39/40/41/42/48 5G NR: n1/n2/n3/n5/n7/n8/n12/n20/n26/n28/n38/n40/n41/n66/n71/n77/n78 [Version 2] 2G GSM: 850/900/1800MHz 3G WCDMA: Band 1/5/8 4G LTE FDD: Band 1/3/5/7/8/20/28 4G LTE TDD: Band 38/40/41/42 5G NR: n1/n3/n5/n7/n8/n20/n28/n38/n40/n41/n71/n77/n78 [Version 3] 2G GSM: 900/1800MHz 3G WCDMA: 900/2100MHz 4G LTE FDD: Band 1/3/5/8 4G LTE TDD: Band 40 5G NR: n1/n3/n5/n8/n40",
+    "bands": "2G GSM: 850/900/1800/1900MHz3G WCDMA: Band 1/2/4/5/6/8/194G LTE FDD: Band 1/2/3/4/5/7/8/12/17/18/19/20/26/28/66 4G LTE TDD: Band 38/39/40/41/42/485G NR: n1/n2/n3/n5/n7/n8/n12/n20/n26/n28/n38/n40/n41/n66/n71/n77/n78",
     "wifi": "Wi-Fi 2.4G, Wi-Fi 5G, Wi-Fi 5 (802.11ac), 802.11b/g/a/n WLAN 2.4G, WLAN 5.1G, WLAN 5.4G, WLAN 5.8G, WLAN tethering Wi-Fi 2.4GHz 20M, Wi-Fi 2.4GHz 40M, Wi-Fi 5GHz 20M, Wi-Fi 5GHz 40M, Wi-Fi 5GHz 80M 1 x 1 SISO, WLAN Display",
     "bluetooth": "Bluetooth® 5.1, Low Energy",
     "usb": "USB Type-C",
     "jack": "Type-C * Only digital headphones are supported, analog headphones are not supported.",
     "nfc": "Supported",
     "gps": "Single band: Beidou, GPS, GLONASS, Galileo, QZSS",
-    "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-24T07:24:14.312Z",
-    "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "OPPO PK",
+    "verifiedAt": "2026-12-01T08:30:40.811Z",
+    "variantDetails": "Specifications from OPPO PK; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-oppo-reno14-pro",
     "brand": "OPPO",
     "name": "Reno14 Pro",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/en/smartphones/series-reno/reno14-pro/specs/",
+    "sourceUrl": "https://www.oppo.com/pk/smartphones/series-reno/reno14-pro/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "pkz110",
     "dimensions": "about 163.35mm × about 76.98mm × about 7.48mm (Titanium Grey)about 7.58mm (Opal White)",
     "weight": "about 201g",
-    "storage": "256 GB (regional configuration)",
+    "storage": "512 GB (regional configuration)",
     "ram": "12 GB (regional configuration)",
     "ramType": "LPDDR5X",
     "storageType": "UFS 3.1",
@@ -56586,16 +56875,16 @@
     "selfie": "50MP, f/2.0, FOV 90°, 5P lens; AF supported",
     "biometrics": "Supported; Supported",
     "sim": "Nano-SIM card/Nano-USIM card + eSIM",
-    "bands": "[Version 1] GSM: 850/900/1800/1900MHz WCDMA: Band 1/2/4/5/6/8/19 LTE FDD: Band 1/2/3/4/5/7/8/12/13/17/18/19/20/26/28/66 LTE TDD: Band 34/38/39/40/41/42/48 5G NR: n1/n2/n3/n5/n7/n8/n12/n20/n26/n28/n38/n40/n41/n48/n66/n77/n78 [Version 2] 2G GSM: 900/1800MHz 3G WCDMA: 900/2100MHz 4G LTE FDD: Band 1/3/5/8 4G LTE TDD: Band 40 5G NR: n1/n3/n5/n8/n40",
+    "bands": "GSM: 850/900/1800/1900MHzWCDMA: Band 1/2/4/5/6/8/19LTE FDD: Band 1/2/3/4/5/7/8/12/13/17/18/19/20/26/28/66LTE TDD: Band 34/38/39/40/41/42/485G NR: n1/n2/n3/n5/n7/n8/n12/n20/n26/n28/n38/n40/n41/n48/n66/n77/n78",
     "wifi": "Wi-Fi 2.4G, Wi-Fi 5G, Wi-Fi 6 (802.11ax), Wi-Fi 5 (802.11ac), 802.11b/g/a/n WLAN 2.4G, WLAN 5.1G, WLAN 5G, WLAN 5.4G, WLAN 5.8G WLAN Display, WLAN tethering, WLAN overlay Wi-Fi 2.4GHz 20M, Wi-Fi 2.4GHz 40M Wi-Fi 5GHz 20M, Wi-Fi 5GHz 40M, Wi-Fi 5GHz 80M, Wi-Fi 5GHz 160M 2 x 2 MIMO, Wi-Fi 6E, WLAN 6G Wi-Fi 6GHz 20M, Wi-Fi 6GHz 40M, Wi-Fi 6GHz 80M, Wi-Fi 6GHz 160M * Note: Egypt, Bangladesh, Indonesia and Turkey do not sorport Wi-Fi 6E and Wi-Fi 6G yet.",
     "bluetooth": "Bluetooth® 5.4, Low Energy",
     "usb": "USB Type-C",
     "jack": "Type-C* Only digital headphones are supported, analog headphones are not supported.",
     "nfc": "Supported",
     "gps": "Single band: Beidou, GPS, GLONASS, Galileo, QZSS",
-    "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-24T07:24:16.193Z",
-    "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "OPPO PK",
+    "verifiedAt": "2026-12-01T08:30:40.146Z",
+    "variantDetails": "Specifications from OPPO PK; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-oppo-reno14-pro-5g",
@@ -56622,14 +56911,14 @@
     "brand": "OPPO",
     "name": "Reno15 5G",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/en/smartphones/series-reno/reno15/specs/",
+    "sourceUrl": "https://www.oppo.com/pk/smartphones/series-reno/reno15/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "cph2825",
-    "dimensions": "about 158.00mm × about 74.83mm × about 7.77mm (Twilight Blue)about 7.89mm (Aurora White, Aurora Blue)",
+    "dimensions": "about 158.00mm × about 74.83mm × about 7.77mm (Twilight Blue)about 7.89mm (Aurora White)",
     "weight": "about 197g",
     "storage": "256 GB (regional configuration)",
-    "ram": "8 GB (regional configuration)",
+    "ram": "12 GB (regional configuration)",
     "ramType": "LPDDR5X",
     "storageType": "UFS 3.1",
     "cardSlot": "Unsupported",
@@ -56647,16 +56936,16 @@
     "selfie": "50MP; f/2.0; FOV 100°; 5P lens; AF supported",
     "biometrics": "Supported; Supported",
     "sim": "Nano-SIM card, Nano-USIM card",
-    "bands": "[Version 1]GSM: 850/900/1800/1900MHzWCDMA: Band 1/2/4/5/8LTE FDD: Band 1/2/3/4/5/7/8/18/19/20/26/28/66/71LTE TDD: Band 38/40/41/42/43/485G NR: n1/n2/n3/n5/n7/n8/n20/n26/n28/n38/n40/n41/n48/n66/n71/n77/n78/n80/n83[Version 2]GSM: 900/1800MHzWCDMA: Band 900/2100MHzLTE FDD: Band 1/3/5/8LTE TDD: Band 405G NR: n1/n3/n5/n8/n40",
+    "bands": "GSM: 850/900/1800/1900MHzWCDMA: Band 1/2/4/5/8LTE FDD: Band 1/2/3/4/5/7/8/18/19/20/26/28/66/71LTE TDD: Band 38/40/41/42/43/485G NR: n1/n2/n3/n5/n7/n8/n20/n26/n28/n38/n40/n41/n48/n66/n71/n77/n78/n80/n83",
     "wifi": "Wi-Fi 6 (802.11ax) supported Wi-Fi 5 (802.11ac) supported 802.11a/b/g/n supported Wi-Fi Display supported WLAN Tethering supported Wi-Fi 5GHz 160MHz supported 2 × 2 MIMO supported",
     "bluetooth": "Bluetooth® 5.4, Low Energy",
     "usb": "USB Type-C",
     "jack": "Type-C* Only digital headphones are supported, analog headphones are not supported.",
     "nfc": "Supported",
     "gps": "GPS, GLONASS, Beidou, Galileo, QZSS",
-    "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-24T07:24:18.069Z",
-    "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "OPPO PK",
+    "verifiedAt": "2026-12-01T08:30:42.253Z",
+    "variantDetails": "Specifications from OPPO PK; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-oppo-reno15-a",
@@ -56723,41 +57012,41 @@
     "brand": "OPPO",
     "name": "Reno15 Pro 5G",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno15-pro/specs/",
+    "sourceUrl": "https://www.oppo.com/pk/smartphones/series-reno/reno15-pro/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "cph2811, cph2813",
-    "dimensions": "about 16.13cm × about 7.65cm × about 0.77cm",
-    "weight": "about 205g",
-    "storage": "256 GB (regional configuration)",
+    "dimensions": "about 151.21mm × about 72.42mm × about 7.99mm (Dusk Brown)about 8.13mm (Aurora Blue)",
+    "weight": "about 187g (Dusk Brown)about 188g (Aurora Blue)",
+    "storage": "512 GB (regional configuration)",
     "ram": "12 GB (regional configuration)",
     "ramType": "LPDDR5X",
     "storageType": "UFS 3.1",
     "cardSlot": "Unsupported",
-    "screen": "17.23cm Corning® Gorilla® Glass+AMOLED",
-    "resolution": "FHD+ 2772 × 1272 Pixels",
+    "screen": "6.32 inches Corning® Gorilla® Glass 7i+AMOLED",
+    "resolution": "FHD+ 2640 × 1216 Pixels",
     "refreshRate": "Maximum: 120Hz",
-    "brightness": "Normal brightness: 600nits(Typical)HBM: 1800nits(Typical)",
-    "pixelDensity": "450 PPI",
+    "brightness": "Normal brightness: 600nits (Typical)HBM: 1800nits (Typical)",
+    "pixelDensity": "460 PPI",
     "chip": "MediaTek Dimensity 8450",
     "cpu": "8 cores",
     "gpu": "ARM G720 MC7@1300MHz",
-    "battery": "6500mAh/25.48Wh (Typical) 6345mAh/24.88Wh (Rated)",
-    "charging": "Supports (Max): 80W SUPERVOOCTM Compatible with: 80W and below SUPERVOOCTM, 55W PPS, 13.5W PD",
+    "battery": "6200mAh/24.31Wh (Typical) 6035mAh/23.66Wh (Rated)",
+    "charging": "Supports (Max): 80W SUPERVOOCTMCompatible with: 67W and below SUPERVOOCTM, 55W PPS, 13.5W PD",
     "camera": "Ultra-wide angle: 50MP; f/2.0; FOV 116°; 6P lens; AF supported Wide angle: 200MP; f/1.8; FOV 84°; 6P lens; AF supported; Supports 2-axis OIS Telephoto: 50MP; f/2.8; FOV 30°; 4P lens; AF supported; Supports 2-axis OIS",
     "selfie": "50MP; f/2.0; FOV 100°; 5P lens; AF supported",
     "biometrics": "Supported; Supported",
     "sim": "Nano-SIM card, Nano-USIM card",
-    "bands": "GSM: 850/900/1800/1900MHz WCDMA: Band 1/2/4/5/6/8/19 LTE FDD: Band 1/2/3/4/5/7/8/12/13/17/18/19/20/26/28/32/66 LTE TDD: Band 34/38/39/40/41/42/48 5G NR: n1/n2/n3/n5/n7/n8/n12/n20/n26/n28/n38/n40/n41/n48/n66/n77/n78",
-    "wifi": "Wi-Fi 6 (802.11ax) supported Wi-Fi 5 (802.11ac) supported 802.11a/b/g/n supported Wi-Fi Display supported WLAN Tethering supported Wi-Fi 5GHz 160MHz supported 2 × 2 MIMO supported",
+    "bands": "GSM: 850/900/1800/1900MHz WCDMA: Band 1/2/4/5/6/8/19 LTE FDD: Band 1/2/3/4/5/7/8/12/17/18/19/20/26/28/32/66/71 LTE TDD: Band 38/39/40/41/42/48 5G NR: n1/n2/n3/n5/n7/n8/n12/n20/n26/n28/n38/n40/n41/n48/n66/n71/n77/n78",
+    "wifi": "Wi-Fi 6 (802.11ax)Wi-Fi 5 (802.11ac)802.11a/b/g/nWLAN DisplayWLAN tethering160 MHz Wi-Fi channels over 5 GHz2 × 2 MIMO",
     "bluetooth": "Bluetooth® 5.4, Low Energy",
     "usb": "USB Type-C",
-    "jack": "Type-C * Only digital headphones are supported, analog headphones are not supported.",
+    "jack": "Type-C* Only digital headphones are supported, analog headphones are not supported.",
     "nfc": "Supported",
     "gps": "GPS, GLONASS, BDS, Galileo, QZSS",
-    "verifiedSource": "OPPO IN",
-    "verifiedAt": "2026-11-27T07:26:46.136Z",
-    "variantDetails": "Specifications from OPPO IN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "OPPO PK",
+    "verifiedAt": "2026-12-01T08:30:41.782Z",
+    "variantDetails": "Specifications from OPPO PK; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-oppo-reno15c",
@@ -56774,18 +57063,18 @@
     "brand": "OPPO",
     "name": "Reno16 5G",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno16/specs/",
+    "sourceUrl": "https://www.oppo.com/pk/smartphones/series-reno/reno16/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "cph2865",
-    "dimensions": "about 15.12cm × about 7.24cm × about 0.82cm(Twilight Violet, Stellar Purple) about 0.84cm(Starry White)",
-    "weight": "about 193g(Starry White) about 182g(Twilight Violet, Stellar Purple)",
-    "storage": "128 GB (regional configuration)",
-    "ram": "8 GB (regional configuration)",
+    "dimensions": "about 151.21mm × about 72.42mm × about 8.36mm(Pop White)about 8.22mm(Twilight Violet)",
+    "weight": "about 193g(Pop White) about 182g(Twilight Violet)",
+    "storage": "256 GB (regional configuration)",
+    "ram": "12 GB (regional configuration)",
     "ramType": "LPDDR5X",
     "storageType": "UFS 3.1",
     "cardSlot": "Unsupported",
-    "screen": "16.05cm Crystal Guard+AMOLED",
+    "screen": "6.32 inches Crystal Guard+AMOLED",
     "resolution": "FHD+ 2640×1216 Pixels",
     "refreshRate": "Maximum: 120Hz",
     "brightness": "Normal brightness: 600 nits(Typical) HBM: 1800 nits(Typical)",
@@ -56793,35 +57082,35 @@
     "chip": "Qualcomm Snapdragon® 7 Gen 4 Mobile Platform",
     "cpu": "8-core",
     "gpu": "Adreno™ 722@1150MHz",
-    "battery": "6700 mAh/24.93 Wh(Typical) 6490 mAh/24.15 Wh(Rated)",
-    "charging": "Supports(Max): 80 W SUPERVOOCTM. Compatible with: 67 W and below SUPERVOOCTM, 55 W PPS, 13.5 W PD, 13.5 W QC",
+    "battery": "6700 mAh/24.93 Wh(Typical)6490 mAh/24.15 Wh(Rated)",
+    "charging": "Supports(Max): 80 W SUPERVOOCTM.Compatible with: 67 W and below SUPERVOOCTM, 55 W PPS, 13.5 W PD, 13.5 W QC",
     "camera": "Ultra-wide angle: 50MP; f/2.0; FOV 116°; 6P lens; AF supportedWide angle: 50MP; f/1.8; FOV 79°; 5P lens; AF supported; Supports 2-axis OISTelephoto: 50MP; f/2.8; FOV 30°; 4P lens; AF supported; Supports 2-axis OIS",
     "selfie": "50MP; f/2.0; FOV 100°; 5P lens; AF supported",
     "biometrics": "Under-screen fingerprint; Supported",
-    "sim": "Nano-SIM card, Nano-USIM card",
-    "bands": "GSM: 850/900/1800MHz WCDMA: Band 1/4/5/8 LTE FDD: Band 1/3/4/5/8/19/26/28B/66 LTE TDD: Band 38/40/41/42/48 5G NR: n1/n3/n5/n8/n26/n28B/n38/n40/n41/n48/n66/n77/n78",
+    "sim": "Nano-SIM card, Nano-USIM card, Some carriers support eSIM.",
+    "bands": "GSM: 850/900/1800/1900MHz WCDMA: Band 1/2/4/5/8/19 LTE FDD: Band 1/2/3/4/5/7/8/18/19/20/26/28/66/71 LTE TDD: Band 38/39/40/41/42/43/48 5G NR: n1/n2/n3/n5/n7/n8/n20/n26/n28/n38/n40/n41/n48/n66/n71/n77/n78",
     "wifi": "Wi-Fi 6 (802.11ax) supported Wi-Fi 5 (802.11ac) supported 802.11a/b/g/n supported Wi-Fi Display supported WLAN Tethering supported Wi-Fi 5GHz 160MHz supported 2×2 MIMO supported",
     "bluetooth": "Bluetooth® 5.4, Low Energy",
     "usb": "USB Type-C",
     "jack": "Type-C headphones, supported Type-C digital headphones, not supported Type-C analog headphones",
-    "nfc": "Unsupported",
+    "nfc": "Supported",
     "gps": "Beidou, GPS, GLONASS, Galileo, QZSS",
-    "verifiedSource": "OPPO IN",
-    "verifiedAt": "2026-11-27T07:26:47.487Z",
-    "variantDetails": "Specifications from OPPO IN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "OPPO PK",
+    "verifiedAt": "2026-12-01T08:30:42.153Z",
+    "variantDetails": "Specifications from OPPO PK; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-oppo-reno16-f-5g",
     "brand": "OPPO",
     "name": "Reno16 F 5G",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.oppo.com/en/smartphones/series-reno/reno16-f/specs/",
+    "sourceUrl": "https://www.oppo.com/pk/smartphones/series-reno/reno16-f/specs/",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "cph2859, cph2967",
-    "dimensions": "about 158.16mm × about 74.93mm × about 8.58mm(Pop White) about 8.44mm(Twilight Violet, Dream Purple)",
-    "weight": "about 197g(Pop White) about 195g(Twilight Violet, Dream Purple)",
-    "storage": "128 GB (regional configuration)",
+    "dimensions": "about 158.16mm × about 74.93mm × about 8.58mm(Pop White)about 8.44mm(Twilight Violet)",
+    "weight": "about 197g(Pop White) about 195g(Twilight Violet)",
+    "storage": "256 GB (regional configuration)",
     "ram": "8 GB (regional configuration)",
     "ramType": "LPDDR4X",
     "storageType": "UFS 3.1",
@@ -56840,16 +57129,16 @@
     "selfie": "50MP; f/2.0; FOV 100°; 5P lens; AF supported",
     "biometrics": "Under-screen fingerprint; Supported",
     "sim": "Nano-SIM card, Nano-USIM card",
-    "bands": "[Version 1] GSM: 850/900/1800/1900MHz WCDMA: Band 1/2/4/5/6/8/19 LTE FDD: Band 1/2/3/4/5/7/8/18/19/20/26/28/66/71 LTE TDD: Band 38/39/40/41/42/48 5G NR: n1/n2/n3/n5/n7/n8/n20/n26/n28/n38/n40/n41/n48/n66/n71/n77/n78 [Version 2] GSM: 900/1800MHz WCDMA: Band 900/2100MHz LTE FDD: Band 1/3/5/8 LTE TDD: Band 40 5G NR: n1/n3/n5/n8/n40 [Version 3] GSM: 850/900/1800MHz WCDMA: Band 1/5/8 LTE FDD: Band 1/3/5/7/8/20/28 LTE TDD: Band 38/40/41 5G NR: n1/n3/n5/n7/n8/n20/n28/n38/n40/n41/n77/n78",
+    "bands": "GSM: 850/900/1800/1900MHz WCDMA: Band 1/2/4/5/6/8/19 LTE FDD: Band 1/2/3/4/5/7/8/18/19/20/26/28/66/71 LTE TDD: Band 38/39/40/41/42/48 5G NR: n1/n2/n3/n5/n7/n8/n20/n26/n28/n38/n40/n41/n48/n66/n71/n77/n78",
     "wifi": "Wi-Fi 6 (802.11ax) supported Wi-Fi 5 (802.11ac) supported 802.11a/b/g/n supported Wi-Fi Display supported WLAN Tethering supported",
     "bluetooth": "Bluetooth® 5.4, Low Energy",
     "usb": "USB Type-C",
     "jack": "Type-C headphones, supported Type-C digital headphones, not supported Type-C analog headphones",
     "nfc": "Supported",
     "gps": "Beidou, GPS, GLONASS, Galileo, QZSS",
-    "verifiedSource": "OPPO EN",
-    "verifiedAt": "2026-11-24T07:24:17.900Z",
-    "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "OPPO PK",
+    "verifiedAt": "2026-12-01T08:30:41.396Z",
+    "variantDetails": "Specifications from OPPO PK; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-oppo-reno16-pro",
@@ -56901,6 +57190,26 @@
     "verifiedSource": "OPPO EN",
     "verifiedAt": "2026-11-24T07:24:19.146Z",
     "variantDetails": "Specifications from OPPO EN; hardware, memory, networks and software can differ by region."
+  },
+  {
+    "id": "open-oppo-reno17",
+    "brand": "OPPO",
+    "name": "Reno17",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "pyk110"
+  },
+  {
+    "id": "open-oppo-reno17-pro",
+    "brand": "OPPO",
+    "name": "Reno17 Pro",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "pnd110"
   },
   {
     "id": "open-oppo-reno2-z",
@@ -59175,6 +59484,16 @@
     "models": "lava lxx528"
   },
   {
+    "id": "open-lava-shark-3-5g",
+    "brand": "Lava",
+    "name": "Shark 3 5G",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "lava lxx532"
+  },
+  {
     "id": "open-blackview-shark-6",
     "brand": "Blackview",
     "name": "SHARK 6",
@@ -59493,6 +59812,16 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "lava lzg414"
+  },
+  {
+    "id": "open-lava-smart-4-pro",
+    "brand": "Lava",
+    "name": "Smart 4 Pro",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "lava lzx422"
   },
   {
     "id": "open-infinix-smart-5",
@@ -59931,7 +60260,7 @@
     "gps": "Supported",
     "sensors": "Supported; Supported; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-20T07:23:43.217Z",
+    "verifiedAt": "2026-12-01T08:31:21.956Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -60242,7 +60571,7 @@
     "gps": "Supported",
     "sensors": "Supported; Virtual gyroscope; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-20T07:23:44.137Z",
+    "verifiedAt": "2026-12-01T08:31:20.878Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -60574,6 +60903,16 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "v2545"
+  },
+  {
+    "id": "open-vivo-t6-lite-5g",
+    "brand": "Vivo",
+    "name": "T6 Lite 5G",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "v2667"
   },
   {
     "id": "open-lava-t71",
@@ -62458,6 +62797,16 @@
     "models": "tecno cn6c"
   },
   {
+    "id": "open-tecno-tecno-camon-slim-5g",
+    "brand": "Tecno",
+    "name": "TECNO CAMON Slim 5G",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "tecno cn6"
+  },
+  {
     "id": "open-tecno-tecno-megapad-11",
     "brand": "Tecno",
     "name": "TECNO MegaPad 11",
@@ -63406,6 +63755,16 @@
     "models": "tecno ko5"
   },
   {
+    "id": "open-tecno-tecno-spark-50c",
+    "brand": "Tecno",
+    "name": "TECNO SPARK 50C",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "tecno ko3"
+  },
+  {
     "id": "open-tecno-tecno-spark-50s-5g",
     "brand": "Tecno",
     "name": "TECNO SPARK 50S 5G",
@@ -64345,7 +64704,7 @@
     "gps": "Supported",
     "sensors": "Supported; Supported; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-20T07:23:46.618Z",
+    "verifiedAt": "2026-12-01T08:31:34.386Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -64382,7 +64741,7 @@
     "gps": "Supported",
     "sensors": "Supported; Supported; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-20T07:23:46.755Z",
+    "verifiedAt": "2026-12-01T08:31:35.002Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -64418,7 +64777,7 @@
     "gps": "Supported",
     "sensors": "Supported; Supported; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-20T07:23:47.031Z",
+    "verifiedAt": "2026-12-01T08:31:41.681Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -64455,7 +64814,7 @@
     "gps": "Supported",
     "sensors": "Supported; Supported; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-20T07:23:47.605Z",
+    "verifiedAt": "2026-12-01T08:31:34.033Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -64491,7 +64850,7 @@
     "gps": "Supported",
     "sensors": "Supported; Supported; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-20T07:23:47.826Z",
+    "verifiedAt": "2026-12-01T08:31:32.705Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -64529,7 +64888,7 @@
     "gps": "Supported",
     "sensors": "Supported; Supported; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-20T07:23:47.894Z",
+    "verifiedAt": "2026-12-01T08:31:42.928Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -64566,7 +64925,7 @@
     "gps": "Supported",
     "sensors": "Supported; Supported; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-20T07:23:47.589Z",
+    "verifiedAt": "2026-12-01T08:31:45.606Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -64603,7 +64962,7 @@
     "gps": "Supported",
     "sensors": "Supported; Supported; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-20T07:23:47.693Z",
+    "verifiedAt": "2026-12-01T08:31:42.651Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -64723,7 +65082,7 @@
     "gps": "Supported",
     "sensors": "Supported; Supported; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-20T07:23:48.536Z",
+    "verifiedAt": "2026-12-01T08:31:42.858Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -64788,7 +65147,7 @@
     "gps": "Supported",
     "sensors": "Supported; Supported; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-20T07:23:48.744Z",
+    "verifiedAt": "2026-12-01T08:31:47.975Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -65508,6 +65867,16 @@
     "models": "v2648, v2649"
   },
   {
+    "id": "open-vivo-v80-fe",
+    "brand": "Vivo",
+    "name": "V80 FE",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "v2624, v2665"
+  },
+  {
     "id": "open-vivo-v80-lite-5g",
     "brand": "Vivo",
     "name": "V80 Lite 5G",
@@ -65748,7 +66117,7 @@
     "gps": "Supported",
     "sensors": "Supported; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-20T07:23:49.374Z",
+    "verifiedAt": "2026-12-01T08:31:46.211Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -67032,7 +67401,7 @@
     "gps": "Supported",
     "sensors": "Supported; Physical; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-20T07:23:50.772Z",
+    "verifiedAt": "2026-12-01T08:31:54.424Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -68584,11 +68953,11 @@
     "brand": "Vivo",
     "name": "X100",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.vivo.com/in/products/param/x100",
+    "sourceUrl": "https://www.vivo.com/en/products/param/x100",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "v2308, v2309a",
-    "colors": "Stargaze Blue, Asteroid Black",
+    "colors": "Startrail Blue, Asteroid Black",
     "ipRating": "IP68",
     "build": "Glass",
     "os": "Funtouch OS 14; Android 14",
@@ -68601,7 +68970,7 @@
     "cardSlot": "Not supported",
     "battery": "This product is designed with dual-cell series connection: Typical capacity: 2500 mAh (7.82V), equivalent to 5000 mAh (3.91V). Typical energy: 19.55 WhRated capacity: 2440 mAh (7.82V), equivalent to 4880 mAh (3.91V). Rated energy: 19.09 Wh",
     "charging": "120W FlashCharge",
-    "dimensions": "16.405 x 7.519 x 0.849 cm (164.05 x 75.19 x 8.49 mm)",
+    "dimensions": "164.05 x 75.19 x 8.49 mm",
     "weight": "Approx. 206g",
     "biometrics": "In-display optical fingerprint sensor",
     "screen": "6.78 inch AMOLED",
@@ -68621,22 +68990,22 @@
     "nfc": "Supported",
     "gps": "Supported",
     "sensors": "Supported; Supported; Supported",
-    "verifiedSource": "Vivo IN",
-    "verifiedAt": "2026-11-27T07:27:52.987Z",
-    "variantDetails": "Specifications from Vivo IN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "Vivo EN",
+    "verifiedAt": "2026-12-01T08:31:49.281Z",
+    "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-vivo-x100-pro",
     "brand": "Vivo",
     "name": "X100 Pro",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.vivo.com/in/products/param/x100-pro",
+    "sourceUrl": "https://www.vivo.com/en/products/param/x100pro",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "v2309, v2324a",
-    "colors": "Asteroid Black",
+    "colors": "Asteroid Black, Startrail Blue, Sunset Orange",
     "ipRating": "IP68",
-    "build": "Glass",
+    "build": "Startrail Blue, Asteroid Black: Glass Sunset Orange: Vegan leather",
     "os": "Funtouch OS 14; Android 14",
     "chip": "Dimensity 9300",
     "cpu": "8; 3.25 GHz x 1 + 2.85 GHz x 3 + 2.0 GHz x 4",
@@ -68645,11 +69014,11 @@
     "ramType": "LPDDR5X",
     "storageType": "UFS 4.0",
     "cardSlot": "Not supported",
-    "battery": "This product is designed with dual-cell series connection:Typical capacity: 2700 mAh (7.78V), equivalent to 5400 mAh (3.89V).Typical energy: 21.01 Wh Rated capacity: 2630 mAh (7.78V), equivalent to 5260 mAh (3.89V).Rated energy: 20.47 Wh",
+    "battery": "This product is designed with dual-cell series connection:Typical capacity: 2700 mAh (7.78V), equivalent to 5400 mAh (3.89V).Typical energy: 21.01 WhRated capacity: 2630 mAh (7.78V), equivalent to 5260 mAh (3.89V).Rated energy: 20.47 Wh",
     "charging": "100W FlashCharge, 50W Wireless FlashCharge",
     "wirelessCharging": "100W FlashCharge, 50W Wireless FlashCharge",
-    "dimensions": "16.405 x 7.528 x 0.891 cm (164.05 x 75.28 x 8.91 mm)",
-    "weight": "225g",
+    "dimensions": "Startrail Blue, Asteroid Black: 164.05 x 75.28 x 8.91 mm Sunset Orange: 164.05 x 75.28 x 9.05 mm",
+    "weight": "Startrail Blue, Asteroid Black: 225g Sunset Orange: 221g",
     "biometrics": "In-display optical fingerprint sensor",
     "screen": "6.78 inch AMOLED",
     "resolution": "2800 x 1260 (FHD+)",
@@ -68668,9 +69037,9 @@
     "nfc": "Supported",
     "gps": "Supported",
     "sensors": "Supported; Supported; Supported",
-    "verifiedSource": "Vivo IN",
-    "verifiedAt": "2026-11-27T07:27:53.592Z",
-    "variantDetails": "Specifications from Vivo IN; hardware, memory, networks and software can differ by region."
+    "verifiedSource": "Vivo EN",
+    "verifiedAt": "2026-12-01T08:31:49.255Z",
+    "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
     "id": "open-vivo-x100-ultra",
@@ -69501,7 +69870,7 @@
     "gps": "Supported",
     "sensors": "Supported; Supported; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-20T07:23:50.717Z",
+    "verifiedAt": "2026-12-01T08:31:56.563Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -69616,37 +69985,37 @@
     "brand": "Vivo",
     "name": "X90 Pro",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://www.vivo.com/in/products/param/x90-pro",
+    "sourceUrl": "https://www.vivo.com/en/products/param/x90-pro",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "official-specifications-regional-variant",
     "models": "v2219",
     "colors": "Legendary Black",
     "build": "Vegan leather",
     "os": "Funtouch OS 13 (Based on Android 13.0)",
-    "chip": "MediaTek Dimensity 9200",
+    "chip": "Dimensity 9200 5G Mobile Platform",
     "ram": "12 GB",
     "storage": "256 GB*Actual available RAM/ROM is less due to the storage of the operating system and pre-installed apps.",
-    "battery": "Equivalent 4870 mAh (TYP)*The rated battery capacity is 4700 mAh.",
-    "charging": "120W Dual-Cell FlashCharge*X90 Pro is equipped with vivo standard charger (FlashCharge adapter 20V / 6A), and supports up to 120W. The actual charging power is dynamically adjusted as the scene changes, and subject to actual use.",
-    "dimensions": "16.407cm*7.453cm*0.934cm (164.07*74.53*9.34mm)",
+    "battery": "Typical capacity: 2435 mAh (7.78V), equivalent to 4870 mAh (3.89V). Typical energy: 18.94 Wh. Rated capacity: 2350 mAh (7.78V), equivalent to 4700 mAh (3.89V). Rated energy: 18.47 Wh.*The rated baterry capacity is 4700 mAh.",
+    "charging": "120W FlashCharge, 50W Wireless FlashCharge*X90 Pro is equipped with vivo standard charger (FlashCharge adapter 20V / 6A), and supports up to 120W. The actual charging power is dynamically adjusted as the scene changes, and subject to actual use.",
+    "dimensions": "164.07×74.53×9.34 mm",
     "weight": "214.85g*Actual dimensions and weight may differ due to variations in processes, measurement method, and material supplies.",
-    "screen": "6.78-inch",
+    "screen": "6.78-inch AMOLED",
     "resolution": "2800×1260 (FHD+)",
-    "camera": "50 MP ,1.638cm (1-inch) sensor (IMX989), OIS + 50 MP Portrait OIS (IMX758) + 12 MP Ultra-Wide (IMX663)",
-    "selfie": "32 MP",
-    "cameraDetails": "Front f/2.45 (32 MP), Rear f/1.75 (50 MP) + f/1.6 (50 MP Portrait) + f/2.0 (12 MP Wide-Angle)",
+    "camera": "50MP + 50MP + 12MP",
+    "selfie": "32MP",
+    "cameraDetails": "Front f/2.45 (32MP), Rear f/1.75 (50MP) + f/1.6 (50MP) + f/2.0 (12MP)",
     "sim": "Dual Nano SIM (SIM 1 + SIM 2) or Single Nano SIM + eSIM",
     "network": "5G, 4G LTE (regional bands listed)",
-    "bands": "NSA:n1/n2/n3/n5/n7/n8/n20/n28/n66/n38/n40/n41/n77/n78/n79 SA:n1/n2/n3/n5/n7/n8/n20/n28/n66/n71/n38/n40/n41/n75/n77 /n78/n79; B1/B2/B3/B4/B5/B7/B8/B12/B13/B17/B18/B19/B20/B25/B26 /B28/B32/B66",
-    "wifi": "Wi-Fi 6, Wi-Fi 5, 2.4GHz,5GHz,Wi-Fi Display, 2×2 MIMO, MU MIMO",
+    "bands": "n1/n2/n3/n5/n7/n8/n20/n28/n66/n38/n40/n41/n71/n75/n77/n78/n79 *n71/n75 only support SA*Actual network functionality is subject to carrier network availability, infrastructure support and software version of the mobile phone.; B1/B2/B3/B4/B5/B7/B8/B12/B13/B17/B18/B19/B20/B25/B26/B28/B32/B66; B38/B39/B40/B41/B42",
+    "wifi": "Wi-Fi 6, Wi-Fi 5, 2.4G/5G, Wi-Fi Display, 2×2 MIMO, MU MIMO",
     "bluetooth": "Bluetooth 5.3",
-    "usb": "USB Type-C, USB3.2 Gen1",
+    "usb": "USB Type-C, USB 3.2 Gen1",
     "nfc": "Supported",
     "gps": "Supported",
     "sensors": "Supported; Supported; Supported",
-    "verifiedSource": "Vivo IN",
-    "verifiedAt": "2026-11-27T07:27:59.173Z",
-    "variantDetails": "Specifications from Vivo IN; hardware, memory, networks and software can differ by region.",
+    "verifiedSource": "Vivo EN",
+    "verifiedAt": "2026-12-01T08:31:53.900Z",
+    "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region.",
     "ramType": "LPDDR5X*Actual network functionality is subject to carrier network availability, infrastructure support and software version of the mobile phone.",
     "storageType": "UFS 4.0",
     "refreshRate": "120Hz"
@@ -69840,16 +70209,6 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "2207122mc"
-  },
-  {
-    "id": "open-xiaomi-xiaomi-12t",
-    "brand": "Xiaomi",
-    "name": "Xiaomi 12T",
-    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
-    "dataLicense": "CC BY-SA 4.0",
-    "dataQuality": "open-data-identity-category-inferred",
-    "models": "22071212ag"
   },
   {
     "id": "open-xiaomi-xiaomi-12x",
@@ -71654,7 +72013,7 @@
     "gps": "Supported",
     "sensors": "Supported; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-24T07:24:46.895Z",
+    "verifiedAt": "2026-12-01T08:31:58.201Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -71700,7 +72059,7 @@
     "gps": "Supported",
     "sensors": "Supported; Virtual gyroscope; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-24T07:24:47.514Z",
+    "verifiedAt": "2026-12-01T08:31:59.208Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -71736,7 +72095,7 @@
     "gps": "Supported",
     "sensors": "Supported; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-24T07:24:49.304Z",
+    "verifiedAt": "2026-12-01T08:31:58.944Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -71855,6 +72214,16 @@
     "models": "v2650"
   },
   {
+    "id": "open-vivo-y05s",
+    "brand": "Vivo",
+    "name": "Y05s",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "v2668"
+  },
+  {
     "id": "open-doogee-y10",
     "brand": "Doogee",
     "name": "Y10",
@@ -71931,7 +72300,7 @@
     "gps": "Supported",
     "sensors": "Supported; Supported; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-24T07:24:52.119Z",
+    "verifiedAt": "2026-12-01T08:32:01.653Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -71966,7 +72335,7 @@
     "gps": "Supported",
     "sensors": "Supported; Supported; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-24T07:24:51.792Z",
+    "verifiedAt": "2026-12-01T08:32:01.856Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -71998,6 +72367,16 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "v2577"
+  },
+  {
+    "id": "open-vivo-y11s-5g",
+    "brand": "Vivo",
+    "name": "Y11s 5G",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "v2669"
   },
   {
     "id": "open-vivo-y12",
@@ -72089,7 +72468,7 @@
     "gps": "Supported",
     "sensors": "Supported; Virtual gyroscope; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-24T07:24:51.874Z",
+    "verifiedAt": "2026-12-01T08:32:06.067Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -72125,7 +72504,7 @@
     "gps": "Supported",
     "sensors": "Supported; Virtual gyroscope; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-24T07:24:52.735Z",
+    "verifiedAt": "2026-12-01T08:32:04.211Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -72160,7 +72539,7 @@
     "gps": "Supported",
     "sensors": "Supported; Virtual Gyroscope; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-24T07:24:53.347Z",
+    "verifiedAt": "2026-12-01T08:32:03.442Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -72585,7 +72964,7 @@
     "gps": "Supported",
     "sensors": "Supported; Virtual gyroscope; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-24T07:24:54.498Z",
+    "verifiedAt": "2026-12-01T08:32:10.155Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -72639,6 +73018,16 @@
     "models": "vivo y21l"
   },
   {
+    "id": "open-vivo-y21s-5g",
+    "brand": "Vivo",
+    "name": "Y21s 5G",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "v2670"
+  },
+  {
     "id": "open-vivo-y22",
     "brand": "Vivo",
     "name": "Y22",
@@ -72671,7 +73060,7 @@
     "gps": "Supported",
     "sensors": "Supported; Virtual gyroscope; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-24T07:24:54.483Z",
+    "verifiedAt": "2026-12-01T08:32:12.889Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -72798,7 +73187,7 @@
     "gps": "Supported",
     "sensors": "Supported; Virtual gyroscope; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-24T07:24:55.591Z",
+    "verifiedAt": "2026-12-01T08:32:12.142Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -72835,7 +73224,7 @@
     "gps": "Supported",
     "sensors": "Supported; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-24T07:24:55.496Z",
+    "verifiedAt": "2026-12-01T08:32:12.032Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -72872,7 +73261,7 @@
     "gps": "Supported",
     "sensors": "Supported; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-24T07:24:56.740Z",
+    "verifiedAt": "2026-12-01T08:32:13.526Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -72916,7 +73305,7 @@
     "gps": "Supported",
     "sensors": "Supported; Supported; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-24T07:24:56.992Z",
+    "verifiedAt": "2026-12-01T08:32:15.698Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -73100,7 +73489,7 @@
     "gps": "Supported",
     "sensors": "Supported; Virtual Gyroscope; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-24T07:24:58.270Z",
+    "verifiedAt": "2026-12-01T08:32:16.605Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -73235,7 +73624,7 @@
     "gps": "Supported",
     "sensors": "Supported; Entity; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-24T07:24:57.604Z",
+    "verifiedAt": "2026-12-01T08:32:14.896Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -73602,7 +73991,7 @@
     "gps": "Supported",
     "sensors": "Supported; Physical gyroscope; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-24T07:24:57.593Z",
+    "verifiedAt": "2026-12-01T08:32:17.166Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -73648,7 +74037,7 @@
     "gps": "Supported",
     "sensors": "Supported; Supported; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-24T07:24:57.717Z",
+    "verifiedAt": "2026-12-01T08:32:18.188Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -73685,7 +74074,7 @@
     "gps": "Supported",
     "sensors": "Supported; Supported; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-24T07:24:58.893Z",
+    "verifiedAt": "2026-12-01T08:32:18.866Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -74031,7 +74420,7 @@
     "gps": "Supported",
     "sensors": "Supported; Entity; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-24T07:24:59.368Z",
+    "verifiedAt": "2026-12-01T08:32:20.531Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -74829,7 +75218,7 @@
     "gps": "Supported",
     "sensors": "Supported; Virtual Gyroscope; Supported",
     "verifiedSource": "Vivo EN",
-    "verifiedAt": "2026-11-24T07:25:01.221Z",
+    "verifiedAt": "2026-12-01T08:32:23.938Z",
     "variantDetails": "Specifications from Vivo EN; hardware, memory, networks and software can differ by region."
   },
   {
@@ -76211,6 +76600,16 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "zeno 2"
+  },
+  {
+    "id": "open-blackview-zeno-3",
+    "brand": "Blackview",
+    "name": "ZENO 3",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "zeno 3"
   },
   {
     "id": "open-blackview-zeno-5",
