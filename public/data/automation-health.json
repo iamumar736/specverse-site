@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T05:21:32.842Z",
+  "generatedAt": "2026-12-03T05:27:35.239Z",
   "mode": "automatic",
   "catalog": {
     "total": 6830,
@@ -47,10 +47,10 @@
     "vivoMissing": 284,
     "xiaomiMissing": 387,
     "infinixMissing": 171,
-    "tecnoMissing": 209,
-    "itelMissing": 176
+    "tecnoMissing": 211,
+    "itelMissing": 179
   },
-  "lastCatalogCheck": "2026-12-02T05:21:32.608Z",
+  "lastCatalogCheck": "2026-12-03T05:27:35.039Z",
   "verifiedFeedConfigured": false,
   "priceNote": "Current market prices require separately licensed retailer sources; no auto-generated exchange-rate prices.",
   "sourceNote": "Manufacturer verified entries and publicly discovered identities have different confidence levels. Missing specs remain unavailable.",
