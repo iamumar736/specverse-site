@@ -1,6 +1,6 @@
 {
   "OPPO": {
-    "total": 331,
+    "total": 333,
     "verified": 92,
     "unverified": [
       "OPPO A54",
@@ -224,6 +224,8 @@
       "Reno15 Pro",
       "Reno15c",
       "Reno16 Pro",
+      "Reno17",
+      "Reno17 Pro",
       "Reno2 Z",
       "Reno3 5G",
       "Reno3 A",
@@ -253,7 +255,7 @@
     "notes": "Regional variants; only source-verified fields are shown."
   },
   "Vivo": {
-    "total": 362,
+    "total": 367,
     "verified": 78,
     "unverified": [
       "NEX A",
@@ -287,6 +289,7 @@
       "T5 Pro 5G",
       "T5e",
       "T5x 5G",
+      "T6 Lite 5G",
       "U5x",
       "V1",
       "V1821BA",
@@ -318,6 +321,7 @@
       "V70 Lite",
       "V70 Lite 5G",
       "V80",
+      "V80 FE",
       "V80 Lite 5G",
       "V9 6GB",
       "V9 Pro",
@@ -472,9 +476,11 @@
       "Y04s",
       "Y05e",
       "Y05i",
+      "Y05s",
       "Y11 5G",
       "Y11d",
       "Y11e",
+      "Y11s 5G",
       "Y15C",
       "Y18s",
       "Y19s 5G",
@@ -487,6 +493,7 @@
       "Y21A",
       "Y21d",
       "Y21L",
+      "Y21s 5G",
       "Y28e 5G",
       "Y29s 5G",
       "Y29t 5G",
