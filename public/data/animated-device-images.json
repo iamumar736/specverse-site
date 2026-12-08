@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T06:55:34.268Z",
-  "nextOffset": 312,
+  "updatedAt": "2026-12-08T06:34:48.214Z",
+  "nextOffset": 5,
   "devices": {
     "apple-iphone-17e": {
       "id": "apple-iphone-17e",
@@ -13,7 +13,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://support.apple.com/en-us/126470",
-      "sourceVerifiedAt": "2026-11-12T18:52:18.754Z",
+      "sourceVerifiedAt": "2026-12-08T06:34:54.124Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -27,7 +27,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://support.apple.com/en-us/148590",
-      "sourceVerifiedAt": "2026-11-12T18:52:19.400Z",
+      "sourceVerifiedAt": "2026-12-08T06:34:54.769Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -41,7 +41,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://support.apple.com/en-us/148591",
-      "sourceVerifiedAt": "2026-11-12T18:52:20.052Z",
+      "sourceVerifiedAt": "2026-12-08T06:34:55.418Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -55,7 +55,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://support.apple.com/en-us/148588",
-      "sourceVerifiedAt": "2026-11-12T18:52:20.704Z",
+      "sourceVerifiedAt": "2026-12-08T06:34:56.054Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -69,7 +69,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://support.apple.com/en-us/122208",
-      "sourceVerifiedAt": "2026-11-12T18:52:21.345Z",
+      "sourceVerifiedAt": "2026-12-08T06:34:56.706Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -861,7 +861,7 @@
   "statistics": {
     "eligible": 319,
     "checked": 12,
-    "accepted": 0,
-    "skipped": 12
+    "accepted": 5,
+    "skipped": 7
   }
 }
