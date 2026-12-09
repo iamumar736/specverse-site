@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T06:34:48.214Z",
-  "nextOffset": 5,
+  "updatedAt": "2026-12-09T07:16:51.515Z",
+  "nextOffset": 17,
   "devices": {
     "apple-iphone-17e": {
       "id": "apple-iphone-17e",
@@ -83,7 +83,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://support.apple.com/en-us/125089",
-      "sourceVerifiedAt": "2026-11-12T18:52:21.986Z",
+      "sourceVerifiedAt": "2026-12-09T07:16:51.815Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -97,7 +97,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://support.apple.com/en-us/125090",
-      "sourceVerifiedAt": "2026-11-12T18:52:22.633Z",
+      "sourceVerifiedAt": "2026-12-09T07:16:52.522Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -111,7 +111,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://support.apple.com/en-us/125091",
-      "sourceVerifiedAt": "2026-11-12T18:52:23.277Z",
+      "sourceVerifiedAt": "2026-12-09T07:16:53.239Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -125,7 +125,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://support.apple.com/en-us/125092",
-      "sourceVerifiedAt": "2026-11-12T18:52:23.923Z",
+      "sourceVerifiedAt": "2026-12-09T07:16:53.951Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -139,7 +139,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://support.apple.com/en-us/121029",
-      "sourceVerifiedAt": "2026-11-12T18:52:26.284Z",
+      "sourceVerifiedAt": "2026-12-09T07:16:56.390Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -153,7 +153,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://support.apple.com/en-us/121030",
-      "sourceVerifiedAt": "2026-11-13T06:35:54.136Z",
+      "sourceVerifiedAt": "2026-12-09T07:16:57.120Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -167,7 +167,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://support.apple.com/en-us/121031",
-      "sourceVerifiedAt": "2026-11-13T06:35:54.852Z",
+      "sourceVerifiedAt": "2026-12-09T07:16:57.850Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -181,7 +181,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://support.apple.com/en-us/121032",
-      "sourceVerifiedAt": "2026-11-13T06:35:55.560Z",
+      "sourceVerifiedAt": "2026-12-09T07:16:58.559Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -195,7 +195,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://support.apple.com/en-us/111831",
-      "sourceVerifiedAt": "2026-11-13T06:35:57.252Z",
+      "sourceVerifiedAt": "2026-12-09T07:17:00.227Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -861,7 +861,7 @@
   "statistics": {
     "eligible": 319,
     "checked": 12,
-    "accepted": 5,
-    "skipped": 7
+    "accepted": 9,
+    "skipped": 3
   }
 }
