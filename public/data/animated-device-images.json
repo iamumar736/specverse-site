@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T07:20:06.414Z",
-  "nextOffset": 29,
+  "updatedAt": "2026-12-11T22:23:02.385Z",
+  "nextOffset": 41,
   "devices": {
     "apple-iphone-17e": {
       "id": "apple-iphone-17e",
@@ -363,7 +363,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://support.apple.com/en-us/111876",
-      "sourceVerifiedAt": "2026-11-14T06:28:43.321Z",
+      "sourceVerifiedAt": "2026-12-11T22:23:02.572Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -377,7 +377,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://support.apple.com/en-us/111877",
-      "sourceVerifiedAt": "2026-11-14T06:28:44.023Z",
+      "sourceVerifiedAt": "2026-12-11T22:23:03.264Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -391,7 +391,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://support.apple.com/en-us/111875",
-      "sourceVerifiedAt": "2026-11-14T06:28:44.729Z",
+      "sourceVerifiedAt": "2026-12-11T22:23:03.953Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -405,7 +405,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://support.apple.com/en-us/111874",
-      "sourceVerifiedAt": "2026-11-14T06:28:45.429Z",
+      "sourceVerifiedAt": "2026-12-11T22:23:04.631Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -419,7 +419,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://support.apple.com/en-us/111882",
-      "sourceVerifiedAt": "2026-11-14T06:28:46.135Z",
+      "sourceVerifiedAt": "2026-12-11T22:23:05.319Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -433,7 +433,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://support.apple.com/en-us/111865",
-      "sourceVerifiedAt": "2026-11-14T06:28:46.833Z",
+      "sourceVerifiedAt": "2026-12-11T22:23:06.001Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -447,7 +447,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://support.apple.com/en-us/111879",
-      "sourceVerifiedAt": "2026-11-14T06:28:47.546Z",
+      "sourceVerifiedAt": "2026-12-11T22:23:06.700Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -461,7 +461,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://support.apple.com/en-us/111878",
-      "sourceVerifiedAt": "2026-11-15T06:30:19.281Z",
+      "sourceVerifiedAt": "2026-12-11T22:23:07.449Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -475,7 +475,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://support.apple.com/en-us/111868",
-      "sourceVerifiedAt": "2026-11-15T06:30:19.983Z",
+      "sourceVerifiedAt": "2026-12-11T22:23:08.137Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -489,7 +489,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://support.apple.com/en-us/111881",
-      "sourceVerifiedAt": "2026-11-15T06:30:20.680Z",
+      "sourceVerifiedAt": "2026-12-11T22:23:08.919Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -503,7 +503,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://support.apple.com/en-us/111880",
-      "sourceVerifiedAt": "2026-11-15T06:30:21.383Z",
+      "sourceVerifiedAt": "2026-12-11T22:23:09.606Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -517,7 +517,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://support.apple.com/en-us/111976",
-      "sourceVerifiedAt": "2026-11-15T06:30:22.073Z",
+      "sourceVerifiedAt": "2026-12-11T22:23:10.302Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -861,7 +861,7 @@
   "statistics": {
     "eligible": 319,
     "checked": 12,
-    "accepted": 11,
-    "skipped": 1
+    "accepted": 12,
+    "skipped": 0
   }
 }
