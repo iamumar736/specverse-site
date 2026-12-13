@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T21:01:33.988Z",
-  "nextOffset": 53,
+  "updatedAt": "2026-12-13T20:20:17.704Z",
+  "nextOffset": 65,
   "devices": {
     "apple-iphone-17e": {
       "id": "apple-iphone-17e",
@@ -685,7 +685,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://support.apple.com/en-us/112307",
-      "sourceVerifiedAt": "2026-11-16T07:17:29.094Z",
+      "sourceVerifiedAt": "2026-12-13T20:20:19.125Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -699,7 +699,7 @@
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "manufacturerSource": "https://support.apple.com/en-us/112496",
-      "sourceVerifiedAt": "2026-11-16T07:17:30.149Z",
+      "sourceVerifiedAt": "2026-12-13T20:20:20.324Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -861,7 +861,7 @@
   "statistics": {
     "eligible": 319,
     "checked": 12,
-    "accepted": 11,
-    "skipped": 1
+    "accepted": 2,
+    "skipped": 10
   }
 }
