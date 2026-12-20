@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T10:58:53.711Z",
-  "nextOffset": 137,
+  "updatedAt": "2026-12-20T11:07:24.997Z",
+  "nextOffset": 149,
   "devices": {
     "apple-iphone-17e": {
       "id": "apple-iphone-17e",
@@ -727,7 +727,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://www.samsung.com/au/business/smartphones/galaxy-a/galaxy-a32-sm-a325fzkhs03/",
-      "sourceVerifiedAt": "2026-11-24T06:33:11.961Z",
+      "sourceVerifiedAt": "2026-12-20T11:07:31.961Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
