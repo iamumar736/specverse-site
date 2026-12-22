@@ -1,22 +1,22 @@
 {
   "Xiaomi": {
-    "offset": 328,
-    "lastChecked": "2026-12-21T16:49:53.890Z",
+    "offset": 336,
+    "lastChecked": "2026-12-22T14:57:22.214Z",
     "attempted": 8
   },
   "Infinix": {
-    "offset": 157,
-    "lastChecked": "2026-12-21T16:50:03.868Z",
+    "offset": 165,
+    "lastChecked": "2026-12-22T14:57:30.821Z",
     "attempted": 8
   },
   "Tecno": {
-    "offset": 117,
-    "lastChecked": "2026-12-21T16:50:13.593Z",
+    "offset": 125,
+    "lastChecked": "2026-12-22T14:57:37.509Z",
     "attempted": 8
   },
   "Itel": {
-    "offset": 149,
-    "lastChecked": "2026-12-21T16:50:16.709Z",
+    "offset": 157,
+    "lastChecked": "2026-12-22T14:57:40.390Z",
     "attempted": 8
   }
 }
