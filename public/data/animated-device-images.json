@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T12:57:04.040Z",
-  "nextOffset": 173,
+  "updatedAt": "2026-12-23T12:40:08.224Z",
+  "nextOffset": 185,
   "devices": {
     "apple-iphone-17e": {
       "id": "apple-iphone-17e",
@@ -811,7 +811,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "manufacturerSource": "https://news.samsung.com/global/introducing-the-samsung-galaxy-s20-change-the-way-you-experience-the-world",
-      "sourceVerifiedAt": "2026-11-27T06:36:31.220Z",
+      "sourceVerifiedAt": "2026-12-23T12:40:15.173Z",
       "verification": "model-name + manufacturer-source + Commons-license",
       "motion": "gentle-float"
     },
@@ -861,7 +861,7 @@
   "statistics": {
     "eligible": 319,
     "checked": 12,
-    "accepted": 0,
-    "skipped": 12
+    "accepted": 1,
+    "skipped": 11
   }
 }
