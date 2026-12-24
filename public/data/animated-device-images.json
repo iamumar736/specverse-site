@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T12:40:08.224Z",
-  "nextOffset": 185,
+  "updatedAt": "2026-12-24T12:46:19.116Z",
+  "nextOffset": 197,
   "devices": {
     "apple-iphone-17e": {
       "id": "apple-iphone-17e",
@@ -861,7 +861,7 @@
   "statistics": {
     "eligible": 319,
     "checked": 12,
-    "accepted": 1,
-    "skipped": 11
+    "accepted": 0,
+    "skipped": 12
   }
 }
