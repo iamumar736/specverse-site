@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-24T10:25:56.184Z",
+  "lastChecked": "2026-12-25T10:36:57.718Z",
   "deviceCount": 6830,
   "discoveredCount": 0,
   "feedConfigured": false,
@@ -9,7 +9,7 @@
   "providers": [],
   "automation": {
     "mode": "scheduled",
-    "lastReport": "2026-12-24T10:25:56.426Z",
+    "lastReport": "2026-12-25T10:36:57.947Z",
     "verifiedModels": 348,
     "incompleteModels": 6065,
     "pricesAutoUpdated": false
