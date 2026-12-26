@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T11:48:00.977Z",
+  "checkedAt": "2026-12-26T11:16:32.417Z",
   "total": 184,
   "verified": 94,
   "regionalOfficial": 73,
@@ -462,8 +462,8 @@
   "checkedThisRun": 24,
   "newlyVerified": 0,
   "regionsScanned": [
-    "th",
-    "vn",
-    "za"
+    "pk",
+    "sg",
+    "uk"
   ]
 }
