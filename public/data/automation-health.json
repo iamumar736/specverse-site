@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T11:00:29.669Z",
+  "generatedAt": "2026-12-30T10:47:31.487Z",
   "mode": "automatic",
   "catalog": {
     "total": 6830,
@@ -50,7 +50,7 @@
     "tecnoMissing": 211,
     "itelMissing": 179
   },
-  "lastCatalogCheck": "2026-12-29T11:00:29.503Z",
+  "lastCatalogCheck": "2026-12-30T10:47:31.249Z",
   "verifiedFeedConfigured": false,
   "priceNote": "Current market prices require separately licensed retailer sources; no auto-generated exchange-rate prices.",
   "sourceNote": "Manufacturer verified entries and publicly discovered identities have different confidence levels. Missing specs remain unavailable.",
