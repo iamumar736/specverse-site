@@ -4,7 +4,7 @@
     "verified": 4,
     "checkedThisRun": 8,
     "addedThisRun": 0,
-    "failedRequests": 1,
+    "failedRequests": 0,
     "missing": [
       "POCO F6 Pro",
       "Redmi K70",
@@ -803,7 +803,7 @@
     "verified": 4,
     "checkedThisRun": 8,
     "addedThisRun": 0,
-    "failedRequests": 3,
+    "failedRequests": 7,
     "missing": [
       "A05S",
       "A11",
