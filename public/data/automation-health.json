@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-01T11:08:01.391Z",
+  "generatedAt": "2027-01-02T10:26:06.820Z",
   "mode": "automatic",
   "catalog": {
-    "total": 6830,
+    "total": 6891,
     "brands": 50,
     "withManufacturerSources": 348,
-    "withoutKnownTechnicalFields": 6065
+    "withoutKnownTechnicalFields": 6109
   },
   "officialCoverage": {
     "Apple": {
@@ -17,15 +17,15 @@
       "sourceVerified": 94
     },
     "OPPO": {
-      "tracked": 333,
+      "tracked": 336,
       "sourceVerified": 92
     },
     "Vivo": {
-      "tracked": 367,
+      "tracked": 369,
       "sourceVerified": 78
     },
     "Xiaomi": {
-      "tracked": 140,
+      "tracked": 141,
       "sourceVerified": 4
     },
     "Infinix": {
@@ -37,7 +37,7 @@
       "sourceVerified": 18
     },
     "Itel": {
-      "tracked": 183,
+      "tracked": 185,
       "sourceVerified": 4
     }
   },
@@ -50,7 +50,7 @@
     "tecnoMissing": 211,
     "itelMissing": 179
   },
-  "lastCatalogCheck": "2027-01-01T11:08:01.156Z",
+  "lastCatalogCheck": "2027-01-02T10:26:06.505Z",
   "verifiedFeedConfigured": false,
   "priceNote": "Current market prices require separately licensed retailer sources; no auto-generated exchange-rate prices.",
   "sourceNote": "Manufacturer verified entries and publicly discovered identities have different confidence levels. Missing specs remain unavailable.",

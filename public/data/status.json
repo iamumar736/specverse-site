@@ -1,17 +1,17 @@
 {
-  "lastChecked": "2027-01-01T11:08:01.156Z",
-  "deviceCount": 6830,
+  "lastChecked": "2027-01-02T10:26:06.505Z",
+  "deviceCount": 6891,
   "discoveredCount": 0,
   "feedConfigured": false,
-  "importedCount": 6661,
+  "importedCount": 6722,
   "curatedLegacyCount": 54,
   "brandCount": 50,
   "providers": [],
   "automation": {
     "mode": "scheduled",
-    "lastReport": "2027-01-01T11:08:01.391Z",
+    "lastReport": "2027-01-02T10:26:06.820Z",
     "verifiedModels": 348,
-    "incompleteModels": 6065,
+    "incompleteModels": 6109,
     "pricesAutoUpdated": false
   }
 }

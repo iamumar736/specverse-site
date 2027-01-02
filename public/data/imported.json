@@ -4015,6 +4015,16 @@
     "models": "fort 5"
   },
   {
+    "id": "open-blackview-fort-500",
+    "brand": "Blackview",
+    "name": "FORT 500",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "fort 500"
+  },
+  {
     "id": "open-blackview-hero-10",
     "brand": "Blackview",
     "name": "HERO 10",
@@ -4605,6 +4615,16 @@
     "models": "wave 3"
   },
   {
+    "id": "open-blackview-wave-5c",
+    "brand": "Blackview",
+    "name": "WAVE 5C",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "wave 5c"
+  },
+  {
     "id": "open-blackview-wave-6c",
     "brand": "Blackview",
     "name": "WAVE 6C",
@@ -4793,6 +4813,16 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "zeno 5"
+  },
+  {
+    "id": "open-blackview-zeno-6",
+    "brand": "Blackview",
+    "name": "ZENO 6",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "zeno 6"
   },
   {
     "id": "open-blackview-zeno-6-pro",
@@ -6055,14 +6085,44 @@
     "models": "blade20 x"
   },
   {
-    "id": "open-doogee-f10",
+    "id": "open-doogee-blade30",
     "brand": "Doogee",
-    "name": "F10",
+    "name": "Blade30",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
     "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
-    "models": "f10"
+    "models": "blade30"
+  },
+  {
+    "id": "open-doogee-blade30-pro",
+    "brand": "Doogee",
+    "name": "Blade30 Pro",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "blade30 pro"
+  },
+  {
+    "id": "open-doogee-blade30-turbo",
+    "brand": "Doogee",
+    "name": "Blade30 Turbo",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "blade30 turbo"
+  },
+  {
+    "id": "open-doogee-blade30-ultra",
+    "brand": "Doogee",
+    "name": "Blade30 Ultra",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "blade30 ultra"
   },
   {
     "id": "open-doogee-f10s",
@@ -6543,6 +6603,36 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "note57 plus"
+  },
+  {
+    "id": "open-doogee-note57-pro",
+    "brand": "Doogee",
+    "name": "Note57 Pro",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "note57 pro"
+  },
+  {
+    "id": "open-doogee-note57-turbo",
+    "brand": "Doogee",
+    "name": "Note57 Turbo",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "note57 turbo"
+  },
+  {
+    "id": "open-doogee-note57-ultra",
+    "brand": "Doogee",
+    "name": "Note57 Ultra",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "note57 ultra"
   },
   {
     "id": "open-doogee-note59-pro",
@@ -7483,6 +7573,16 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "v max lr"
+  },
+  {
+    "id": "open-doogee-v-max-lr-pro",
+    "brand": "Doogee",
+    "name": "V Max LR Pro",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "v max lr pro"
   },
   {
     "id": "open-doogee-v-max-play",
@@ -9611,6 +9711,23 @@
     "storage": "32 GB (documented variant)"
   },
   {
+    "id": "open-google-pixel-c-linux-4-9",
+    "brand": "Google",
+    "name": "Pixel C (Linux 4.9)",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "dragon",
+    "year": 2015,
+    "chip": "NVIDIA Tegra X1 (T210) (documented variant)",
+    "fieldSources": {
+      "chip": "LineageOS Wiki via DeviceFarmer"
+    },
+    "ram": "3 GB (documented variant)",
+    "storage": "32 GB (documented variant)"
+  },
+  {
     "id": "open-google-pixel-fold",
     "brand": "Google",
     "name": "Pixel Fold",
@@ -9715,6 +9832,16 @@
     "models": "hmd fusion business edition"
   },
   {
+    "id": "open-hmd-hmd-g55",
+    "brand": "HMD",
+    "name": "HMD G55",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "hmd g55"
+  },
+  {
     "id": "open-hmd-hmd-key",
     "brand": "HMD",
     "name": "HMD KEY",
@@ -9723,6 +9850,16 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "hmd key"
+  },
+  {
+    "id": "open-hmd-hmd-nyx3",
+    "brand": "HMD",
+    "name": "HMD NYX3",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "hmd rise 4g"
   },
   {
     "id": "open-hmd-hmd-pearl",
@@ -9843,6 +9980,16 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "m-kopa x20"
+  },
+  {
+    "id": "open-hmd-m-kopa-x30s",
+    "brand": "HMD",
+    "name": "M-KOPA X30s",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "m-kopa x30s"
   },
   {
     "id": "open-honor-elsa",
@@ -10346,6 +10493,26 @@
     "models": "yle-w09"
   },
   {
+    "id": "open-honor-honor-play20a",
+    "brand": "Honor",
+    "name": "HONOR Play20A",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "mld-lx3"
+  },
+  {
+    "id": "open-honor-honor-play20c",
+    "brand": "Honor",
+    "name": "HONOR Play20C",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "mel-lx2, mel-lx2x, mel-lx3"
+  },
+  {
     "id": "open-honor-honor-play9a",
     "brand": "Honor",
     "name": "HONOR Play9A",
@@ -10606,6 +10773,16 @@
     "models": "mrk-lx1, mrk-lx2"
   },
   {
+    "id": "open-honor-honor-x7f-s",
+    "brand": "Honor",
+    "name": "HONOR X7f s",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "mey-lx2"
+  },
+  {
     "id": "open-honor-honor-x8",
     "brand": "Honor",
     "name": "HONOR X8",
@@ -10754,16 +10931,6 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "ylp-w00"
-  },
-  {
-    "id": "open-honor-melody",
-    "brand": "Honor",
-    "name": "Melody",
-    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
-    "dataLicense": "CC BY-SA 4.0",
-    "dataQuality": "open-data-identity-category-inferred",
-    "models": "mld-lx3"
   },
   {
     "id": "open-honor-porsche-design-honor-magic-v2-rsr",
@@ -12867,6 +13034,16 @@
     "models": "wildfire e6 elite"
   },
   {
+    "id": "open-htc-wildfire-e6-life",
+    "brand": "HTC",
+    "name": "Wildfire E6 Life",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "wildfire e6 life"
+  },
+  {
     "id": "open-htc-wildfire-e6-plus",
     "brand": "HTC",
     "name": "Wildfire E6 Plus",
@@ -12937,6 +13114,16 @@
     "models": "wildfire e8"
   },
   {
+    "id": "open-htc-wildfire-e8-life",
+    "brand": "HTC",
+    "name": "Wildfire E8 Life",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "wildfire e8 life"
+  },
+  {
     "id": "open-htc-wildfire-e8-plus",
     "brand": "HTC",
     "name": "Wildfire E8 Plus",
@@ -12945,6 +13132,46 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "wildfire e8 plus"
+  },
+  {
+    "id": "open-htc-wildfire-e9",
+    "brand": "HTC",
+    "name": "Wildfire E9",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "wildfire e9"
+  },
+  {
+    "id": "open-htc-wildfire-e9-elite",
+    "brand": "HTC",
+    "name": "Wildfire E9 Elite",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "wildfire e9 elite"
+  },
+  {
+    "id": "open-htc-wildfire-e9-elite-5g",
+    "brand": "HTC",
+    "name": "Wildfire E9 Elite 5G",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "wildfire e9 elite 5g"
+  },
+  {
+    "id": "open-htc-wildfire-e9-life",
+    "brand": "HTC",
+    "name": "Wildfire E9 Life",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "wildfire e9 life"
   },
   {
     "id": "open-htc-wildfire-e9-plus",
@@ -17946,6 +18173,16 @@
     "models": "infinix x6525d"
   },
   {
+    "id": "open-infinix-infinix-smart-20",
+    "brand": "Infinix",
+    "name": "Infinix SMART 20",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "infinix x6840"
+  },
+  {
     "id": "open-infinix-infinix-smart-20e",
     "brand": "Infinix",
     "name": "Infinix SMART 20e",
@@ -17953,7 +18190,7 @@
     "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
-    "models": "infinix x6843"
+    "models": "infinix x6843, infinix x6843b"
   },
   {
     "id": "open-infinix-infinix-smart-4-plus",
@@ -18553,17 +18790,7 @@
     "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
-    "models": "infinix x6840, infinix x6840b"
-  },
-  {
-    "id": "open-infinix-smart-20e",
-    "brand": "Infinix",
-    "name": "SMART 20e",
-    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
-    "dataLicense": "CC BY-SA 4.0",
-    "dataQuality": "open-data-identity-category-inferred",
-    "models": "infinix x6843b"
+    "models": "infinix x6840b"
   },
   {
     "id": "open-infinix-smart-3",
@@ -18996,6 +19223,16 @@
     "models": "v2606a"
   },
   {
+    "id": "open-iqoo-iqoo-16s",
+    "brand": "iQOO",
+    "name": "iQOO 16s",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "i2606"
+  },
+  {
     "id": "open-iqoo-iqoo-9-pro",
     "brand": "iQOO",
     "name": "iQOO 9 Pro",
@@ -19226,6 +19463,16 @@
     "models": "ipa2575"
   },
   {
+    "id": "open-iqoo-iqoo-pad6-pro",
+    "brand": "iQOO",
+    "name": "iQOO Pad6 Pro",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "ipa2673"
+  },
+  {
     "id": "open-iqoo-iqoo-z10-5g",
     "brand": "iQOO",
     "name": "iQOO Z10 5G",
@@ -19323,7 +19570,7 @@
     "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
-    "models": "i2512"
+    "models": "i2512, i2514"
   },
   {
     "id": "open-iqoo-iqoo-z11-lite-44w-5g",
@@ -19394,6 +19641,26 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "i2507"
+  },
+  {
+    "id": "open-iqoo-iqoo-z11xa-5g",
+    "brand": "iQOO",
+    "name": "iQOO Z11xa 5G",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "i2605"
+  },
+  {
+    "id": "open-iqoo-iqoo-z12-5g",
+    "brand": "iQOO",
+    "name": "iQOO Z12 5G",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "i2604"
   },
   {
     "id": "open-iqoo-iqoo-z12-lite-5g",
@@ -20256,6 +20523,16 @@
     "models": "itel a681l, itel a682l"
   },
   {
+    "id": "open-itel-itel-a300c",
+    "brand": "Itel",
+    "name": "itel A300C",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "itel a6612l"
+  },
+  {
     "id": "open-itel-itel-a300x",
     "brand": "Itel",
     "name": "itel A300X",
@@ -20584,6 +20861,16 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "itel w5008"
+  },
+  {
+    "id": "open-itel-itel-atom-1c-5g",
+    "brand": "Itel",
+    "name": "itel ATOM 1C 5G",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "itel a681n"
   },
   {
     "id": "open-itel-itel-city-200-200s",
@@ -21053,7 +21340,7 @@
     "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
-    "models": "itel p08003l"
+    "models": "itel p08003l, itel p08004l"
   },
   {
     "id": "open-itel-itel-w4001o",
@@ -22474,6 +22761,16 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "lava lxx528"
+  },
+  {
+    "id": "open-lava-shark-2-pro-5g",
+    "brand": "Lava",
+    "name": "Shark 2 pro 5G",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "lava lex501, lava lxx527, lava;lxx527"
   },
   {
     "id": "open-lava-shark-3-5g",
@@ -29793,7 +30090,14 @@
     "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
-    "models": "16th"
+    "models": "16th, m882h, m882q",
+    "year": 2018,
+    "chip": "Qualcomm SDM845 Snapdragon 845 (documented variant)",
+    "fieldSources": {
+      "chip": "LineageOS Wiki via DeviceFarmer"
+    },
+    "ram": "6 GB (documented variant)",
+    "storage": "64 GB (documented variant)"
   },
   {
     "id": "open-meizu-16th-plus",
@@ -29803,7 +30107,14 @@
     "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
-    "models": "16th plus"
+    "models": "16th plus, m892q",
+    "year": 2018,
+    "chip": "Qualcomm SDM845 Snapdragon 845 (documented variant)",
+    "fieldSources": {
+      "chip": "LineageOS Wiki via DeviceFarmer"
+    },
+    "ram": "6 GB (documented variant)",
+    "storage": "64 GB (documented variant)"
   },
   {
     "id": "open-meizu-e3",
@@ -32359,6 +32670,23 @@
     "storage": "256 GB (documented variant)"
   },
   {
+    "id": "open-motorola-edge-70-india",
+    "brand": "Motorola",
+    "name": "edge 70 (India)",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "xt2601-4",
+    "year": 2025,
+    "chip": "Qualcomm SM7750-AB Snapdragon 7 Gen 4 (documented variant)",
+    "fieldSources": {
+      "chip": "LineageOS Wiki via DeviceFarmer"
+    },
+    "ram": "8 GB (documented variant)",
+    "storage": "256 GB (documented variant)"
+  },
+  {
     "id": "open-motorola-edge-2023",
     "brand": "Motorola",
     "name": "edge+ (2023)",
@@ -33076,7 +33404,14 @@
     "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
-    "models": "moto g fast"
+    "models": "moto g fast",
+    "year": 2020,
+    "chip": "Qualcomm SM6125 Snapdragon 665 (documented variant)",
+    "fieldSources": {
+      "chip": "LineageOS Wiki via DeviceFarmer"
+    },
+    "ram": "4 GB (documented variant)",
+    "storage": "64 GB (documented variant)"
   },
   {
     "id": "open-motorola-moto-g-max",
@@ -33646,7 +33981,14 @@
     "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
-    "models": "moto g(8)"
+    "models": "moto g(8), xt2045-1, xt2045-2, xt2045-3, xt2045-5, xt2045-6",
+    "year": 2020,
+    "chip": "Qualcomm SM6125 Snapdragon 665 (documented variant)",
+    "fieldSources": {
+      "chip": "LineageOS Wiki via DeviceFarmer"
+    },
+    "ram": "4 GB (documented variant)",
+    "storage": "64 GB (documented variant)"
   },
   {
     "id": "open-motorola-moto-g-8-play",
@@ -35619,7 +35961,14 @@
     "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
-    "models": "motorola razr (2020)"
+    "models": "motorola razr (2020)",
+    "year": 2020,
+    "chip": "Qualcomm SM7250 Snapdragon 765G (documented variant)",
+    "fieldSources": {
+      "chip": "LineageOS Wiki via DeviceFarmer"
+    },
+    "ram": "8 GB (documented variant)",
+    "storage": "256 GB (documented variant)"
   },
   {
     "id": "open-motorola-motorola-razr-2022",
@@ -35739,7 +36088,14 @@
     "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
-    "models": "motorola razr 5g"
+    "models": "motorola razr 5g",
+    "year": 2020,
+    "chip": "Qualcomm SM7250 Snapdragon 765G (documented variant)",
+    "fieldSources": {
+      "chip": "LineageOS Wiki via DeviceFarmer"
+    },
+    "ram": "8 GB (documented variant)",
+    "storage": "256 GB (documented variant)"
   },
   {
     "id": "open-motorola-motorola-razr-60",
@@ -36052,6 +36408,23 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "isw11m, mb855, motorola electrify"
+  },
+  {
+    "id": "open-motorola-razr-5g-2020",
+    "brand": "Motorola",
+    "name": "razr 5G (2020)",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "xt2071-3, xt2071-5",
+    "year": 2020,
+    "chip": "Qualcomm SM7250 Snapdragon 765G (documented variant)",
+    "fieldSources": {
+      "chip": "LineageOS Wiki via DeviceFarmer"
+    },
+    "ram": "8 GB (documented variant)",
+    "storage": "256 GB (documented variant)"
   },
   {
     "id": "open-motorola-razr-d1",
@@ -37261,6 +37634,16 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "a009p"
+  },
+  {
+    "id": "open-nothing-nothing-phone-4c",
+    "brand": "Nothing",
+    "name": "Nothing Phone (4c)",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "a036"
   },
   {
     "id": "open-nothing-phone-3a-lite",
@@ -38643,6 +39026,26 @@
     "models": "plu110"
   },
   {
+    "id": "open-oneplus-oneplus-turbo-7",
+    "brand": "OnePlus",
+    "name": "OnePlus Turbo 7",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "pyn110"
+  },
+  {
+    "id": "open-oneplus-oneplus-turbo-7-pro",
+    "brand": "OnePlus",
+    "name": "OnePlus Turbo 7 Pro",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "pyp110"
+  },
+  {
     "id": "open-oneplus-oneplus-dosa-in",
     "brand": "OnePlus",
     "name": "Oneplus_Dosa_IN",
@@ -39813,6 +40216,16 @@
     "models": "oppo a79t"
   },
   {
+    "id": "open-oppo-a7c",
+    "brand": "OPPO",
+    "name": "A7c",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "cph3037"
+  },
+  {
     "id": "open-oppo-a7n",
     "brand": "OPPO",
     "name": "A7n",
@@ -40160,7 +40573,14 @@
     "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
-    "models": "cph1871, cph1875, pafm00, paft00, pahm00"
+    "models": "cph1871, cph1875, pafm00, paft00, pahm00",
+    "year": 2018,
+    "chip": "Qualcomm SDM845 Snapdragon 845 (documented variant)",
+    "fieldSources": {
+      "chip": "LineageOS Wiki via DeviceFarmer"
+    },
+    "ram": "8 GB (documented variant)",
+    "storage": "128 GB (documented variant)"
   },
   {
     "id": "open-oppo-find-x10",
@@ -40170,7 +40590,7 @@
     "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
-    "models": "cph2911, pmw110"
+    "models": "cph2911, opg09, pmw110"
   },
   {
     "id": "open-oppo-find-x10-e",
@@ -41939,6 +42359,26 @@
     "models": "pyk110"
   },
   {
+    "id": "open-oppo-reno17-5g",
+    "brand": "OPPO",
+    "name": "Reno17 5G",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "cph2975"
+  },
+  {
+    "id": "open-oppo-reno17-f-5g",
+    "brand": "OPPO",
+    "name": "Reno17 F 5G",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "cph3013"
+  },
+  {
     "id": "open-oppo-reno17-pro",
     "brand": "OPPO",
     "name": "Reno17 Pro",
@@ -42179,16 +42619,6 @@
     "models": "c10 pro"
   },
   {
-    "id": "open-oukitel-c11",
-    "brand": "Oukitel",
-    "name": "C11",
-    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
-    "dataLicense": "CC BY-SA 4.0",
-    "dataQuality": "open-data-identity-category-inferred",
-    "models": "c11"
-  },
-  {
     "id": "open-oukitel-c11-pro",
     "brand": "Oukitel",
     "name": "C11 Pro",
@@ -42269,26 +42699,6 @@
     "models": "c16_pro"
   },
   {
-    "id": "open-oukitel-c17-pro",
-    "brand": "Oukitel",
-    "name": "C17 Pro",
-    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
-    "dataLicense": "CC BY-SA 4.0",
-    "dataQuality": "open-data-identity-category-inferred",
-    "models": "c17 pro"
-  },
-  {
-    "id": "open-oukitel-c17-a16-eea",
-    "brand": "Oukitel",
-    "name": "C17_A16_EEA",
-    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
-    "dataLicense": "CC BY-SA 4.0",
-    "dataQuality": "open-data-identity-category-inferred",
-    "models": "c17"
-  },
-  {
     "id": "open-oukitel-c17-mini-go-eea",
     "brand": "Oukitel",
     "name": "C17_Mini_go_EEA",
@@ -42307,6 +42717,16 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "c17 plus"
+  },
+  {
+    "id": "open-oukitel-c17-s-eea",
+    "brand": "Oukitel",
+    "name": "C17_S_EEA",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "oukitel_c17 s"
   },
   {
     "id": "open-oukitel-c18-plus",
@@ -42329,6 +42749,36 @@
     "models": "c18_pro"
   },
   {
+    "id": "open-oukitel-c18-pro-max-eea",
+    "brand": "Oukitel",
+    "name": "C18_Pro_Max_EEA",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "c18 pro max"
+  },
+  {
+    "id": "open-oukitel-c18-row",
+    "brand": "Oukitel",
+    "name": "C18_ROW",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "oukitel c18"
+  },
+  {
+    "id": "open-oukitel-c18-ultra-eea",
+    "brand": "Oukitel",
+    "name": "C18_Ultra_EEA",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "c18 ultra"
+  },
+  {
     "id": "open-oukitel-c19",
     "brand": "Oukitel",
     "name": "C19",
@@ -42347,6 +42797,16 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "c19 pro"
+  },
+  {
+    "id": "open-oukitel-c2-go-eea",
+    "brand": "Oukitel",
+    "name": "C2_go_EEA",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "oukitel c2"
   },
   {
     "id": "open-oukitel-c21",
@@ -42637,6 +43097,16 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "c62"
+  },
+  {
+    "id": "open-oukitel-c62-a16-eea",
+    "brand": "Oukitel",
+    "name": "C62_A16_EEA",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "oukitel c62"
   },
   {
     "id": "open-oukitel-c62-cdma-row",
@@ -43116,7 +43586,7 @@
     "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
-    "models": "oukitel c1 plus, oukitel c2, oukitel c3, oukitel c5"
+    "models": "oukitel c1 plus, oukitel c3, oukitel c5"
   },
   {
     "id": "open-oukitel-oukitel-g3-eea",
@@ -43157,6 +43627,36 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "rt7 titan 5g"
+  },
+  {
+    "id": "open-oukitel-p2-plus-5g-eea",
+    "brand": "Oukitel",
+    "name": "P2_Plus_5G_EEA",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "p2 plus 5g"
+  },
+  {
+    "id": "open-oukitel-p2-plus-eea",
+    "brand": "Oukitel",
+    "name": "P2_Plus_EEA",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "p2 plus"
+  },
+  {
+    "id": "open-oukitel-p6-plus-eea",
+    "brand": "Oukitel",
+    "name": "P6_Plus_EEA",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "p6 plus"
   },
   {
     "id": "open-oukitel-rt1",
@@ -43989,6 +44489,16 @@
     "models": "wp6"
   },
   {
+    "id": "open-oukitel-wp60-4g-eea",
+    "brand": "Oukitel",
+    "name": "WP60_4G_EEA",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "wp60 4g"
+  },
+  {
     "id": "open-oukitel-wp60-eea",
     "brand": "Oukitel",
     "name": "WP60_EEA",
@@ -43997,6 +44507,16 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "wp60"
+  },
+  {
+    "id": "open-oukitel-wp60-pro-eea",
+    "brand": "Oukitel",
+    "name": "WP60_Pro_EEA",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "wp60 pro"
   },
   {
     "id": "open-oukitel-wp61-eea",
@@ -44107,6 +44627,26 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "wp7"
+  },
+  {
+    "id": "open-oukitel-wp70-eea",
+    "brand": "Oukitel",
+    "name": "WP70_EEA",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "wp70"
+  },
+  {
+    "id": "open-oukitel-wp70-ultra-eea",
+    "brand": "Oukitel",
+    "name": "WP70_Ultra_EEA",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "wp70 ultra"
   },
   {
     "id": "open-oukitel-wp8-pro",
@@ -45323,6 +45863,16 @@
     "models": "26020pc1ai"
   },
   {
+    "id": "open-poco-poco-c95-pro",
+    "brand": "POCO",
+    "name": "POCO C95 Pro",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "2606fpc72l, 2606fpc72y"
+  },
+  {
     "id": "open-poco-poco-f1",
     "brand": "POCO",
     "name": "POCO F1",
@@ -45895,7 +46445,14 @@
     "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
-    "models": "2311drk48g, 2311drk48i"
+    "models": "2311drk48g, 2311drk48i",
+    "year": 2024,
+    "chip": "MediaTek Dimensity 8300 Ultra (documented variant)",
+    "fieldSources": {
+      "chip": "LineageOS Wiki via DeviceFarmer"
+    },
+    "ram": "8 GB (documented variant)",
+    "storage": "256 GB (documented variant)"
   },
   {
     "id": "open-poco-poco-x7",
@@ -46487,16 +47044,6 @@
     },
     "ram": "6 GB (documented variant)",
     "storage": "128 GB (documented variant)"
-  },
-  {
-    "id": "open-realme-realme-c01",
-    "brand": "Realme",
-    "name": "realme C01",
-    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
-    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
-    "dataLicense": "CC BY-SA 4.0",
-    "dataQuality": "open-data-identity-category-inferred",
-    "models": "rmx5399"
   },
   {
     "id": "open-realme-realme-c100",
@@ -47596,6 +48143,16 @@
     "models": "np06j"
   },
   {
+    "id": "open-redmagic-nx819j-a",
+    "brand": "RedMagic",
+    "name": "NX819J_A",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "nx819j"
+  },
+  {
     "id": "open-redmagic-red-magic-5g-global",
     "brand": "RedMagic",
     "name": "Red Magic 5G (Global)",
@@ -47979,6 +48536,16 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "2508crn2be, 2508crn2bi"
+  },
+  {
+    "id": "open-redmi-redmi-17",
+    "brand": "Redmi",
+    "name": "REDMI 17",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "2606frn72l, 2606frn72y"
   },
   {
     "id": "open-redmi-redmi-17-5g",
@@ -48534,7 +49101,48 @@
     "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
-    "models": "mi 9t pro, redmi k20 pro premium edition"
+    "models": "mi 9t pro, redmi k20 pro premium edition",
+    "year": 2019,
+    "chip": "Qualcomm SM8150 Snapdragon 855 (documented variant)",
+    "fieldSources": {
+      "chip": "LineageOS Wiki via DeviceFarmer"
+    },
+    "ram": "6 GB (documented variant)",
+    "storage": "64 GB (documented variant)"
+  },
+  {
+    "id": "open-redmi-redmi-k20-pro-china",
+    "brand": "Redmi",
+    "name": "Redmi K20 Pro (China)",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "m1903f11a, m1903f11c",
+    "year": 2019,
+    "chip": "Qualcomm SM8150 Snapdragon 855 (documented variant)",
+    "fieldSources": {
+      "chip": "LineageOS Wiki via DeviceFarmer"
+    },
+    "ram": "6 GB (documented variant)",
+    "storage": "64 GB (documented variant)"
+  },
+  {
+    "id": "open-redmi-redmi-k20-pro-india",
+    "brand": "Redmi",
+    "name": "Redmi K20 Pro (India)",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "m1903f11i",
+    "year": 2019,
+    "chip": "Qualcomm SM8150 Snapdragon 855 (documented variant)",
+    "fieldSources": {
+      "chip": "LineageOS Wiki via DeviceFarmer"
+    },
+    "ram": "6 GB (documented variant)",
+    "storage": "128 GB (documented variant)"
   },
   {
     "id": "open-redmi-redmi-k30",
@@ -48834,7 +49442,14 @@
     "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
-    "models": "2311drk48c"
+    "models": "2311drk48c",
+    "year": 2024,
+    "chip": "MediaTek Dimensity 8300 Ultra (documented variant)",
+    "fieldSources": {
+      "chip": "LineageOS Wiki via DeviceFarmer"
+    },
+    "ram": "8 GB (documented variant)",
+    "storage": "256 GB (documented variant)"
   },
   {
     "id": "open-redmi-redmi-k80",
@@ -49473,6 +50088,26 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "2609fra74g, 2609fra74i"
+  },
+  {
+    "id": "open-redmi-redmi-note-18",
+    "brand": "Redmi",
+    "name": "REDMI Note 18",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "m077ce"
+  },
+  {
+    "id": "open-redmi-redmi-note-18-pro",
+    "brand": "Redmi",
+    "name": "REDMI Note 18 Pro",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "m540bf"
   },
   {
     "id": "open-redmi-redmi-note-3",
@@ -56512,7 +57147,7 @@
     "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
-    "models": "tecno ko2"
+    "models": "tecno ko2, tecno ko2s"
   },
   {
     "id": "open-tecno-tecno-pop-2f",
@@ -57515,6 +58150,16 @@
     "models": "armor 22"
   },
   {
+    "id": "open-ulefone-armor-22-pro",
+    "brand": "Ulefone",
+    "name": "Armor 22 Pro",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "armor 22 pro"
+  },
+  {
     "id": "open-ulefone-armor-23-ultra",
     "brand": "Ulefone",
     "name": "Armor 23 Ultra",
@@ -57533,6 +58178,16 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "armor 24"
+  },
+  {
+    "id": "open-ulefone-armor-24-pro",
+    "brand": "Ulefone",
+    "name": "Armor 24 Pro",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "armor 24 pro"
   },
   {
     "id": "open-ulefone-armor-25-pro",
@@ -57715,6 +58370,16 @@
     "models": "armor 34 pro"
   },
   {
+    "id": "open-ulefone-armor-35-pro",
+    "brand": "Ulefone",
+    "name": "Armor 35 Pro",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "armor 35 pro"
+  },
+  {
     "id": "open-ulefone-armor-36-pro",
     "brand": "Ulefone",
     "name": "Armor 36 Pro",
@@ -57733,6 +58398,16 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "armor 36 ultra"
+  },
+  {
+    "id": "open-ulefone-armor-37",
+    "brand": "Ulefone",
+    "name": "Armor 37",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "armor 37"
   },
   {
     "id": "open-ulefone-armor-37-pro",
@@ -57933,6 +58608,16 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "armor x17 pro, armor x17 ultra"
+  },
+  {
+    "id": "open-ulefone-armor-x18",
+    "brand": "Ulefone",
+    "name": "Armor X18",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "armor x18"
   },
   {
     "id": "open-ulefone-armor-x2",
@@ -58825,6 +59510,16 @@
     "models": "v2620a"
   },
   {
+    "id": "open-vivo-s70",
+    "brand": "Vivo",
+    "name": "S70 旗舰版",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "v2626a, v2637a"
+  },
+  {
     "id": "open-vivo-t1",
     "brand": "Vivo",
     "name": "T1",
@@ -59053,6 +59748,16 @@
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
     "models": "v2545"
+  },
+  {
+    "id": "open-vivo-t6-5g",
+    "brand": "Vivo",
+    "name": "T6 5G",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "v2652"
   },
   {
     "id": "open-vivo-t6-lite-5g",
@@ -59562,7 +60267,7 @@
     "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
-    "models": "v2626, v2643, v2644, v2655, v2675"
+    "models": "v2626, v2643, v2644, v2655, v2673, v2675"
   },
   {
     "id": "open-vivo-v9",
@@ -60982,7 +61687,7 @@
     "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
-    "models": "v2609a"
+    "models": "v2609a, v2619"
   },
   {
     "id": "open-vivo-x500-e",
@@ -63145,13 +63850,19 @@
   {
     "id": "open-xiaomi-mi-9",
     "brand": "Xiaomi",
-    "name": "MI 9",
+    "name": "Mi 9",
     "sourceName": "DeviceFarmer open device database / Google Play identifiers",
     "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
-    "models": "mi 9",
-    "year": 2019
+    "models": "m1902f1a, m1902f1c, m1902f1g, m1902f1t, mi 9",
+    "year": 2019,
+    "chip": "Qualcomm SM8150 Snapdragon 855 (documented variant)",
+    "fieldSources": {
+      "chip": "LineageOS Wiki via DeviceFarmer"
+    },
+    "ram": "6 GB (documented variant)",
+    "storage": "64 GB (documented variant)"
   },
   {
     "id": "open-xiaomi-mi-9-lite",
@@ -63198,6 +63909,23 @@
     "models": "m1903f10g",
     "year": 2019,
     "chip": "Qualcomm SM7150-AA Snapdragon 730 (documented variant)",
+    "fieldSources": {
+      "chip": "LineageOS Wiki via DeviceFarmer"
+    },
+    "ram": "6 GB (documented variant)",
+    "storage": "64 GB (documented variant)"
+  },
+  {
+    "id": "open-xiaomi-mi-9t-pro",
+    "brand": "Xiaomi",
+    "name": "Mi 9T Pro",
+    "sourceName": "DeviceFarmer open device database / Google Play identifiers",
+    "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
+    "dataLicense": "CC BY-SA 4.0",
+    "dataQuality": "open-data-identity-category-inferred",
+    "models": "m1903f11g",
+    "year": 2019,
+    "chip": "Qualcomm SM8150 Snapdragon 855 (documented variant)",
     "fieldSources": {
       "chip": "LineageOS Wiki via DeviceFarmer"
     },
@@ -64079,7 +64807,7 @@
     "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
-    "models": "m610bb"
+    "models": "2609bpn61g, m610bb"
   },
   {
     "id": "open-xiaomi-xiaomi-18-pro-max",
@@ -64089,7 +64817,7 @@
     "sourceUrl": "https://github.com/DeviceFarmer/stf-device-db",
     "dataLicense": "CC BY-SA 4.0",
     "dataQuality": "open-data-identity-category-inferred",
-    "models": "m154ff"
+    "models": "2611fpnfag, 2611fpnfar, m154ff"
   },
   {
     "id": "open-xiaomi-xiaomi-civi",

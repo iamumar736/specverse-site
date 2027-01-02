@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2027-01-01T11:08:01.299Z",
-  "deviceCount": 6830,
+  "checkedAt": "2027-01-02T10:26:06.675Z",
+  "deviceCount": 6891,
   "errors": [],
   "warnings": [
     "Model has no specifications google-pixel-11-pro-fold",
@@ -13,7 +13,6 @@
     "Model has no specifications open-xiaomi-xiaomi-11t",
     "Model has no specifications open-huawei-honor-20",
     "Model has no specifications open-huawei-honor-8s",
-    "Model has no specifications open-xiaomi-mi-9",
     "Model has no specifications open-redmi-redmi-7",
     "Model has no specifications open-redmi-redmi-go",
     "Model has no specifications open-redmi-redmi-note-8-pro",
@@ -41,8 +40,6 @@
     "Model has no specifications open-meizu-16s",
     "Model has no specifications open-meizu-16s-pro",
     "Model has no specifications open-meizu-16t",
-    "Model has no specifications open-meizu-16th",
-    "Model has no specifications open-meizu-16th-plus",
     "Model has no specifications open-ulefone-4dym",
     "Model has no specifications open-itel-a05s",
     "Model has no specifications open-gionee-a1",
@@ -102,7 +99,10 @@
     "Model has no specifications open-lenovo-a218t",
     "Model has no specifications open-zte-a21plus",
     "Model has no specifications open-itel-a22",
-    "Model has no specifications open-itel-a22-pro"
+    "Model has no specifications open-itel-a22-pro",
+    "Model has no specifications open-lenovo-a228t",
+    "Model has no specifications open-itel-a23-pro",
+    "Model has no specifications open-lenovo-a238t"
   ],
-  "warningCount": 6065
+  "warningCount": 6109
 }
